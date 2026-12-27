@@ -6,7 +6,7 @@ Working wipers, rain, snow and mud on the windshield, and weather that changes b
 
 ![Timelapse: snow clears up and turns to rain](images/snow_to_rain.gif)
 
-- The wipers work on all 120 trucks in the game, in the cab and from outside. On trucks from other mods they work if the mod can find the blades.
+- The wipers work on all 120 trucks in the game, in the cab and from outside. They work on many modded trucks too, see Modded trucks below.
 - Raindrops run down the glass, and hard rain blurs the view until the wipers pass. Snow settles on the glass.
 - Spinning tyres and driving into mud or water splash the glass. The glass gets dirty with the truck. The washer cleans it.
 - As an option, automatic wipers: they wipe when the glass needs it, and take mud off without the washer.
@@ -52,6 +52,20 @@ They are under **MODS**, in the main menu or the in-game Settings.
 
 **Test keys:** F8 is the next weather and Shift+F8 the one before. F6 is another sky, F7 makes changes fast, F9 puts mud on the glass and then cleans it, and
 F10 soaks the ground. A line at the bottom of the screen says what's on. It hides with the game's HUD.
+
+## Modded trucks
+
+The mod looks at a modded truck's model while it loads and finds the windshield and the wipers by itself. If it isn't sure what the wipers are, they stay still, and rain, snow and mud still land on the glass.
+
+If you make trucks, this helps the mod find them. No bones or animations are needed.
+
+- Name the windshield seen from the cab `_windshield`.
+- Put `wiper` in the name of the wipers' object. One object for all of them is fine.
+- Keep the wipers as separate geometry that shares no vertices with the cab.
+- Model them at rest: at the edge of the glass, with the blades lying on it.
+- 4 wipers at most.
+
+If a truck's wipers don't move, send me a link to the truck and `sr_wipers.log` from `Documents\My Games\SnowRunner`.
 
 ## With other mods
 
