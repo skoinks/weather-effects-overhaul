@@ -209,17 +209,9 @@ Ne sert que si « Météo » est sur « Celle de la carte ».
 Weather Effects Overhaul
 Weather Effects Overhaul
 
-[wipers 49]
-Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
-Une météo qui change toute seule, avec pluie, neige et boue sur le pare-brise, et des essuie-glaces qui fonctionnent. La touche des essuie-glaces passe d'arrêt à lent, à rapide, puis à arrêt, même moteur éteint. Chaque camion garde son réglage. Les touches sont plus bas.
-
-[wipers 3]
-Mud on the windshield
-Boue sur le pare-brise
-
-[wipers 4]
-Spinning tyres and driving into mud or water splash the glass.
-Les pneus qui patinent et le passage dans la boue ou l'eau éclaboussent la vitre.
+[wipers 50]
+Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast to automatic and back to off, also with the engine off. Automatic wipes when the glass needs it and cleans mud without the washer. Each truck keeps its setting. The keys are below.
+Une météo qui change toute seule, avec pluie, neige et boue sur le pare-brise, et des essuie-glaces qui fonctionnent. La touche des essuie-glaces passe d'arrêt à lent, à rapide, à automatique, puis à arrêt, même moteur éteint. En automatique, ils balaient quand la vitre en a besoin et enlèvent la boue sans le lave-glace. Chaque camion garde son réglage. Les touches sont plus bas.
 
 [wipers 5]
 A little
@@ -233,13 +225,17 @@ Moyenne
 A lot
 Beaucoup
 
-[wipers 8]
-Mud spray
-Projections de boue
+[wipers 51]
+Max
+Maximum
 
-[wipers 9]
-How much mud lands on the windshield.
-Quantité de boue qui arrive sur le pare-brise.
+[wipers 3]
+Mud on the windshield
+Boue sur le pare-brise
+
+[wipers 52]
+How much mud lands on the windshield. Spinning tyres and driving into mud or water splash the glass.
+Quantité de boue qui arrive sur le pare-brise. Les pneus qui patinent et le passage dans la boue ou l'eau éclaboussent la vitre.
 
 [wipers 10]
 Washer fluid
@@ -348,6 +344,10 @@ Un autre mod gêne peut-être : voir sr_wipers.log
 [wipers 42]
 The file sr_wipers.asi is missing.
 Le fichier sr_wipers.asi est absent.
+
+[wipers 53]
+Wipers automatic
+Essuie-glaces : automatique
 
 [wipers 43]
 Wipers off

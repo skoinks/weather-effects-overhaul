@@ -209,17 +209,9 @@ Only used with Weather on As the map has it.
 Weather Effects Overhaul
 Weather Effects Overhaul
 
-[wipers 49]
-Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
-天気が自動で変化し、フロントガラスに雨、雪、泥が付き、ワイパーが実際に動きます。ワイパーのキーで停止、低速、高速、停止の順に切り替わり、エンジンを切っていても使えます。設定はトラックごとに保持されます。キーは下にあります。
-
-[wipers 3]
-Mud on the windshield
-フロントガラスの泥
-
-[wipers 4]
-Spinning tyres and driving into mud or water splash the glass.
-タイヤの空転や、泥や水への進入でガラスに汚れが飛びます。
+[wipers 50]
+Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast to automatic and back to off, also with the engine off. Automatic wipes when the glass needs it and cleans mud without the washer. Each truck keeps its setting. The keys are below.
+天気が自動で変化し、フロントガラスに雨、雪、泥が付き、ワイパーが実際に動きます。ワイパーのキーで停止、低速、高速、自動、停止の順に切り替わり、エンジンを切っていても使えます。自動ではガラスの汚れや水滴に応じて動き、ウォッシャーなしで泥を落とします。設定はトラックごとに保持されます。キーは下にあります。
 
 [wipers 5]
 A little
@@ -233,13 +225,17 @@ Medium
 A lot
 多い
 
-[wipers 8]
-Mud spray
-泥はね
+[wipers 51]
+Max
+最大
 
-[wipers 9]
-How much mud lands on the windshield.
-フロントガラスに付く泥の量です。
+[wipers 3]
+Mud on the windshield
+フロントガラスの泥
+
+[wipers 52]
+How much mud lands on the windshield. Spinning tyres and driving into mud or water splash the glass.
+フロントガラスに付く泥の量です。タイヤの空転や、泥や水への進入でガラスに汚れが飛びます。
 
 [wipers 10]
 Washer fluid
@@ -348,6 +344,10 @@ Another mod may be in the way: see sr_wipers.log
 [wipers 42]
 The file sr_wipers.asi is missing.
 sr_wipers.asiファイルがありません。
+
+[wipers 53]
+Wipers automatic
+ワイパー自動
 
 [wipers 43]
 Wipers off
