@@ -197,6 +197,10 @@ Needs Mud on the windshield on.
 Needs Washer fluid on.
 需要开启“玻璃水”。
 
+[core 55]
+Not used with Automatic wipers on.
+开启自动雨刮器时不使用。
+
 [core 53]
 Needs Finer rain and snow on.
 需要开启“更细的雨雪”。
@@ -209,9 +213,9 @@ Only used with Weather on As the map has it.
 Weather Effects Overhaul
 Weather Effects Overhaul
 
-[wipers 50]
-Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast to automatic and back to off, also with the engine off. Automatic wipes when the glass needs it and cleans mud without the washer. Each truck keeps its setting. The keys are below.
-天气会自动变化，挡风玻璃上会有雨、雪和泥浆，雨刮器也真正能用。雨刮器按键依次切换关闭、慢速、快速、自动，再回到关闭，熄火时也能用。自动模式会在玻璃需要时刮水，不用喷水器也能刮净泥浆。每辆卡车保留自己的设置。按键在下方。
+[wipers 54]
+Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
+天气会自动变化，挡风玻璃上会有雨、雪和泥浆，雨刮器也真正能用。雨刮器按键依次切换关闭、慢速、快速，再回到关闭，熄火时也能用。每辆卡车保留自己的设置。按键在下方。
 
 [wipers 5]
 A little
@@ -236,6 +240,14 @@ Mud on the windshield
 [wipers 52]
 How much mud lands on the windshield. Spinning tyres and driving into mud or water splash the glass.
 有多少泥浆落在挡风玻璃上。轮胎打滑以及驶入泥浆或水中会溅到玻璃上。
+
+[wipers 55]
+Automatic wipers
+自动雨刮器
+
+[wipers 56]
+With the Wipers key at off, the wipers wipe when the glass needs it. They clean mud by themselves and the washer does nothing.
+雨刮器按键处于关闭时，雨刮器会在玻璃需要时刮水。雨刮器自行刮净泥浆，喷水器不起作用。
 
 [wipers 10]
 Washer fluid
@@ -344,22 +356,6 @@ Another mod may be in the way: see sr_wipers.log
 [wipers 42]
 The file sr_wipers.asi is missing.
 缺少文件sr_wipers.asi。
-
-[wipers 53]
-Wipers automatic
-雨刮器自动
-
-[wipers 43]
-Wipers off
-雨刮器关闭
-
-[wipers 44]
-Wipers slow
-雨刮器慢速
-
-[wipers 45]
-Wipers fast
-雨刮器快速
 
 [wipers 46]
 Wipers

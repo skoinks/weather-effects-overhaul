@@ -9,7 +9,7 @@ Working wipers, rain, snow and mud on the windshield, and weather that changes b
 - The wipers work on all 120 trucks in the game, in the cab and from outside. On trucks from other mods they work if the mod can find the blades.
 - Raindrops run down the glass, and hard rain blurs the view until the wipers pass. Snow settles on the glass.
 - Spinning tyres and driving into mud or water splash the glass. The glass gets dirty with the truck. The washer cleans it.
-- Automatic wipers: they wipe when the glass needs it, and take mud off without the washer.
+- As an option, automatic wipers: they wipe when the glass needs it, and take mud off without the washer.
 - The weather changes by itself on any map: clear, cloudy, fog, and rain or snow from light to a downpour or a blizzard, a few minutes of each. It rains on green maps, now and then it snows, and it snows on snowy ones.
 - Rain wets the truck and snow settles on it. On maps without snow, it covers trucks, trees and the ground for a short time and then melts.
 - Raindrops and snowflakes in the air are finer and move with the wind.
@@ -25,11 +25,10 @@ Working wipers, rain, snow and mud on the windshield, and weather that changes b
 
 | What | Keyboard | Controller |
 |---|---|---|
-| Wipers: off, slow, fast, automatic, off | Numpad 1 | D-pad left + LB |
+| Wipers: off, slow, fast, off | Numpad 1 | D-pad left + LB |
 | Windshield washer, tap or hold | Numpad 3 | none |
 
-You can change them in MODS. The wipers and the washer also work with the engine off. Each truck keeps its wiper setting. The washer does nothing
-while the wipers are automatic.
+You can change them in MODS. The wipers and the washer also work with the engine off. Each truck keeps its wiper setting.
 
 On a PlayStation controller, D-pad left is the game's engine button, so the wipers have no button at first. Choose one in MODS.
 
@@ -40,6 +39,7 @@ They are under **MODS**, in the main menu or the in-game Settings.
 | Setting | Default | What it does |
 |---|---|---|
 | Mud on the windshield | Medium | How much mud lands on the windshield: Off, A little, Medium, A lot or Max |
+| Automatic wipers | Off | With the Wipers key at off, the wipers wipe when the glass needs it. They clean mud by themselves and the washer does nothing |
 | Washer fluid | On | On: the wipers smear mud and the washer cleans it off. Off: the wipers clean mud by themselves and the washer does nothing |
 | Wipe after washing | On | When you let go of the washer key, the wipers wipe twice |
 | Weather on the truck | On | Rain wets the rest of the truck and snow settles on it. Also the snow on maps without snow. Snow on the ground needs Finer rain and snow on |

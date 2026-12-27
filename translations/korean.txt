@@ -197,6 +197,10 @@ Needs Mud on the windshield on.
 Needs Washer fluid on.
 '워셔액'을 켜야 합니다.
 
+[core 55]
+Not used with Automatic wipers on.
+자동 와이퍼가 켜져 있으면 사용되지 않습니다.
+
 [core 53]
 Needs Finer rain and snow on.
 '더 고운 비와 눈'을 켜야 합니다.
@@ -209,9 +213,9 @@ Only used with Weather on As the map has it.
 Weather Effects Overhaul
 Weather Effects Overhaul
 
-[wipers 50]
-Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast to automatic and back to off, also with the engine off. Automatic wipes when the glass needs it and cleans mud without the washer. Each truck keeps its setting. The keys are below.
-날씨가 저절로 바뀌고, 앞유리에 비와 눈과 진흙이 묻으며, 와이퍼가 실제로 작동합니다. 와이퍼 키를 누르면 꺼짐, 느리게, 빠르게, 자동, 다시 꺼짐 순으로 바뀌며 엔진이 꺼져 있어도 됩니다. 자동은 유리에 필요할 때 닦고 워셔 없이 진흙을 닦아 냅니다. 설정은 트럭마다 유지됩니다. 키는 아래에 있습니다.
+[wipers 54]
+Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
+날씨가 저절로 바뀌고, 앞유리에 비와 눈과 진흙이 묻으며, 와이퍼가 실제로 작동합니다. 와이퍼 키를 누르면 꺼짐, 느리게, 빠르게, 다시 꺼짐 순으로 바뀌며 엔진이 꺼져 있어도 됩니다. 설정은 트럭마다 유지됩니다. 키는 아래에 있습니다.
 
 [wipers 5]
 A little
@@ -236,6 +240,14 @@ Mud on the windshield
 [wipers 52]
 How much mud lands on the windshield. Spinning tyres and driving into mud or water splash the glass.
 앞유리에 묻는 진흙의 양입니다. 타이어가 헛돌거나 진흙이나 물에 들어가면 유리에 튑니다.
+
+[wipers 55]
+Automatic wipers
+자동 와이퍼
+
+[wipers 56]
+With the Wipers key at off, the wipers wipe when the glass needs it. They clean mud by themselves and the washer does nothing.
+와이퍼 키가 꺼짐일 때, 유리에 필요하면 와이퍼가 닦습니다. 진흙은 와이퍼가 스스로 닦아 내고 워셔는 작동하지 않습니다.
 
 [wipers 10]
 Washer fluid
@@ -344,22 +356,6 @@ Another mod may be in the way: see sr_wipers.log
 [wipers 42]
 The file sr_wipers.asi is missing.
 sr_wipers.asi 파일이 없습니다.
-
-[wipers 53]
-Wipers automatic
-와이퍼 자동
-
-[wipers 43]
-Wipers off
-와이퍼 꺼짐
-
-[wipers 44]
-Wipers slow
-와이퍼 느리게
-
-[wipers 45]
-Wipers fast
-와이퍼 빠르게
 
 [wipers 46]
 Wipers

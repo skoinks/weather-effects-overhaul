@@ -2,9 +2,10 @@
 
 ## 1.0.2
 
-- New: automatic wipers. Press the Wipers key once more after fast. They wipe when the glass needs it and take mud off without the washer.
+- New: Automatic wipers, a setting that's off at first. They wipe when the glass needs it and take mud off without the washer.
 - New: Mud on the windshield is one setting now, from Off to Max. Max is more than before.
 - The windshield gets dirty together with the truck. Before, a truck covered in mud could have nearly clean glass.
+- No more line at the bottom when you press the Wipers key.
 - Fixed: the wipers didn't move on many trucks from other mods.
 - Fixed: with some ASI loaders the mod didn't start, or only on some starts of the game.
 - The newest loader (Sideloader 1.24).

@@ -197,6 +197,10 @@ Vyžaduje volbu „Bláto na skle“.
 Needs Washer fluid on.
 Vyžaduje volbu „Kapalina do ostřikovače“.
 
+[core 55]
+Not used with Automatic wipers on.
+Nepoužívá se, když je zapnutá volba Automatické stěrače.
+
 [core 53]
 Needs Finer rain and snow on.
 Vyžaduje volbu „Jemnější déšť a sníh“.
@@ -209,9 +213,9 @@ Používá se jen s volbou „Počasí“ nastavenou na „Podle mapy“.
 Weather Effects Overhaul
 Weather Effects Overhaul
 
-[wipers 50]
-Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast to automatic and back to off, also with the engine off. Automatic wipes when the glass needs it and cleans mud without the washer. Each truck keeps its setting. The keys are below.
-Počasí, které se mění samo, s deštěm, sněhem a blátem na čelním skle a se stěrači, které fungují. Klávesa stěračů přepíná z vypnutých na pomalé, rychlé, automatické a zpět na vypnuté, i s vypnutým motorem. Automatické stírají, když to sklo potřebuje, a bláto setřou bez ostřikovače. Každé auto si pamatuje své nastavení. Klávesy jsou níže.
+[wipers 54]
+Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
+Počasí, které se mění samo, s deštěm, sněhem a blátem na čelním skle a se stěrači, které fungují. Klávesa stěračů přepíná z vypnutých na pomalé, rychlé a zpět na vypnuté, i s vypnutým motorem. Každé auto si pamatuje své nastavení. Klávesy jsou níže.
 
 [wipers 5]
 A little
@@ -236,6 +240,14 @@ Bláto na skle
 [wipers 52]
 How much mud lands on the windshield. Spinning tyres and driving into mud or water splash the glass.
 Kolik bláta dopadne na čelní sklo. Protáčející se pneumatiky a vjezd do bláta nebo vody ohodí sklo.
+
+[wipers 55]
+Automatic wipers
+Automatické stěrače
+
+[wipers 56]
+With the Wipers key at off, the wipers wipe when the glass needs it. They clean mud by themselves and the washer does nothing.
+Když jsou stěrače klávesou vypnuté, stírají, když to sklo potřebuje. Bláto setřou samy a ostřikovač nic nedělá.
 
 [wipers 10]
 Washer fluid
@@ -344,22 +356,6 @@ Možná překáží jiný mod: viz sr_wipers.log
 [wipers 42]
 The file sr_wipers.asi is missing.
 Chybí soubor sr_wipers.asi.
-
-[wipers 53]
-Wipers automatic
-Stěrače automaticky
-
-[wipers 43]
-Wipers off
-Stěrače vypnuté
-
-[wipers 44]
-Wipers slow
-Stěrače pomalu
-
-[wipers 45]
-Wipers fast
-Stěrače rychle
 
 [wipers 46]
 Wipers

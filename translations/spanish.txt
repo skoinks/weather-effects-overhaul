@@ -197,6 +197,10 @@ Requiere «Barro en el parabrisas» activado.
 Needs Washer fluid on.
 Requiere «Líquido limpiaparabrisas» activado.
 
+[core 55]
+Not used with Automatic wipers on.
+No se usa con Limpiaparabrisas automáticos activado.
+
 [core 53]
 Needs Finer rain and snow on.
 Requiere «Lluvia y nieve más finas» activado.
@@ -209,9 +213,9 @@ Solo se usa con «Tiempo» en «El del mapa».
 Weather Effects Overhaul
 Weather Effects Overhaul
 
-[wipers 50]
-Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast to automatic and back to off, also with the engine off. Automatic wipes when the glass needs it and cleans mud without the washer. Each truck keeps its setting. The keys are below.
-El tiempo cambia solo, con lluvia, nieve y barro en el parabrisas, y limpiaparabrisas que funcionan. La tecla de los limpiaparabrisas pasa de apagado a lento, a rápido, a automático y otra vez a apagado, también con el motor apagado. En automático limpian cuando el cristal lo necesita y quitan el barro sin el lavaparabrisas. Cada camión conserva su ajuste. Las teclas están más abajo.
+[wipers 54]
+Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
+El tiempo cambia solo, con lluvia, nieve y barro en el parabrisas, y limpiaparabrisas que funcionan. La tecla de los limpiaparabrisas pasa de apagado a lento, a rápido y otra vez a apagado, también con el motor apagado. Cada camión conserva su ajuste. Las teclas están más abajo.
 
 [wipers 5]
 A little
@@ -236,6 +240,14 @@ Barro en el parabrisas
 [wipers 52]
 How much mud lands on the windshield. Spinning tyres and driving into mud or water splash the glass.
 Cuánto barro cae en el parabrisas. Los neumáticos que patinan y el paso por barro o agua salpican el cristal.
+
+[wipers 55]
+Automatic wipers
+Limpiaparabrisas automáticos
+
+[wipers 56]
+With the Wipers key at off, the wipers wipe when the glass needs it. They clean mud by themselves and the washer does nothing.
+Con la tecla de los limpiaparabrisas en apagado, limpian cuando el cristal lo necesita. Quitan el barro solos y el lavaparabrisas no hace nada.
 
 [wipers 10]
 Washer fluid
@@ -344,22 +356,6 @@ Puede que otro mod interfiera: consulta sr_wipers.log
 [wipers 42]
 The file sr_wipers.asi is missing.
 Falta el archivo sr_wipers.asi.
-
-[wipers 53]
-Wipers automatic
-Limpiaparabrisas: automático
-
-[wipers 43]
-Wipers off
-Limpiaparabrisas: apagado
-
-[wipers 44]
-Wipers slow
-Limpiaparabrisas: lento
-
-[wipers 45]
-Wipers fast
-Limpiaparabrisas: rápido
 
 [wipers 46]
 Wipers

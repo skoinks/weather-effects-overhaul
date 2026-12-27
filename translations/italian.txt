@@ -197,6 +197,10 @@ Richiede «Fango sul parabrezza» attivo.
 Needs Washer fluid on.
 Richiede «Liquido lavavetri» attivo.
 
+[core 55]
+Not used with Automatic wipers on.
+Non usato con Tergicristalli automatici attivo.
+
 [core 53]
 Needs Finer rain and snow on.
 Richiede «Pioggia e neve più fini» attivo.
@@ -209,9 +213,9 @@ Usato solo con «Meteo» su «Quello della mappa».
 Weather Effects Overhaul
 Weather Effects Overhaul
 
-[wipers 50]
-Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast to automatic and back to off, also with the engine off. Automatic wipes when the glass needs it and cleans mud without the washer. Each truck keeps its setting. The keys are below.
-Il meteo cambia da solo, con pioggia, neve e fango sul parabrezza, e tergicristalli che funzionano. Il tasto dei tergicristalli passa da spenti a lenti, a veloci, ad automatici e di nuovo a spenti, anche a motore spento. In automatico puliscono quando il vetro ne ha bisogno e tolgono il fango senza il lavavetri. Ogni camion conserva la sua impostazione. I tasti sono più in basso.
+[wipers 54]
+Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
+Il meteo cambia da solo, con pioggia, neve e fango sul parabrezza, e tergicristalli che funzionano. Il tasto dei tergicristalli passa da spenti a lenti, a veloci e di nuovo a spenti, anche a motore spento. Ogni camion conserva la sua impostazione. I tasti sono più in basso.
 
 [wipers 5]
 A little
@@ -236,6 +240,14 @@ Fango sul parabrezza
 [wipers 52]
 How much mud lands on the windshield. Spinning tyres and driving into mud or water splash the glass.
 Quanto fango finisce sul parabrezza. Le ruote che slittano e il passaggio nel fango o nell'acqua schizzano il vetro.
+
+[wipers 55]
+Automatic wipers
+Tergicristalli automatici
+
+[wipers 56]
+With the Wipers key at off, the wipers wipe when the glass needs it. They clean mud by themselves and the washer does nothing.
+Con il tasto dei tergicristalli su spenti, puliscono quando il vetro ne ha bisogno. Tolgono il fango da soli e il lavavetri non fa nulla.
 
 [wipers 10]
 Washer fluid
@@ -344,22 +356,6 @@ Un'altra mod potrebbe interferire: vedi sr_wipers.log
 [wipers 42]
 The file sr_wipers.asi is missing.
 Manca il file sr_wipers.asi.
-
-[wipers 53]
-Wipers automatic
-Tergicristalli automatici
-
-[wipers 43]
-Wipers off
-Tergicristalli spenti
-
-[wipers 44]
-Wipers slow
-Tergicristalli lenti
-
-[wipers 45]
-Wipers fast
-Tergicristalli veloci
 
 [wipers 46]
 Wipers
