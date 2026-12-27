@@ -1,0 +1,394 @@
+Simplified Chinese. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+只能在主菜单的“模组”中更改。
+
+[core 2]
+Press a key
+请按一个键
+
+[core 3]
+or
+或
+
+[core 4]
+D-pad up
+方向键上
+
+[core 5]
+D-pad down
+方向键下
+
+[core 6]
+D-pad left
+方向键左
+
+[core 7]
+D-pad right
+方向键右
+
+[core 8]
+left stick
+左摇杆
+
+[core 9]
+right stick
+右摇杆
+
+[core 10]
+Cross
+叉键
+
+[core 11]
+Circle
+圆圈键
+
+[core 12]
+Square
+方块键
+
+[core 13]
+Triangle
+三角键
+
+[core 14]
+The same key is also {1}.
+此按键也用于“{1}”。
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+用左右选择键盘或控制器，然后按下进行更改。
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+键盘：按下新按键。Esc保留原按键，Delete恢复默认，Backspace清除按键。
+
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+方向盘：选择键盘一侧，然后按下方向盘上的按钮。原按键仍然有效。
+
+[core 17]
+To change the controller button
+更改控制器按键：
+
+[core 18]
+Press a button
+请按一个按键
+
+[core 19]
+Keyboard
+键盘
+
+[core 20]
+Controller
+控制器
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+未安装模组。请将.srmod文件放入scripts/srmods文件夹，然后重启游戏。
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+按下新按键。如需组合键，按住第一个再按第二个。不按则保留原按键。在此行按住左可恢复默认，按住右可清除按键。
+
+[core 23]
+The same controller button is also {1}.
+此控制器按键也用于“{1}”。
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+仅在卡车外有效，因此可以使用驾驶时另有用途的按键。
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+单独使用一个按键时，驾驶中该按键原有的游戏功能会失效。
+
+[core 26]
+Can't use {1}
+无法使用{1}
+
+[core 27]
+{1} had an error and is off until you load again
+“{1}”出错，重新读取存档前将保持关闭
+
+[core 49]
+Wheel button {1}
+方向盘按钮{1}
+
+[core 28]
+type
+输入
+
+[core 29]
+delete
+删除
+
+[core 30]
+space
+空格
+
+[core 31]
+capital
+大写
+
+[core 32]
+done
+完成
+
+[core 33]
+cancel
+取消
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+支持开启时，由Next Gen Gameplay负责此功能。
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+“Next Gen Gameplay支持”开启时不使用。
+
+[core 36]
+Needs Clutch on.
+需要开启“离合器”。
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+需要开启“离合器”或“Next Gen Gameplay支持”。
+
+[core 38]
+Needs Stall in high gears on.
+需要开启“高挡位熄火”。
+
+[core 39]
+The pedals always start the engine with Clutch off.
+“离合器”关闭时，踩踏板总会启动引擎。
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+“Next Gen Gameplay支持”开启时，踩踏板总会启动引擎。
+
+[core 41]
+Not used with the Automatic shift pattern.
+换挡布局为“自动挡”时不使用。
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+换挡布局为“自动挡”且“Next Gen Gameplay支持”开启时，踩踏板总会启动引擎。
+
+[core 43]
+Needs Money shift damage on.
+需要开启“错挡超转损坏”。
+
+[core 44]
+Not used with Hold brake to reverse on.
+“按住刹车倒车”开启时不使用。
+
+[core 47]
+Gauges Overhaul does this. Its own Cab gauge fix is on.
+此功能由Gauges Overhaul提供，其“驾驶室仪表修正”选项已开启。
+
+[core 51]
+Needs Mud on the windshield on.
+需要开启“挡风玻璃上的泥浆”。
+
+[core 52]
+Needs Washer fluid on.
+需要开启“玻璃水”。
+
+[core 53]
+Needs Finer rain and snow on.
+需要开启“更细的雨雪”。
+
+[core 54]
+Only used with Weather on As the map has it.
+仅在“天气”设为“按地图原样”时使用。
+
+[wipers 1]
+Weather Effects Overhaul
+Weather Effects Overhaul
+
+[wipers 2]
+Weather you can choose, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
+天气可以自己选，挡风玻璃上会有雨、雪和泥浆，雨刮器也真正能用。雨刮器按键依次切换关闭、慢速、快速，再回到关闭，熄火时也能用。每辆卡车保留自己的设置。按键在下方。
+
+[wipers 3]
+Mud on the windshield
+挡风玻璃上的泥浆
+
+[wipers 4]
+Spinning tyres and driving into mud or water splash the glass.
+轮胎打滑以及驶入泥浆或水中会溅到玻璃上。
+
+[wipers 5]
+A little
+少量
+
+[wipers 6]
+Medium
+中
+
+[wipers 7]
+A lot
+大量
+
+[wipers 8]
+Mud spray
+泥浆飞溅
+
+[wipers 9]
+How much mud lands on the windshield.
+有多少泥浆落在挡风玻璃上。
+
+[wipers 10]
+Washer fluid
+玻璃水
+
+[wipers 11]
+On: the wipers smear mud and the washer cleans it off. Off: the wipers clean mud by themselves and the washer does nothing.
+开启：雨刮器会把泥浆抹开，由喷水器洗掉。关闭：雨刮器自己就能刮净泥浆，喷水器不起作用。
+
+[wipers 12]
+Wipe after washing
+喷水后刮拭
+
+[wipers 13]
+When you let go of the washer key, the wipers wipe twice.
+松开喷水按键后，雨刮器会刮两次。
+
+[wipers 14]
+Weather on the truck
+卡车上的天气效果
+
+[wipers 15]
+Rain wets the rest of the truck and snow settles on it. On maps without snow it covers trucks, trees and the ground for a short time, then melts. Snow on the ground needs Finer rain and snow on.
+雨会淋湿卡车的其他部分，雪会落在上面。在没有雪的地图上，雪会短时间覆盖卡车、树木和地面，然后融化。地面积雪需要开启“更细的雨雪”。
+
+[wipers 16]
+As the map has it
+按地图原样
+
+[wipers 17]
+Changes by itself
+自动变化
+
+[wipers 18]
+Clear
+晴
+
+[wipers 19]
+Cloudy
+多云
+
+[wipers 20]
+Fog
+雾
+
+[wipers 21]
+Light rain or snow
+小雨或小雪
+
+[wipers 22]
+Rain or snow
+雨或雪
+
+[wipers 23]
+Downpour or blizzard
+暴雨或暴风雪
+
+[wipers 24]
+Weather
+天气
+
+[wipers 48]
+The sky, fog, rain and snow. Changes by itself: a few minutes of each, on any map. It rains on green maps, now and then it snows, and it snows on snowy ones.
+天空、雾、雨和雪。自动变化：在任何地图上，每种天气持续几分钟。绿色地图下雨，偶尔下雪；雪地地图下雪。
+
+[wipers 26]
+Changing rain
+变化的雨势
+
+[wipers 27]
+Rain gets lighter and heavier, up to a downpour.
+雨势时小时大，最大可到暴雨。
+
+[wipers 28]
+Finer rain and snow
+更细的雨雪
+
+[wipers 29]
+Raindrops and snowflakes in the air are finer and move with the wind, in place of the game's.
+空中的雨滴和雪花更细，会随风移动，取代游戏原有的效果。
+
+[wipers 30]
+Stickier mud in rain
+雨天泥浆更黏
+
+[wipers 31]
+Mud gets stickier the longer it rains, and dries when the rain stops. Sticky mud slows the truck down and the tyres grip less in it. Better tyres stay better. In co-op it only counts for players who have it on.
+雨下得越久泥浆越黏，雨停后会变干。黏泥会拖慢卡车，轮胎在其中的抓地力也更差。好轮胎依然更好。合作模式中只对开启此项的玩家有效。
+
+[wipers 32]
+Close
+近
+
+[wipers 33]
+Normal
+正常
+
+[wipers 34]
+Far
+远
+
+[wipers 35]
+Rain splashes
+雨滴飞溅
+
+[wipers 36]
+How far from you raindrops splash on the ground. Lower it if rain slows the game down.
+离你多远的雨滴会在地面溅起水花。如果下雨时游戏变慢，请调低。
+
+[wipers 37]
+Test keys
+测试按键
+
+[wipers 38]
+Keys to play with the weather while you drive, and a line at the bottom that says what's on. F8: next weather (Shift+F8 back). F6: another sky. F7: fast changes. F9: mud on the glass, then clean. F10: soaked ground.
+驾驶时用来切换天气的按键，屏幕底部有一行显示当前状态。F8：下一种天气（Shift+F8返回）。F6：换一种天空。F7：快速变化。F9：玻璃上加泥浆，再按则干净。F10：湿透的地面。
+
+[wipers 39]
+Weather Effects Overhaul is off.
+Weather Effects Overhaul已关闭。
+
+[wipers 40]
+It needs the current Steam version of the game.
+它需要游戏当前的Steam版本。
+
+[wipers 41]
+Another mod may be in the way: see sr_wipers.log
+可能与其他模组冲突：请查看sr_wipers.log
+
+[wipers 42]
+The file sr_wipers.asi is missing.
+缺少文件sr_wipers.asi。
+
+[wipers 43]
+Wipers off
+雨刮器关闭
+
+[wipers 44]
+Wipers slow
+雨刮器慢速
+
+[wipers 45]
+Wipers fast
+雨刮器快速
+
+[wipers 46]
+Wipers
+雨刮器
+
+[wipers 47]
+Windshield washer
+挡风玻璃喷水器

@@ -1,0 +1,394 @@
+Korean. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+메인 메뉴의 '모드'에서만 변경할 수 있습니다.
+
+[core 2]
+Press a key
+키를 누르세요
+
+[core 3]
+or
+또는
+
+[core 4]
+D-pad up
+방향 패드 위
+
+[core 5]
+D-pad down
+방향 패드 아래
+
+[core 6]
+D-pad left
+방향 패드 왼쪽
+
+[core 7]
+D-pad right
+방향 패드 오른쪽
+
+[core 8]
+left stick
+왼쪽 스틱
+
+[core 9]
+right stick
+오른쪽 스틱
+
+[core 10]
+Cross
+X 버튼
+
+[core 11]
+Circle
+동그라미 버튼
+
+[core 12]
+Square
+네모 버튼
+
+[core 13]
+Triangle
+세모 버튼
+
+[core 14]
+The same key is also {1}.
+같은 키가 '{1}'에도 사용됩니다.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+왼쪽과 오른쪽으로 키보드나 컨트롤러를 고른 뒤 눌러서 변경합니다.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+키보드: 새 키를 누르세요. Esc는 기존 키 유지, Delete는 기본값 복원, Backspace는 지정 해제입니다.
+
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+휠: 키보드 쪽을 고른 뒤 휠의 버튼을 누르세요. 키보드 키도 그대로 작동합니다.
+
+[core 17]
+To change the controller button
+컨트롤러 버튼 변경:
+
+[core 18]
+Press a button
+버튼을 누르세요
+
+[core 19]
+Keyboard
+키보드
+
+[core 20]
+Controller
+컨트롤러
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+설치된 모드가 없습니다. .srmod 파일을 scripts/srmods 폴더에 넣고 게임을 재시작하세요.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+새 버튼을 누르세요. 두 개를 함께 쓰려면 첫 번째를 누른 채 두 번째를 누르세요. 기다리면 기존 버튼이 유지됩니다. 이 줄에서 왼쪽을 길게 누르면 기본값으로 돌아가고, 오른쪽을 길게 누르면 지정이 해제됩니다.
+
+[core 23]
+The same controller button is also {1}.
+같은 컨트롤러 버튼이 '{1}'에도 사용됩니다.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+트럭 밖에서만 작동하므로 운전 중에 다른 기능을 하는 버튼도 쓸 수 있습니다.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+버튼을 단독으로 지정하면 운전 중에는 그 버튼의 원래 기능이 작동하지 않습니다.
+
+[core 26]
+Can't use {1}
+사용할 수 없음: {1}
+
+[core 27]
+{1} had an error and is off until you load again
+'{1}'에 오류가 발생해 다시 불러올 때까지 꺼집니다
+
+[core 49]
+Wheel button {1}
+휠 버튼 {1}
+
+[core 28]
+type
+입력
+
+[core 29]
+delete
+지우기
+
+[core 30]
+space
+띄어쓰기
+
+[core 31]
+capital
+대문자
+
+[core 32]
+done
+완료
+
+[core 33]
+cancel
+취소
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+지원이 켜져 있는 동안에는 Next Gen Gameplay가 이 기능을 맡습니다.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+'Next Gen Gameplay 지원'이 켜져 있으면 사용되지 않습니다.
+
+[core 36]
+Needs Clutch on.
+'클러치'를 켜야 합니다.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+'클러치' 또는 'Next Gen Gameplay 지원'을 켜야 합니다.
+
+[core 38]
+Needs Stall in high gears on.
+'고단 기어에서 시동 꺼짐'을 켜야 합니다.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+'클러치'가 꺼져 있으면 항상 페달로 시동이 걸립니다.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+'Next Gen Gameplay 지원'이 켜져 있으면 항상 페달로 시동이 걸립니다.
+
+[core 41]
+Not used with the Automatic shift pattern.
+변속 패턴이 '자동'이면 사용되지 않습니다.
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+변속 패턴이 '자동'이고 'Next Gen Gameplay 지원'이 켜져 있으면 항상 페달로 시동이 걸립니다.
+
+[core 43]
+Needs Money shift damage on.
+'과회전 변속 손상'을 켜야 합니다.
+
+[core 44]
+Not used with Hold brake to reverse on.
+'브레이크를 길게 눌러 후진'이 켜져 있으면 사용되지 않습니다.
+
+[core 47]
+Gauges Overhaul does this. Its own Cab gauge fix is on.
+Gauges Overhaul가 이 기능을 합니다. 그쪽의 “운전석 계기 수정” 옵션이 켜져 있습니다.
+
+[core 51]
+Needs Mud on the windshield on.
+'앞유리의 진흙'을 켜야 합니다.
+
+[core 52]
+Needs Washer fluid on.
+'워셔액'을 켜야 합니다.
+
+[core 53]
+Needs Finer rain and snow on.
+'더 고운 비와 눈'을 켜야 합니다.
+
+[core 54]
+Only used with Weather on As the map has it.
+'날씨'가 '맵 그대로'일 때만 사용됩니다.
+
+[wipers 1]
+Weather Effects Overhaul
+Weather Effects Overhaul
+
+[wipers 2]
+Weather you can choose, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
+날씨를 고를 수 있고, 앞유리에 비와 눈과 진흙이 묻으며, 와이퍼가 실제로 작동합니다. 와이퍼 키를 누르면 꺼짐, 느리게, 빠르게, 다시 꺼짐 순으로 바뀌며 엔진이 꺼져 있어도 됩니다. 설정은 트럭마다 유지됩니다. 키는 아래에 있습니다.
+
+[wipers 3]
+Mud on the windshield
+앞유리의 진흙
+
+[wipers 4]
+Spinning tyres and driving into mud or water splash the glass.
+타이어가 헛돌거나 진흙이나 물에 들어가면 유리에 튑니다.
+
+[wipers 5]
+A little
+조금
+
+[wipers 6]
+Medium
+중간
+
+[wipers 7]
+A lot
+많이
+
+[wipers 8]
+Mud spray
+진흙 튐
+
+[wipers 9]
+How much mud lands on the windshield.
+앞유리에 묻는 진흙의 양입니다.
+
+[wipers 10]
+Washer fluid
+워셔액
+
+[wipers 11]
+On: the wipers smear mud and the washer cleans it off. Off: the wipers clean mud by themselves and the washer does nothing.
+켬: 와이퍼는 진흙을 번지게 하고 워셔가 씻어 냅니다. 끔: 와이퍼만으로 진흙이 닦이고 워셔는 아무 일도 하지 않습니다.
+
+[wipers 12]
+Wipe after washing
+세척 후 닦기
+
+[wipers 13]
+When you let go of the washer key, the wipers wipe twice.
+워셔 키를 놓으면 와이퍼가 두 번 닦습니다.
+
+[wipers 14]
+Weather on the truck
+트럭에 내리는 날씨
+
+[wipers 15]
+Rain wets the rest of the truck and snow settles on it. On maps without snow it covers trucks, trees and the ground for a short time, then melts. Snow on the ground needs Finer rain and snow on.
+비는 트럭의 나머지 부분도 적시고 눈은 그 위에 쌓입니다. 눈이 없는 맵에서는 잠시 트럭과 나무와 땅을 덮었다가 녹습니다. 땅에 쌓이는 눈은 '더 고운 비와 눈'을 켜야 합니다.
+
+[wipers 16]
+As the map has it
+맵 그대로
+
+[wipers 17]
+Changes by itself
+저절로 바뀜
+
+[wipers 18]
+Clear
+맑음
+
+[wipers 19]
+Cloudy
+흐림
+
+[wipers 20]
+Fog
+안개
+
+[wipers 21]
+Light rain or snow
+약한 비 또는 눈
+
+[wipers 22]
+Rain or snow
+비 또는 눈
+
+[wipers 23]
+Downpour or blizzard
+폭우 또는 눈보라
+
+[wipers 24]
+Weather
+날씨
+
+[wipers 48]
+The sky, fog, rain and snow. Changes by itself: a few minutes of each, on any map. It rains on green maps, now and then it snows, and it snows on snowy ones.
+하늘, 안개, 비, 눈입니다. 저절로 바뀜: 어느 맵에서나 각각 몇 분씩 이어집니다. 푸른 맵에는 비가 내리고 가끔 눈도 내립니다. 눈 덮인 맵에는 눈이 내립니다.
+
+[wipers 26]
+Changing rain
+변하는 비
+
+[wipers 27]
+Rain gets lighter and heavier, up to a downpour.
+비가 약해졌다 강해졌다 하며 폭우까지 됩니다.
+
+[wipers 28]
+Finer rain and snow
+더 고운 비와 눈
+
+[wipers 29]
+Raindrops and snowflakes in the air are finer and move with the wind, in place of the game's.
+공중의 빗방울과 눈송이가 게임의 것보다 더 곱고 바람에 따라 움직입니다.
+
+[wipers 30]
+Stickier mud in rain
+비 올 때 더 끈적한 진흙
+
+[wipers 31]
+Mud gets stickier the longer it rains, and dries when the rain stops. Sticky mud slows the truck down and the tyres grip less in it. Better tyres stay better. In co-op it only counts for players who have it on.
+비가 오래 내릴수록 진흙이 끈적해지고 비가 그치면 마릅니다. 끈적한 진흙에서는 트럭이 느려지고 타이어 접지력이 떨어집니다. 좋은 타이어는 여전히 더 좋습니다. 협동 플레이에서는 이 설정을 켠 플레이어에게만 적용됩니다.
+
+[wipers 32]
+Close
+가까이
+
+[wipers 33]
+Normal
+보통
+
+[wipers 34]
+Far
+멀리
+
+[wipers 35]
+Rain splashes
+빗방울 튐
+
+[wipers 36]
+How far from you raindrops splash on the ground. Lower it if rain slows the game down.
+빗방울이 땅에 튀는 모습이 보이는 거리입니다. 비 때문에 게임이 느려지면 낮추세요.
+
+[wipers 37]
+Test keys
+테스트 키
+
+[wipers 38]
+Keys to play with the weather while you drive, and a line at the bottom that says what's on. F8: next weather (Shift+F8 back). F6: another sky. F7: fast changes. F9: mud on the glass, then clean. F10: soaked ground.
+운전하면서 날씨를 바꿔 보는 키와, 무엇이 켜져 있는지 알려 주는 화면 아래 줄입니다. F8: 다음 날씨(Shift+F8 이전). F6: 다른 하늘. F7: 빠른 변화. F9: 유리에 진흙, 다시 누르면 깨끗하게. F10: 흠뻑 젖은 땅.
+
+[wipers 39]
+Weather Effects Overhaul is off.
+Weather Effects Overhaul가 꺼져 있습니다.
+
+[wipers 40]
+It needs the current Steam version of the game.
+게임의 현재 Steam 버전이 필요합니다.
+
+[wipers 41]
+Another mod may be in the way: see sr_wipers.log
+다른 모드와 충돌하는 것 같습니다. sr_wipers.log를 확인하세요
+
+[wipers 42]
+The file sr_wipers.asi is missing.
+sr_wipers.asi 파일이 없습니다.
+
+[wipers 43]
+Wipers off
+와이퍼 꺼짐
+
+[wipers 44]
+Wipers slow
+와이퍼 느리게
+
+[wipers 45]
+Wipers fast
+와이퍼 빠르게
+
+[wipers 46]
+Wipers
+와이퍼
+
+[wipers 47]
+Windshield washer
+앞유리 워셔

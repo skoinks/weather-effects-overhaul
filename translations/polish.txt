@@ -1,0 +1,394 @@
+Polish. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+Można zmienić tylko w menu głównym, w sekcji MODY.
+
+[core 2]
+Press a key
+Naciśnij klawisz
+
+[core 3]
+or
+lub
+
+[core 4]
+D-pad up
+krzyżak w górę
+
+[core 5]
+D-pad down
+krzyżak w dół
+
+[core 6]
+D-pad left
+krzyżak w lewo
+
+[core 7]
+D-pad right
+krzyżak w prawo
+
+[core 8]
+left stick
+lewy drążek
+
+[core 9]
+right stick
+prawy drążek
+
+[core 10]
+Cross
+Krzyżyk
+
+[core 11]
+Circle
+Kółko
+
+[core 12]
+Square
+Kwadrat
+
+[core 13]
+Triangle
+Trójkąt
+
+[core 14]
+The same key is also {1}.
+Ten sam klawisz to także: {1}.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+W lewo i w prawo wybierasz klawiaturę lub kontroler. Potem naciśnij, aby zmienić.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+Klawiatura: naciśnij nowy klawisz. Esc zostawia stary. Delete przywraca pierwotny. Backspace usuwa przypisanie.
+
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+Kierownica: wybierz stronę klawiatury i naciśnij przycisk na kierownicy. Klawisz nadal działa.
+
+[core 17]
+To change the controller button
+Aby zmienić przycisk kontrolera,
+
+[core 18]
+Press a button
+Naciśnij przycisk
+
+[core 19]
+Keyboard
+Klawiatura
+
+[core 20]
+Controller
+Kontroler
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Brak zainstalowanych modów. Umieść pliki .srmod w folderze scripts/srmods i uruchom grę ponownie.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+naciśnij nowy. Aby użyć dwóch naraz, przytrzymaj pierwszy i naciśnij drugi. Poczekaj, aby zostawić stary. W tym wierszu przytrzymaj w lewo, aby przywrócić pierwotny, lub w prawo, aby usunąć przypisanie.
+
+[core 23]
+The same controller button is also {1}.
+Ten sam przycisk kontrolera to także: {1}.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+Działa tylko poza pojazdem, więc może to być przycisk, który podczas jazdy robi coś innego.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+Pojedynczy przycisk przestaje podczas jazdy robić to, do czego używa go gra.
+
+[core 26]
+Can't use {1}
+Nie można użyć: {1}
+
+[core 27]
+{1} had an error and is off until you load again
+{1}: wystąpił błąd, wyłączono do następnego wczytania gry
+
+[core 49]
+Wheel button {1}
+Przycisk kierownicy {1}
+
+[core 28]
+type
+wpisz
+
+[core 29]
+delete
+usuń
+
+[core 30]
+space
+spacja
+
+[core 31]
+capital
+wielka litera
+
+[core 32]
+done
+gotowe
+
+[core 33]
+cancel
+anuluj
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+Robi to Next Gen Gameplay, gdy jego obsługa jest włączona.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+Nie działa przy włączonej opcji „Obsługa Next Gen Gameplay”.
+
+[core 36]
+Needs Clutch on.
+Wymaga opcji „Sprzęgło”.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+Wymaga opcji „Sprzęgło” lub „Obsługa Next Gen Gameplay”.
+
+[core 38]
+Needs Stall in high gears on.
+Wymaga opcji „Gaśnięcie na wysokich biegach”.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+Przy wyłączonej opcji „Sprzęgło” pedały zawsze uruchamiają silnik.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+Przy włączonej opcji „Obsługa Next Gen Gameplay” pedały zawsze uruchamiają silnik.
+
+[core 41]
+Not used with the Automatic shift pattern.
+Nie działa z układem biegów „Automatyczny”.
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+Z układem biegów „Automatyczny” i opcją „Obsługa Next Gen Gameplay” pedały zawsze uruchamiają silnik.
+
+[core 43]
+Needs Money shift damage on.
+Wymaga opcji „Uszkodzenia od złej redukcji”.
+
+[core 44]
+Not used with Hold brake to reverse on.
+Nie działa przy włączonej opcji „Cofanie hamulcem”.
+
+[core 47]
+Gauges Overhaul does this. Its own Cab gauge fix is on.
+Robi to Gauges Overhaul. Jego opcja „Poprawka zegarów w kabinie” jest włączona.
+
+[core 51]
+Needs Mud on the windshield on.
+Wymaga opcji „Błoto na szybie”.
+
+[core 52]
+Needs Washer fluid on.
+Wymaga opcji „Płyn do spryskiwacza”.
+
+[core 53]
+Needs Finer rain and snow on.
+Wymaga opcji „Drobniejszy deszcz i śnieg”.
+
+[core 54]
+Only used with Weather on As the map has it.
+Działa tylko, gdy „Pogoda” jest ustawiona na „Taka jak na mapie”.
+
+[wipers 1]
+Weather Effects Overhaul
+Weather Effects Overhaul
+
+[wipers 2]
+Weather you can choose, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
+Pogoda do wyboru, z deszczem, śniegiem i błotem na szybie oraz wycieraczkami, które działają. Klawisz wycieraczek przełącza z wyłączonych na wolne, szybkie i znów wyłączone, także przy wyłączonym silniku. Każdy pojazd pamięta swoje ustawienie. Klawisze są poniżej.
+
+[wipers 3]
+Mud on the windshield
+Błoto na szybie
+
+[wipers 4]
+Spinning tyres and driving into mud or water splash the glass.
+Buksujące opony oraz wjazd w błoto lub wodę ochlapują szybę.
+
+[wipers 5]
+A little
+Trochę
+
+[wipers 6]
+Medium
+Średnio
+
+[wipers 7]
+A lot
+Dużo
+
+[wipers 8]
+Mud spray
+Rozbryzgi błota
+
+[wipers 9]
+How much mud lands on the windshield.
+Ile błota trafia na szybę.
+
+[wipers 10]
+Washer fluid
+Płyn do spryskiwacza
+
+[wipers 11]
+On: the wipers smear mud and the washer cleans it off. Off: the wipers clean mud by themselves and the washer does nothing.
+Wł.: wycieraczki rozmazują błoto, a spryskiwacz je zmywa. Wył.: wycieraczki same usuwają błoto, a spryskiwacz nic nie robi.
+
+[wipers 12]
+Wipe after washing
+Wycieranie po spryskaniu
+
+[wipers 13]
+When you let go of the washer key, the wipers wipe twice.
+Po puszczeniu klawisza spryskiwacza wycieraczki przecierają szybę dwa razy.
+
+[wipers 14]
+Weather on the truck
+Pogoda na pojeździe
+
+[wipers 15]
+Rain wets the rest of the truck and snow settles on it. On maps without snow it covers trucks, trees and the ground for a short time, then melts. Snow on the ground needs Finer rain and snow on.
+Deszcz moczy resztę pojazdu, a śnieg na nim osiada. Na mapach bez śniegu pokrywa na krótko pojazdy, drzewa i ziemię, a potem topnieje. Śnieg na ziemi wymaga opcji „Drobniejszy deszcz i śnieg”.
+
+[wipers 16]
+As the map has it
+Taka jak na mapie
+
+[wipers 17]
+Changes by itself
+Zmienia się sama
+
+[wipers 18]
+Clear
+Bezchmurnie
+
+[wipers 19]
+Cloudy
+Pochmurno
+
+[wipers 20]
+Fog
+Mgła
+
+[wipers 21]
+Light rain or snow
+Lekki deszcz lub śnieg
+
+[wipers 22]
+Rain or snow
+Deszcz lub śnieg
+
+[wipers 23]
+Downpour or blizzard
+Ulewa lub zamieć
+
+[wipers 24]
+Weather
+Pogoda
+
+[wipers 48]
+The sky, fog, rain and snow. Changes by itself: a few minutes of each, on any map. It rains on green maps, now and then it snows, and it snows on snowy ones.
+Niebo, mgła, deszcz i śnieg. Zmienia się sama: po kilka minut każdej, na dowolnej mapie. Na zielonych mapach pada deszcz, a czasem śnieg. Na zaśnieżonych pada śnieg.
+
+[wipers 26]
+Changing rain
+Zmienny deszcz
+
+[wipers 27]
+Rain gets lighter and heavier, up to a downpour.
+Deszcz słabnie i nasila się, aż do ulewy.
+
+[wipers 28]
+Finer rain and snow
+Drobniejszy deszcz i śnieg
+
+[wipers 29]
+Raindrops and snowflakes in the air are finer and move with the wind, in place of the game's.
+Krople i płatki śniegu w powietrzu są drobniejsze i poruszają się z wiatrem. Zastępują te z gry.
+
+[wipers 30]
+Stickier mud in rain
+Bardziej lepkie błoto w deszczu
+
+[wipers 31]
+Mud gets stickier the longer it rains, and dries when the rain stops. Sticky mud slows the truck down and the tyres grip less in it. Better tyres stay better. In co-op it only counts for players who have it on.
+Im dłużej pada, tym bardziej lepkie jest błoto, a gdy deszcz ustanie, wysycha. Lepkie błoto spowalnia pojazd, a opony mają w nim gorszą przyczepność. Lepsze opony pozostają lepsze. W trybie współpracy liczy się tylko dla graczy, którzy mają to włączone.
+
+[wipers 32]
+Close
+Blisko
+
+[wipers 33]
+Normal
+Normalne
+
+[wipers 34]
+Far
+Daleko
+
+[wipers 35]
+Rain splashes
+Rozbryzgi deszczu
+
+[wipers 36]
+How far from you raindrops splash on the ground. Lower it if rain slows the game down.
+Jak daleko od ciebie krople rozbryzgują się na ziemi. Zmniejsz, jeśli deszcz spowalnia grę.
+
+[wipers 37]
+Test keys
+Klawisze testowe
+
+[wipers 38]
+Keys to play with the weather while you drive, and a line at the bottom that says what's on. F8: next weather (Shift+F8 back). F6: another sky. F7: fast changes. F9: mud on the glass, then clean. F10: soaked ground.
+Klawisze do zabawy pogodą podczas jazdy oraz wiersz na dole, który pokazuje, co jest włączone. F8: następna pogoda (Shift+F8 wstecz). F6: inne niebo. F7: szybkie zmiany. F9: błoto na szybie, potem czysto. F10: przemoczona ziemia.
+
+[wipers 39]
+Weather Effects Overhaul is off.
+Weather Effects Overhaul jest wyłączony.
+
+[wipers 40]
+It needs the current Steam version of the game.
+Wymaga aktualnej wersji gry ze Steam.
+
+[wipers 41]
+Another mod may be in the way: see sr_wipers.log
+Może przeszkadzać inny mod: zobacz sr_wipers.log
+
+[wipers 42]
+The file sr_wipers.asi is missing.
+Brakuje pliku sr_wipers.asi.
+
+[wipers 43]
+Wipers off
+Wycieraczki wyłączone
+
+[wipers 44]
+Wipers slow
+Wycieraczki wolne
+
+[wipers 45]
+Wipers fast
+Wycieraczki szybkie
+
+[wipers 46]
+Wipers
+Wycieraczki
+
+[wipers 47]
+Windshield washer
+Spryskiwacz szyby

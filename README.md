@@ -1,0 +1,119 @@
+# Weather Effects Overhaul
+
+![Weather Effects Overhaul](images/banner.png)
+
+Working wipers, rain, snow and mud on the windshield, and weather you can choose on any map in SnowRunner. Your game files are not changed.
+
+![Snow clears up and turns to rain](images/snow_to_rain.gif)
+
+- The wipers work on all 120 trucks in the game, in the cab and from outside. On trucks from other mods they work if the mod can find the blades.
+- Raindrops run down the glass, and hard rain blurs the view until the wipers pass. Snow settles on the glass.
+- Spinning tyres and driving into mud or water splash the glass. The washer cleans it.
+- You can choose the weather: clear, cloudy, fog, light rain or snow, rain or snow, and downpour or blizzard. It can also change by itself.
+- The weather changes slowly, over about 45 seconds.
+- Rain wets the truck and snow settles on it. On maps without snow, it covers trucks, trees and the ground for a short time and then melts.
+- Raindrops and snowflakes in the air are finer and move with the wind.
+- As an option, mud gets stickier the longer it rains.
+
+![Wipers in heavy rain, seen from the cab](images/heavy_rain_wipers.gif)
+
+![Mud lands on the windshield, then the washer and the wipers clean it](images/mud_spray_and_clean.gif)
+
+## Keys
+
+| What | Keyboard | Controller |
+|---|---|---|
+| Wipers: off, slow, fast, off | Numpad 1 | D-pad left + LB |
+| Windshield washer, tap or hold | Numpad 3 | none |
+
+You can change them in MODS. The wipers and the washer also work with the engine off. Each truck keeps its wiper setting.
+
+On a PlayStation controller, D-pad left is the game's engine button, so the wipers have no button at first. Choose one in MODS.
+
+## Settings
+
+They are under **MODS**, in the main menu or the in-game Settings.
+
+| Setting | Default | What it does |
+|---|---|---|
+| Mud on the windshield | On | Spinning tyres and driving into mud or water splash the glass |
+| Mud spray | Medium | How much mud lands on the windshield: A little, Medium or A lot |
+| Washer fluid | On | On: the wipers smear mud and the washer cleans it off. Off: the wipers clean mud by themselves and the washer does nothing |
+| Wipe after washing | On | When you let go of the washer key, the wipers wipe twice |
+| Weather on the truck | On | Rain wets the rest of the truck and snow settles on it. Also the snow on maps without snow. Snow on the ground needs Finer rain and snow on |
+| Weather | As the map has it | Choose one kind, or Changes by itself for a few minutes of each. It rains on green maps, now and then it snows, and it snows on snowy ones |
+| Changing rain | On | Rain gets lighter and heavier, up to a downpour. Only used with Weather on As the map has it |
+| Finer rain and snow | On | Finer raindrops and snowflakes in the air, in place of the game's |
+| Stickier mud in rain | Off | Mud gets stickier the longer it rains, and dries when the rain stops. It slows the truck down and the tyres grip less in it |
+| Rain splashes | Normal | How far from you raindrops splash on the ground. Lower it if rain slows the game down |
+| Test keys | Off | Keys to play with the weather while you drive, see below |
+
+**Test keys:** F8 is the next weather and Shift+F8 the one before. F6 is another sky, F7 makes changes fast, F9 puts mud on the glass and then cleans it, and
+F10 soaks the ground. A line at the bottom of the screen says what's on. It hides with the game's HUD.
+
+## With other mods
+
+- **Next Gen Gameplay:** works with it. Its Tire Inflation mod changes how tyres grip in mud, and Stickier mud in rain adds to that.
+- **[Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul):** works with it.
+
+## Requirements
+
+- SnowRunner on PC, the current Steam version. With another version the mod stays off and says so.
+- [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader), 64-bit, as `dinput8.dll` in `SnowRunner\Sources\Bin`.
+
+Sideloader, the mod loader, is included.
+
+## Install
+
+1. Close the game.
+2. Download the zip from Releases.
+3. Copy its `scripts` folder into `SnowRunner\Sources\Bin`.
+4. Start the game. **MODS** in the main menu has the settings and the keys.
+
+On Linux or a Steam Deck, Proton doesn't load `dinput8.dll` by itself. In Steam, set the game's launch options to:
+
+```
+WINEDLLOVERRIDES="dinput8=n,b" %command%
+```
+
+To update, copy the new `scripts` folder over the old one.
+
+`srloader.asi` is the same file in all my mods, so replace the one you have. The newest version is always on the
+[Sideloader page](https://github.com/skoinks/sideloader/releases/latest).
+
+To uninstall, delete `scripts\srmods\wipers.srmod` and `scripts\sr_wipers.asi`. If you have no other Sideloader mods, delete `scripts\srloader.asi` too.
+
+## Known limits
+
+- On trucks from other mods, blades that are one piece with the cab stay still. If the mod can't find the windshield, there's no rain on it.
+- Only the truck you're in uses its wipers.
+- Co-op is untested.
+
+## Languages
+
+The mod follows the game's language: English, Brazilian Portuguese, Chinese (Simplified and Traditional), Czech, French, German, Italian, Japanese, Korean, Polish and Spanish.
+
+The translations are made by AI, and corrections are welcome. The texts are in [translations](translations): open an issue here or leave a
+comment on mod.io with the better wording.
+
+## Problems
+
+- **No MODS entry in the main menu:** check that `dinput8.dll` is next to `SnowRunner.exe`, and `srloader.asi` is in
+  `Sources\Bin\scripts`.
+- **The wipers don't move:** check that `sr_wipers.asi` is in `Sources\Bin\scripts` too. If it is, `sr_wipers.log` says what went wrong.
+- **Rain slows the game down:** set Rain splashes to Close.
+
+Report problems in Issues and attach `srloader.log` and `sr_wipers.log` from `Documents\My Games\SnowRunner`.
+
+## My other mods
+
+- [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul): real gear shifters
+- [Overdue Maintenance](https://github.com/skoinks/overdue-maintenance): QoL and bugfix pack for SnowRunner
+- [Gauges Overhaul](https://github.com/skoinks/exterior-gauges): the truck's own dials in the outside view
+- [Walk Around](https://github.com/skoinks/walk-around): get out of the truck and walk
+- [Tank Tracks](https://github.com/skoinks/tank-tracks): tracked vehicles
+- [Sideloader](https://github.com/skoinks/sideloader): the mod loader, included in the zip
+
+## Terms
+
+Free to use. Please don't reupload or modify it. The source code is not included.

@@ -1,0 +1,394 @@
+Czech. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+Lze změnit pouze v hlavní nabídce v části MODY.
+
+[core 2]
+Press a key
+Stiskni klávesu
+
+[core 3]
+or
+nebo
+
+[core 4]
+D-pad up
+D-pad nahoru
+
+[core 5]
+D-pad down
+D-pad dolů
+
+[core 6]
+D-pad left
+D-pad doleva
+
+[core 7]
+D-pad right
+D-pad doprava
+
+[core 8]
+left stick
+levá páčka
+
+[core 9]
+right stick
+pravá páčka
+
+[core 10]
+Cross
+Křížek
+
+[core 11]
+Circle
+Kolečko
+
+[core 12]
+Square
+Čtverec
+
+[core 13]
+Triangle
+Trojúhelník
+
+[core 14]
+The same key is also {1}.
+Stejná klávesa je také: {1}.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+Doleva a doprava vybereš klávesnici nebo ovladač. Stisknutím pak změníš.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+Klávesnice: stiskni novou klávesu. Esc ponechá starou. Delete vrátí původní. Backspace nenechá žádnou.
+
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+Volant: vyber stranu klávesnice a stiskni tlačítko na volantu. Klávesa funguje dál.
+
+[core 17]
+To change the controller button
+Chceš-li změnit tlačítko ovladače,
+
+[core 18]
+Press a button
+Stiskni tlačítko
+
+[core 19]
+Keyboard
+Klávesnice
+
+[core 20]
+Controller
+Ovladač
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Nejsou nainstalované žádné mody. Vlož soubory .srmod do složky scripts/srmods a restartuj hru.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+stiskni nové. Pro dvě najednou podrž první a stiskni druhé. Počkej, chceš-li ponechat staré. Na tomto řádku podrž doleva pro původní nebo doprava pro žádné.
+
+[core 23]
+The same controller button is also {1}.
+Stejné tlačítko ovladače je také: {1}.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+Funguje jen mimo auto, takže to může být tlačítko, které při jízdě dělá něco jiného.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+Samostatné tlačítko přestane při jízdě dělat to, k čemu ho používá hra.
+
+[core 26]
+Can't use {1}
+Nelze použít: {1}
+
+[core 27]
+{1} had an error and is off until you load again
+{1}: došlo k chybě, vypnuto do dalšího načtení
+
+[core 49]
+Wheel button {1}
+Tlačítko volantu {1}
+
+[core 28]
+type
+napsat
+
+[core 29]
+delete
+smazat
+
+[core 30]
+space
+mezera
+
+[core 31]
+capital
+velké písmeno
+
+[core 32]
+done
+hotovo
+
+[core 33]
+cancel
+zrušit
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+Tohle dělá Next Gen Gameplay, když je jeho podpora zapnutá.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+Nepoužívá se při zapnuté volbě „Podpora Next Gen Gameplay“.
+
+[core 36]
+Needs Clutch on.
+Vyžaduje volbu „Spojka“.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+Vyžaduje volbu „Spojka“ nebo „Podpora Next Gen Gameplay“.
+
+[core 38]
+Needs Stall in high gears on.
+Vyžaduje volbu „Zhasínání na vysoký stupeň“.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+Při vypnuté volbě „Spojka“ pedály vždy nastartují motor.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+Při zapnuté volbě „Podpora Next Gen Gameplay“ pedály vždy nastartují motor.
+
+[core 41]
+Not used with the Automatic shift pattern.
+Nepoužívá se se schématem řazení „Automatické“.
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+Se schématem řazení „Automatické“ a volbou „Podpora Next Gen Gameplay“ pedály vždy nastartují motor.
+
+[core 43]
+Needs Money shift damage on.
+Vyžaduje volbu „Poškození špatným podřazením“.
+
+[core 44]
+Not used with Hold brake to reverse on.
+Nepoužívá se při zapnuté volbě „Couvání brzdou“.
+
+[core 47]
+Gauges Overhaul does this. Its own Cab gauge fix is on.
+Dělá to Gauges Overhaul. Jeho volba „Oprava budíků v kabině“ je zapnutá.
+
+[core 51]
+Needs Mud on the windshield on.
+Vyžaduje volbu „Bláto na skle“.
+
+[core 52]
+Needs Washer fluid on.
+Vyžaduje volbu „Kapalina do ostřikovače“.
+
+[core 53]
+Needs Finer rain and snow on.
+Vyžaduje volbu „Jemnější déšť a sníh“.
+
+[core 54]
+Only used with Weather on As the map has it.
+Používá se jen s volbou „Počasí“ nastavenou na „Podle mapy“.
+
+[wipers 1]
+Weather Effects Overhaul
+Weather Effects Overhaul
+
+[wipers 2]
+Weather you can choose, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
+Počasí podle tvé volby, s deštěm, sněhem a blátem na čelním skle a se stěrači, které fungují. Klávesa stěračů přepíná z vypnutých na pomalé, rychlé a zpět na vypnuté, i s vypnutým motorem. Každé auto si pamatuje své nastavení. Klávesy jsou níže.
+
+[wipers 3]
+Mud on the windshield
+Bláto na skle
+
+[wipers 4]
+Spinning tyres and driving into mud or water splash the glass.
+Protáčející se pneumatiky a vjezd do bláta nebo vody ohodí sklo.
+
+[wipers 5]
+A little
+Trochu
+
+[wipers 6]
+Medium
+Středně
+
+[wipers 7]
+A lot
+Hodně
+
+[wipers 8]
+Mud spray
+Rozstřik bláta
+
+[wipers 9]
+How much mud lands on the windshield.
+Kolik bláta dopadne na čelní sklo.
+
+[wipers 10]
+Washer fluid
+Kapalina do ostřikovače
+
+[wipers 11]
+On: the wipers smear mud and the washer cleans it off. Off: the wipers clean mud by themselves and the washer does nothing.
+Zap.: stěrače bláto rozmazávají a ostřikovač ho smyje. Vyp.: stěrače setřou bláto samy a ostřikovač nedělá nic.
+
+[wipers 12]
+Wipe after washing
+Setřít po ostřiku
+
+[wipers 13]
+When you let go of the washer key, the wipers wipe twice.
+Když pustíš klávesu ostřikovače, stěrače setřou sklo dvakrát.
+
+[wipers 14]
+Weather on the truck
+Počasí na autě
+
+[wipers 15]
+Rain wets the rest of the truck and snow settles on it. On maps without snow it covers trucks, trees and the ground for a short time, then melts. Snow on the ground needs Finer rain and snow on.
+Déšť smáčí i zbytek auta a sníh se na něm usazuje. Na mapách bez sněhu pokryje na krátkou dobu auta, stromy i zem a pak roztaje. Sníh na zemi vyžaduje volbu „Jemnější déšť a sníh“.
+
+[wipers 16]
+As the map has it
+Podle mapy
+
+[wipers 17]
+Changes by itself
+Mění se samo
+
+[wipers 18]
+Clear
+Jasno
+
+[wipers 19]
+Cloudy
+Zataženo
+
+[wipers 20]
+Fog
+Mlha
+
+[wipers 21]
+Light rain or snow
+Slabý déšť nebo sníh
+
+[wipers 22]
+Rain or snow
+Déšť nebo sníh
+
+[wipers 23]
+Downpour or blizzard
+Liják nebo vánice
+
+[wipers 24]
+Weather
+Počasí
+
+[wipers 48]
+The sky, fog, rain and snow. Changes by itself: a few minutes of each, on any map. It rains on green maps, now and then it snows, and it snows on snowy ones.
+Obloha, mlha, déšť a sníh. Mění se samo: od každého pár minut, na jakékoli mapě. Na zelených mapách prší a občas sněží. Na zasněžených sněží.
+
+[wipers 26]
+Changing rain
+Proměnlivý déšť
+
+[wipers 27]
+Rain gets lighter and heavier, up to a downpour.
+Déšť slábne a sílí, až po liják.
+
+[wipers 28]
+Finer rain and snow
+Jemnější déšť a sníh
+
+[wipers 29]
+Raindrops and snowflakes in the air are finer and move with the wind, in place of the game's.
+Kapky a vločky ve vzduchu jsou jemnější a pohybují se s větrem. Nahrazují ty ze hry.
+
+[wipers 30]
+Stickier mud in rain
+Lepkavější bláto v dešti
+
+[wipers 31]
+Mud gets stickier the longer it rains, and dries when the rain stops. Sticky mud slows the truck down and the tyres grip less in it. Better tyres stay better. In co-op it only counts for players who have it on.
+Čím déle prší, tím je bláto lepkavější, a když přestane, vyschne. Lepkavé bláto auto zpomaluje a pneumatiky v něm hůř drží. Lepší pneumatiky zůstávají lepší. V kooperaci platí jen pro hráče, kteří to mají zapnuté.
+
+[wipers 32]
+Close
+Blízko
+
+[wipers 33]
+Normal
+Normální
+
+[wipers 34]
+Far
+Daleko
+
+[wipers 35]
+Rain splashes
+Rozstřik deště
+
+[wipers 36]
+How far from you raindrops splash on the ground. Lower it if rain slows the game down.
+Jak daleko od tebe se kapky rozstřikují o zem. Sniž to, pokud déšť zpomaluje hru.
+
+[wipers 37]
+Test keys
+Testovací klávesy
+
+[wipers 38]
+Keys to play with the weather while you drive, and a line at the bottom that says what's on. F8: next weather (Shift+F8 back). F6: another sky. F7: fast changes. F9: mud on the glass, then clean. F10: soaked ground.
+Klávesy na hraní s počasím během jízdy a řádek dole, který říká, co je zapnuté. F8: další počasí (Shift+F8 zpět). F6: jiná obloha. F7: rychlé změny. F9: bláto na skle, pak čisté. F10: promáčená zem.
+
+[wipers 39]
+Weather Effects Overhaul is off.
+Weather Effects Overhaul je vypnutý.
+
+[wipers 40]
+It needs the current Steam version of the game.
+Vyžaduje aktuální verzi hry na Steamu.
+
+[wipers 41]
+Another mod may be in the way: see sr_wipers.log
+Možná překáží jiný mod: viz sr_wipers.log
+
+[wipers 42]
+The file sr_wipers.asi is missing.
+Chybí soubor sr_wipers.asi.
+
+[wipers 43]
+Wipers off
+Stěrače vypnuté
+
+[wipers 44]
+Wipers slow
+Stěrače pomalu
+
+[wipers 45]
+Wipers fast
+Stěrače rychle
+
+[wipers 46]
+Wipers
+Stěrače
+
+[wipers 47]
+Windshield washer
+Ostřikovač skla

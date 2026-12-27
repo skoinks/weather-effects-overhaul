@@ -1,0 +1,394 @@
+Brazilian Portuguese. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+Só pode ser alterado no menu principal, em MODS.
+
+[core 2]
+Press a key
+Aperte uma tecla
+
+[core 3]
+or
+ou
+
+[core 4]
+D-pad up
+D-pad para cima
+
+[core 5]
+D-pad down
+D-pad para baixo
+
+[core 6]
+D-pad left
+D-pad esquerda
+
+[core 7]
+D-pad right
+D-pad direita
+
+[core 8]
+left stick
+analógico esquerdo
+
+[core 9]
+right stick
+analógico direito
+
+[core 10]
+Cross
+Cruz
+
+[core 11]
+Circle
+Círculo
+
+[core 12]
+Square
+Quadrado
+
+[core 13]
+Triangle
+Triângulo
+
+[core 14]
+The same key is also {1}.
+A mesma tecla também é usada em: {1}.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+Esquerda e direita escolhem o teclado ou o controle. Depois aperte para alterar.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+Teclado: aperte a nova tecla. Esc mantém a antiga. Delete volta à original. Backspace deixa sem nenhuma.
+
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+Volante: escolha o lado do teclado e aperte um botão do volante. A tecla continua funcionando.
+
+[core 17]
+To change the controller button
+Para alterar o botão do controle,
+
+[core 18]
+Press a button
+Aperte um botão
+
+[core 19]
+Keyboard
+Teclado
+
+[core 20]
+Controller
+Controle
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Nenhum mod instalado. Coloque arquivos .srmod na pasta scripts/srmods e reinicie o jogo.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+aperte o novo. Para usar dois juntos, segure o primeiro e aperte o segundo. Espere para manter o antigo. Nesta linha, segure para a esquerda para voltar ao original ou para a direita para deixar sem nenhum.
+
+[core 23]
+The same controller button is also {1}.
+O mesmo botão do controle também é usado em: {1}.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+Só funciona fora do veículo, então pode ser um botão que faz outra coisa enquanto você dirige.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+Um botão sozinho deixa de fazer o que faz no jogo enquanto você dirige.
+
+[core 26]
+Can't use {1}
+Não é possível usar {1}
+
+[core 27]
+{1} had an error and is off until you load again
+{1} teve um erro e fica desativado até você carregar de novo
+
+[core 49]
+Wheel button {1}
+Botão {1} do volante
+
+[core 28]
+type
+digitar
+
+[core 29]
+delete
+apagar
+
+[core 30]
+space
+espaço
+
+[core 31]
+capital
+maiúscula
+
+[core 32]
+done
+pronto
+
+[core 33]
+cancel
+cancelar
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+O Next Gen Gameplay cuida disso enquanto o suporte a ele está ativado.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+Não é usado com “Suporte a Next Gen Gameplay” ativado.
+
+[core 36]
+Needs Clutch on.
+Requer “Embreagem” ativada.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+Requer “Embreagem” ou “Suporte a Next Gen Gameplay” ativado.
+
+[core 38]
+Needs Stall in high gears on.
+Requer “Motor morre em marchas altas” ativado.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+Os pedais sempre ligam o motor com “Embreagem” desativada.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+Os pedais sempre ligam o motor com “Suporte a Next Gen Gameplay” ativado.
+
+[core 41]
+Not used with the Automatic shift pattern.
+Não é usado com o esquema de marchas “Automático”.
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+Os pedais sempre ligam o motor com o esquema de marchas “Automático” e “Suporte a Next Gen Gameplay”.
+
+[core 43]
+Needs Money shift damage on.
+Requer “Dano por redução errada” ativado.
+
+[core 44]
+Not used with Hold brake to reverse on.
+Não é usado com “Segurar freio para dar ré” ativado.
+
+[core 47]
+Gauges Overhaul does this. Its own Cab gauge fix is on.
+O Gauges Overhaul faz isso. A opção “Correção do painel” dele está ligada.
+
+[core 51]
+Needs Mud on the windshield on.
+Requer “Lama no para-brisa” ativada.
+
+[core 52]
+Needs Washer fluid on.
+Requer “Água do para-brisa” ativada.
+
+[core 53]
+Needs Finer rain and snow on.
+Requer “Chuva e neve mais finas” ativada.
+
+[core 54]
+Only used with Weather on As the map has it.
+Só é usado com “Clima” em “Como no mapa”.
+
+[wipers 1]
+Weather Effects Overhaul
+Weather Effects Overhaul
+
+[wipers 2]
+Weather you can choose, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
+O clima que você escolher, com chuva, neve e lama no para-brisa, e limpadores que funcionam. A tecla dos limpadores passa de desligado para lento, rápido e desligado de novo, mesmo com o motor desligado. Cada veículo mantém seu ajuste. As teclas estão abaixo.
+
+[wipers 3]
+Mud on the windshield
+Lama no para-brisa
+
+[wipers 4]
+Spinning tyres and driving into mud or water splash the glass.
+Pneus patinando e a passagem por lama ou água respingam no vidro.
+
+[wipers 5]
+A little
+Um pouco
+
+[wipers 6]
+Medium
+Média
+
+[wipers 7]
+A lot
+Muito
+
+[wipers 8]
+Mud spray
+Respingos de lama
+
+[wipers 9]
+How much mud lands on the windshield.
+Quanta lama cai no para-brisa.
+
+[wipers 10]
+Washer fluid
+Água do para-brisa
+
+[wipers 11]
+On: the wipers smear mud and the washer cleans it off. Off: the wipers clean mud by themselves and the washer does nothing.
+Ativada: os limpadores espalham a lama e o lavador a remove. Desativada: os limpadores removem a lama sozinhos e o lavador não faz nada.
+
+[wipers 12]
+Wipe after washing
+Limpar depois de lavar
+
+[wipers 13]
+When you let go of the washer key, the wipers wipe twice.
+Quando você solta a tecla do lavador, os limpadores passam duas vezes.
+
+[wipers 14]
+Weather on the truck
+Clima no veículo
+
+[wipers 15]
+Rain wets the rest of the truck and snow settles on it. On maps without snow it covers trucks, trees and the ground for a short time, then melts. Snow on the ground needs Finer rain and snow on.
+A chuva molha o resto do veículo e a neve se acumula nele. Em mapas sem neve, ela cobre veículos, árvores e o chão por pouco tempo e depois derrete. A neve no chão requer “Chuva e neve mais finas” ativada.
+
+[wipers 16]
+As the map has it
+Como no mapa
+
+[wipers 17]
+Changes by itself
+Muda sozinho
+
+[wipers 18]
+Clear
+Limpo
+
+[wipers 19]
+Cloudy
+Nublado
+
+[wipers 20]
+Fog
+Neblina
+
+[wipers 21]
+Light rain or snow
+Chuva ou neve fraca
+
+[wipers 22]
+Rain or snow
+Chuva ou neve
+
+[wipers 23]
+Downpour or blizzard
+Temporal ou nevasca
+
+[wipers 24]
+Weather
+Clima
+
+[wipers 48]
+The sky, fog, rain and snow. Changes by itself: a few minutes of each, on any map. It rains on green maps, now and then it snows, and it snows on snowy ones.
+O céu, a neblina, a chuva e a neve. Muda sozinho: alguns minutos de cada, em qualquer mapa. Nos mapas verdes chove, e de vez em quando neva. Nos mapas com neve, neva.
+
+[wipers 26]
+Changing rain
+Chuva variável
+
+[wipers 27]
+Rain gets lighter and heavier, up to a downpour.
+A chuva fica mais fraca e mais forte, até virar temporal.
+
+[wipers 28]
+Finer rain and snow
+Chuva e neve mais finas
+
+[wipers 29]
+Raindrops and snowflakes in the air are finer and move with the wind, in place of the game's.
+As gotas e os flocos no ar são mais finos e se movem com o vento, no lugar dos do jogo.
+
+[wipers 30]
+Stickier mud in rain
+Lama mais grudenta na chuva
+
+[wipers 31]
+Mud gets stickier the longer it rains, and dries when the rain stops. Sticky mud slows the truck down and the tyres grip less in it. Better tyres stay better. In co-op it only counts for players who have it on.
+Quanto mais tempo chove, mais grudenta a lama fica, e ela seca quando a chuva para. A lama grudenta freia o veículo e os pneus aderem menos nela. Pneus melhores continuam melhores. No modo cooperativo, só conta para os jogadores que a têm ativada.
+
+[wipers 32]
+Close
+Perto
+
+[wipers 33]
+Normal
+Normal
+
+[wipers 34]
+Far
+Longe
+
+[wipers 35]
+Rain splashes
+Respingos de chuva
+
+[wipers 36]
+How far from you raindrops splash on the ground. Lower it if rain slows the game down.
+Até que distância de você as gotas respingam no chão. Diminua se a chuva deixar o jogo lento.
+
+[wipers 37]
+Test keys
+Teclas de teste
+
+[wipers 38]
+Keys to play with the weather while you drive, and a line at the bottom that says what's on. F8: next weather (Shift+F8 back). F6: another sky. F7: fast changes. F9: mud on the glass, then clean. F10: soaked ground.
+Teclas para brincar com o clima enquanto você dirige, e uma linha embaixo que diz o que está ativo. F8: próximo clima (Shift+F8 volta). F6: outro céu. F7: mudanças rápidas. F9: lama no vidro, depois limpo. F10: chão encharcado.
+
+[wipers 39]
+Weather Effects Overhaul is off.
+Weather Effects Overhaul está desativado.
+
+[wipers 40]
+It needs the current Steam version of the game.
+Ele precisa da versão atual do jogo no Steam.
+
+[wipers 41]
+Another mod may be in the way: see sr_wipers.log
+Outro mod pode estar atrapalhando: veja sr_wipers.log
+
+[wipers 42]
+The file sr_wipers.asi is missing.
+Falta o arquivo sr_wipers.asi.
+
+[wipers 43]
+Wipers off
+Limpadores desligados
+
+[wipers 44]
+Wipers slow
+Limpadores lentos
+
+[wipers 45]
+Wipers fast
+Limpadores rápidos
+
+[wipers 46]
+Wipers
+Limpadores
+
+[wipers 47]
+Windshield washer
+Lavador do para-brisa
