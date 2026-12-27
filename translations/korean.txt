@@ -209,9 +209,9 @@ Only used with Weather on As the map has it.
 Weather Effects Overhaul
 Weather Effects Overhaul
 
-[wipers 2]
-Weather you can choose, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
-날씨를 고를 수 있고, 앞유리에 비와 눈과 진흙이 묻으며, 와이퍼가 실제로 작동합니다. 와이퍼 키를 누르면 꺼짐, 느리게, 빠르게, 다시 꺼짐 순으로 바뀌며 엔진이 꺼져 있어도 됩니다. 설정은 트럭마다 유지됩니다. 키는 아래에 있습니다.
+[wipers 49]
+Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
+날씨가 저절로 바뀌고, 앞유리에 비와 눈과 진흙이 묻으며, 와이퍼가 실제로 작동합니다. 와이퍼 키를 누르면 꺼짐, 느리게, 빠르게, 다시 꺼짐 순으로 바뀌며 엔진이 꺼져 있어도 됩니다. 설정은 트럭마다 유지됩니다. 키는 아래에 있습니다.
 
 [wipers 3]
 Mud on the windshield
@@ -272,30 +272,6 @@ As the map has it
 [wipers 17]
 Changes by itself
 저절로 바뀜
-
-[wipers 18]
-Clear
-맑음
-
-[wipers 19]
-Cloudy
-흐림
-
-[wipers 20]
-Fog
-안개
-
-[wipers 21]
-Light rain or snow
-약한 비 또는 눈
-
-[wipers 22]
-Rain or snow
-비 또는 눈
-
-[wipers 23]
-Downpour or blizzard
-폭우 또는 눈보라
 
 [wipers 24]
 Weather

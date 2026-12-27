@@ -209,9 +209,9 @@ Solo se usa con «Tiempo» en «El del mapa».
 Weather Effects Overhaul
 Weather Effects Overhaul
 
-[wipers 2]
-Weather you can choose, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
-El tiempo que elijas, con lluvia, nieve y barro en el parabrisas, y limpiaparabrisas que funcionan. La tecla de los limpiaparabrisas pasa de apagado a lento, a rápido y otra vez a apagado, también con el motor apagado. Cada camión conserva su ajuste. Las teclas están más abajo.
+[wipers 49]
+Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
+El tiempo cambia solo, con lluvia, nieve y barro en el parabrisas, y limpiaparabrisas que funcionan. La tecla de los limpiaparabrisas pasa de apagado a lento, a rápido y otra vez a apagado, también con el motor apagado. Cada camión conserva su ajuste. Las teclas están más abajo.
 
 [wipers 3]
 Mud on the windshield
@@ -272,30 +272,6 @@ El del mapa
 [wipers 17]
 Changes by itself
 Cambia solo
-
-[wipers 18]
-Clear
-Despejado
-
-[wipers 19]
-Cloudy
-Nublado
-
-[wipers 20]
-Fog
-Niebla
-
-[wipers 21]
-Light rain or snow
-Lluvia o nieve ligera
-
-[wipers 22]
-Rain or snow
-Lluvia o nieve
-
-[wipers 23]
-Downpour or blizzard
-Aguacero o ventisca
 
 [wipers 24]
 Weather

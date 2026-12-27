@@ -209,9 +209,9 @@ Používá se jen s volbou „Počasí“ nastavenou na „Podle mapy“.
 Weather Effects Overhaul
 Weather Effects Overhaul
 
-[wipers 2]
-Weather you can choose, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
-Počasí podle tvé volby, s deštěm, sněhem a blátem na čelním skle a se stěrači, které fungují. Klávesa stěračů přepíná z vypnutých na pomalé, rychlé a zpět na vypnuté, i s vypnutým motorem. Každé auto si pamatuje své nastavení. Klávesy jsou níže.
+[wipers 49]
+Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
+Počasí, které se mění samo, s deštěm, sněhem a blátem na čelním skle a se stěrači, které fungují. Klávesa stěračů přepíná z vypnutých na pomalé, rychlé a zpět na vypnuté, i s vypnutým motorem. Každé auto si pamatuje své nastavení. Klávesy jsou níže.
 
 [wipers 3]
 Mud on the windshield
@@ -272,30 +272,6 @@ Podle mapy
 [wipers 17]
 Changes by itself
 Mění se samo
-
-[wipers 18]
-Clear
-Jasno
-
-[wipers 19]
-Cloudy
-Zataženo
-
-[wipers 20]
-Fog
-Mlha
-
-[wipers 21]
-Light rain or snow
-Slabý déšť nebo sníh
-
-[wipers 22]
-Rain or snow
-Déšť nebo sníh
-
-[wipers 23]
-Downpour or blizzard
-Liják nebo vánice
 
 [wipers 24]
 Weather

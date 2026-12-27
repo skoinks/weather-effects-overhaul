@@ -209,9 +209,9 @@ Only used with Weather on As the map has it.
 Weather Effects Overhaul
 Weather Effects Overhaul
 
-[wipers 2]
-Weather you can choose, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
-天気を選べるようになり、フロントガラスに雨、雪、泥が付き、ワイパーが実際に動きます。ワイパーのキーで停止、低速、高速、停止の順に切り替わり、エンジンを切っていても使えます。設定はトラックごとに保持されます。キーは下にあります。
+[wipers 49]
+Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
+天気が自動で変化し、フロントガラスに雨、雪、泥が付き、ワイパーが実際に動きます。ワイパーのキーで停止、低速、高速、停止の順に切り替わり、エンジンを切っていても使えます。設定はトラックごとに保持されます。キーは下にあります。
 
 [wipers 3]
 Mud on the windshield
@@ -272,30 +272,6 @@ As the map has it
 [wipers 17]
 Changes by itself
 自動で変化
-
-[wipers 18]
-Clear
-晴れ
-
-[wipers 19]
-Cloudy
-曇り
-
-[wipers 20]
-Fog
-霧
-
-[wipers 21]
-Light rain or snow
-小雨または小雪
-
-[wipers 22]
-Rain or snow
-雨または雪
-
-[wipers 23]
-Downpour or blizzard
-豪雨または吹雪
 
 [wipers 24]
 Weather

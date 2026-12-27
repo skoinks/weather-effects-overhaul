@@ -209,9 +209,9 @@ Działa tylko, gdy „Pogoda” jest ustawiona na „Taka jak na mapie”.
 Weather Effects Overhaul
 Weather Effects Overhaul
 
-[wipers 2]
-Weather you can choose, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
-Pogoda do wyboru, z deszczem, śniegiem i błotem na szybie oraz wycieraczkami, które działają. Klawisz wycieraczek przełącza z wyłączonych na wolne, szybkie i znów wyłączone, także przy wyłączonym silniku. Każdy pojazd pamięta swoje ustawienie. Klawisze są poniżej.
+[wipers 49]
+Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
+Pogoda, która zmienia się sama, z deszczem, śniegiem i błotem na szybie oraz wycieraczkami, które działają. Klawisz wycieraczek przełącza z wyłączonych na wolne, szybkie i znów wyłączone, także przy wyłączonym silniku. Każdy pojazd pamięta swoje ustawienie. Klawisze są poniżej.
 
 [wipers 3]
 Mud on the windshield
@@ -272,30 +272,6 @@ Taka jak na mapie
 [wipers 17]
 Changes by itself
 Zmienia się sama
-
-[wipers 18]
-Clear
-Bezchmurnie
-
-[wipers 19]
-Cloudy
-Pochmurno
-
-[wipers 20]
-Fog
-Mgła
-
-[wipers 21]
-Light rain or snow
-Lekki deszcz lub śnieg
-
-[wipers 22]
-Rain or snow
-Deszcz lub śnieg
-
-[wipers 23]
-Downpour or blizzard
-Ulewa lub zamieć
 
 [wipers 24]
 Weather

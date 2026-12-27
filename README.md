@@ -2,15 +2,14 @@
 
 ![Weather Effects Overhaul](images/banner.png)
 
-Working wipers, rain, snow and mud on the windshield, and rain that grows from a drizzle to a downpour in SnowRunner. Your game files are not changed.
+Working wipers, rain, snow and mud on the windshield, and weather that changes by itself in SnowRunner. Your game files are not changed.
 
 ![Timelapse: snow clears up and turns to rain](images/snow_to_rain.gif)
 
 - The wipers work on all 120 trucks in the game, in the cab and from outside. On trucks from other mods they work if the mod can find the blades.
 - Raindrops run down the glass, and hard rain blurs the view until the wipers pass. Snow settles on the glass.
 - Spinning tyres and driving into mud or water splash the glass. The washer cleans it.
-- The weather is automatic. When it rains, the rain gets lighter and heavier by itself, up to a downpour.
-- As an option, the mod changes the weather on any map too: clear, cloudy, fog, rain and now and then snow, a few minutes of each.
+- The weather changes by itself on any map: clear, cloudy, fog, and rain or snow from light to a downpour or a blizzard, a few minutes of each. It rains on green maps, now and then it snows, and it snows on snowy ones.
 - Rain wets the truck and snow settles on it. On maps without snow, it covers trucks, trees and the ground for a short time and then melts.
 - Raindrops and snowflakes in the air are finer and move with the wind.
 - As an option, mud gets stickier the longer it rains.
@@ -43,7 +42,7 @@ They are under **MODS**, in the main menu or the in-game Settings.
 | Washer fluid | On | On: the wipers smear mud and the washer cleans it off. Off: the wipers clean mud by themselves and the washer does nothing |
 | Wipe after washing | On | When you let go of the washer key, the wipers wipe twice |
 | Weather on the truck | On | Rain wets the rest of the truck and snow settles on it. Also the snow on maps without snow. Snow on the ground needs Finer rain and snow on |
-| Weather | As the map has it | Changes by itself: a few minutes of each kind, on any map. It rains on green maps, now and then it snows, and it snows on snowy ones. The single kinds are for testing: that weather stays on |
+| Weather | Changes by itself | A few minutes of each kind, on any map. As the map has it: the game's own weather |
 | Changing rain | On | Rain gets lighter and heavier, up to a downpour. Only used with Weather on As the map has it |
 | Finer rain and snow | On | Finer raindrops and snowflakes in the air, in place of the game's |
 | Stickier mud in rain | Off | Mud gets stickier the longer it rains, and dries when the rain stops. It slows the truck down and the tyres grip less in it |
