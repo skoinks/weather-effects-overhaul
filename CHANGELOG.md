@@ -3,7 +3,7 @@
 ## 1.0.3
 
 - Mud on the windshield has the same color as the mud on the truck: dark on most maps, lighter in the desert.
-- Fixed: the game crashed with the Navistar 5000-MV.
+- Fixed: a part of the Navistar 5000-MV was set up wrong, which could crash the game.
 - Fixed: on some trucks, such as the Scout 800, the wipers could stop in the middle of the windshield and not match what they wiped.
 - Fixed: with a second srloader.asi in the game's folders, no mods were loaded.
 - The newest loader (Sideloader 1.25).
