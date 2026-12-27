@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.3
+
+- Mud on the windshield has the same color as the mud on the truck: dark on most maps, lighter in the desert.
+- Fixed: the game crashed with the Navistar 5000-MV.
+- Fixed: on some trucks, such as the Scout 800, the wipers could stop in the middle of the windshield and not match what they wiped.
+- Fixed: with a second srloader.asi in the game's folders, no mods were loaded.
+- The newest loader (Sideloader 1.25).
+
 ## 1.0.2
 
 - New: Automatic wipers, a setting that's off at first. They wipe when the glass needs it and take mud off without the washer.
