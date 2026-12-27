@@ -2,20 +2,22 @@
 
 ![Weather Effects Overhaul](images/banner.png)
 
-Working wipers, rain, snow and mud on the windshield, and weather you can choose on any map in SnowRunner. Your game files are not changed.
+Working wipers, rain, snow and mud on the windshield, and rain that grows from a drizzle to a downpour in SnowRunner. Your game files are not changed.
 
-![Snow clears up and turns to rain](images/snow_to_rain.gif)
+![Timelapse: snow clears up and turns to rain](images/snow_to_rain.gif)
 
 - The wipers work on all 120 trucks in the game, in the cab and from outside. On trucks from other mods they work if the mod can find the blades.
 - Raindrops run down the glass, and hard rain blurs the view until the wipers pass. Snow settles on the glass.
 - Spinning tyres and driving into mud or water splash the glass. The washer cleans it.
-- You can choose the weather: clear, cloudy, fog, light rain or snow, rain or snow, and downpour or blizzard. It can also change by itself.
-- The weather changes slowly, over about 45 seconds.
+- The weather is automatic. When it rains, the rain gets lighter and heavier by itself, up to a downpour.
+- As an option, the mod changes the weather on any map too: clear, cloudy, fog, rain and now and then snow, a few minutes of each.
 - Rain wets the truck and snow settles on it. On maps without snow, it covers trucks, trees and the ground for a short time and then melts.
 - Raindrops and snowflakes in the air are finer and move with the wind.
 - As an option, mud gets stickier the longer it rains.
 
 ![Wipers in heavy rain, seen from the cab](images/heavy_rain_wipers.gif)
+
+![Snow on the windshield, and the wipers clear it](images/snow_wipers.gif)
 
 ![Mud lands on the windshield, then the washer and the wipers clean it](images/mud_spray_and_clean.gif)
 
@@ -41,12 +43,12 @@ They are under **MODS**, in the main menu or the in-game Settings.
 | Washer fluid | On | On: the wipers smear mud and the washer cleans it off. Off: the wipers clean mud by themselves and the washer does nothing |
 | Wipe after washing | On | When you let go of the washer key, the wipers wipe twice |
 | Weather on the truck | On | Rain wets the rest of the truck and snow settles on it. Also the snow on maps without snow. Snow on the ground needs Finer rain and snow on |
-| Weather | As the map has it | Choose one kind, or Changes by itself for a few minutes of each. It rains on green maps, now and then it snows, and it snows on snowy ones |
+| Weather | As the map has it | Changes by itself: a few minutes of each kind, on any map. It rains on green maps, now and then it snows, and it snows on snowy ones. The single kinds are for testing: that weather stays on |
 | Changing rain | On | Rain gets lighter and heavier, up to a downpour. Only used with Weather on As the map has it |
 | Finer rain and snow | On | Finer raindrops and snowflakes in the air, in place of the game's |
 | Stickier mud in rain | Off | Mud gets stickier the longer it rains, and dries when the rain stops. It slows the truck down and the tyres grip less in it |
 | Rain splashes | Normal | How far from you raindrops splash on the ground. Lower it if rain slows the game down |
-| Test keys | Off | Keys to play with the weather while you drive, see below |
+| Test keys | Off | For testing: keys that change the weather while you drive, see below |
 
 **Test keys:** F8 is the next weather and Shift+F8 the one before. F6 is another sky, F7 makes changes fast, F9 puts mud on the glass and then cleans it, and
 F10 soaks the ground. A line at the bottom of the screen says what's on. It hides with the game's HUD.
