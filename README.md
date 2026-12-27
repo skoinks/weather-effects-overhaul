@@ -43,7 +43,7 @@ They are under **MODS**, in the main menu or the in-game Settings.
 | Washer fluid | On | On: the wipers smear mud and the washer cleans it off. Off: the wipers clean mud by themselves and the washer does nothing |
 | Wipe after washing | On | When you let go of the washer key, the wipers wipe twice |
 | Weather on the truck | On | Rain wets the rest of the truck and snow settles on it. Also the snow on maps without snow. Snow on the ground needs Finer rain and snow on |
-| Weather | Changes by itself | A few minutes of each kind, on any map. As the map has it: the game's own weather |
+| Weather | Changes by itself | A few minutes of each kind, on any map. As the map has it: the game's own weather, with its own fog and light |
 | Changing rain | On | Rain gets lighter and heavier, up to a downpour. Only used with Weather on As the map has it |
 | Finer rain and snow | On | Finer raindrops and snowflakes in the air, in place of the game's |
 | Stickier mud in rain | Off | Mud gets stickier the longer it rains, and dries when the rain stops. It slows the truck down and the tyres grip less in it |
@@ -69,6 +69,8 @@ If a truck's wipers don't move, send me a link to the truck and `sr_wipers.log` 
 
 ## With other mods
 
+- **Other weather mods:** set Weather to As the map has it, and turn off Changing rain and Finer rain and snow. Then the other mod decides the rain, and
+  the glass and the wipers still work.
 - **Next Gen Gameplay:** works with it. Its Tire Inflation mod changes how tyres grip in mud, and Stickier mud in rain adds to that.
 - **[Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul):** works with it.
 

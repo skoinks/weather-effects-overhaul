@@ -3,6 +3,8 @@
 ## 1.0.3
 
 - Mud on the windshield has the same color as the mud on the truck: dark on most maps, lighter in the desert.
+- With Weather on As the map has it, fog and light in rain and snow are the map's own too. For another weather mod's rain, also turn off
+  Changing rain and Finer rain and snow.
 - Fixed: a part of the Navistar 5000-MV was set up wrong, which could crash the game.
 - Fixed: on some trucks, such as the Scout 800, the wipers could stop in the middle of the windshield and not match what they wiped.
 - Fixed: with a second srloader.asi in the game's folders, no mods were loaded.
