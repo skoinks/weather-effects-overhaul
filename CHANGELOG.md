@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.4
+
+- Fixed: the game could crash when you take a truck out of the garage or recover it, because the windshield was drawn in two places at once.
+- Fixed: the wipers of some trucks, such as the Scout 800, could still sweep beside the part of the glass they clean.
+
 ## 1.0.3
 
 - Mud on the windshield has the same color as the mud on the truck: dark on most maps, lighter in the desert.
