@@ -28,7 +28,7 @@ Working wipers, rain, snow and mud on the windshield, and weather that changes b
 | Wipers: off, slow, fast, off | Numpad 1 | D-pad left + LB |
 | Windshield washer, tap or hold | Numpad 3 | none |
 
-You can change them in MODS. The wipers and the washer also work with the engine off. Each truck keeps its wiper setting.
+You can change them in MODS. The wipers and the washer need the engine running, and the wipers turn off with it.
 
 On a PlayStation controller, D-pad left is the game's engine button, so the wipers have no button at first. Choose one in MODS.
 

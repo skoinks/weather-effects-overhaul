@@ -221,9 +221,9 @@ Needs GPS in the garage on.
 Weather Effects Overhaul
 Weather Effects Overhaul
 
-[wipers 54]
-Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
-날씨가 저절로 바뀌고, 앞유리에 비와 눈과 진흙이 묻으며, 와이퍼가 실제로 작동합니다. 와이퍼 키를 누르면 꺼짐, 느리게, 빠르게, 다시 꺼짐 순으로 바뀌며 엔진이 꺼져 있어도 됩니다. 설정은 트럭마다 유지됩니다. 키는 아래에 있습니다.
+[wipers 61]
+Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off. They turn off with the engine. The keys are below.
+날씨가 저절로 바뀌고, 앞유리에 비와 눈과 진흙이 묻으며, 와이퍼가 실제로 작동합니다. 와이퍼 키를 누르면 꺼짐, 느리게, 빠르게, 다시 꺼짐 순으로 바뀝니다. 엔진을 끄면 와이퍼도 꺼집니다. 키는 아래에 있습니다.
 
 [wipers 57]
 Low

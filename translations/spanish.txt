@@ -221,9 +221,9 @@ Necesita que GPS en el taller esté activado.
 Weather Effects Overhaul
 Weather Effects Overhaul
 
-[wipers 54]
-Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
-El tiempo cambia solo, con lluvia, nieve y barro en el parabrisas, y limpiaparabrisas que funcionan. La tecla de los limpiaparabrisas pasa de apagado a lento, a rápido y otra vez a apagado, también con el motor apagado. Cada camión conserva su ajuste. Las teclas están más abajo.
+[wipers 61]
+Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off. They turn off with the engine. The keys are below.
+El tiempo cambia solo, con lluvia, nieve y barro en el parabrisas, y limpiaparabrisas que funcionan. La tecla de los limpiaparabrisas pasa de apagado a lento, a rápido y otra vez a apagado. Se apagan con el motor. Las teclas están más abajo.
 
 [wipers 57]
 Low

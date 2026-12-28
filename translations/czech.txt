@@ -221,9 +221,9 @@ Volba GPS v garáži musí být zapnutá.
 Weather Effects Overhaul
 Weather Effects Overhaul
 
-[wipers 54]
-Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
-Počasí, které se mění samo, s deštěm, sněhem a blátem na čelním skle a se stěrači, které fungují. Klávesa stěračů přepíná z vypnutých na pomalé, rychlé a zpět na vypnuté, i s vypnutým motorem. Každé auto si pamatuje své nastavení. Klávesy jsou níže.
+[wipers 61]
+Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off. They turn off with the engine. The keys are below.
+Počasí, které se mění samo, s deštěm, sněhem a blátem na čelním skle a se stěrači, které fungují. Klávesa stěračů přepíná z vypnutých na pomalé, rychlé a zpět na vypnuté. Vypnou se s motorem. Klávesy jsou níže.
 
 [wipers 57]
 Low
