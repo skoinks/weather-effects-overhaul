@@ -2,6 +2,7 @@
 
 ## 1.0.6
 
+- Fixed: the wipers stayed still on modded trucks that have them in the cab's inside parts, such as the NKD Traun Br0d.
 - Installs through Spotter Launcher too. Add Sideloader there as well.
 - The newest loader (Sideloader 1.27).
 
