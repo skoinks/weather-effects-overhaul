@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5
+
+- Fixed: on some trucks, such as the Navistar 5000-MV, everything outside could be black in first person, and the back of the cab see-through.
+
 ## 1.0.4
 
 - Fixed: the game could crash when you take a truck out of the garage or recover it, because the windshield was drawn in two places at once.
