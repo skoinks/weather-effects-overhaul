@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.7
+
+- The wipers turn off with the engine, and are off after a restart or in another truck. The washer and Automatic wipers need the engine too.
+- Fixed: the wipers could stay stuck after the truck rolled over and was put back on its wheels.
+- The sun is much weaker in a downpour.
+- Mud on the windshield is now Off, Low, Medium, High or Maximum. Your setting is kept.
+- Changing rain says that Changes by itself always does this.
+- More safety checks for when the truck goes away, such as on recover.
+- The newest loader (Sideloader 1.28).
+
 ## 1.0.6
 
 - Fixed: the wipers kept wiping in the pause menu and in photo mode. The glass stands still there too.
