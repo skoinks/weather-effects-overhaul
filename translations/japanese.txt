@@ -350,8 +350,8 @@ Weather Effects Overhaul is off.
 Weather Effects Overhaulはオフです。
 
 [wipers 40]
-It needs the current Steam version of the game.
-ゲームの現在のSteam版が必要です。
+It needs the current version of the game.
+ゲームの現在のバージョンが必要です。
 
 [wipers 41]
 Another mod may be in the way: see sr_wipers.log

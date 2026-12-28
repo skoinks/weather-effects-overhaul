@@ -76,7 +76,7 @@ If a truck's wipers don't move, send me a link to the truck and `sr_wipers.log` 
 
 ## Requirements
 
-- SnowRunner on PC, the current Steam version. With another version the mod stays off and says so.
+- SnowRunner on PC, Steam or Epic, the current version. With another version the mod stays off and says so.
 - [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader), 64-bit, as `dinput8.dll` in `SnowRunner\Sources\Bin`.
 
 Sideloader, the mod loader, is included.
