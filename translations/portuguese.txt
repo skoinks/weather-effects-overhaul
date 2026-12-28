@@ -209,6 +209,10 @@ Requer “Chuva e neve mais finas” ativada.
 Only used with Weather on As the map has it.
 Só é usado com “Clima” em “Como no mapa”.
 
+[core 56]
+Only used while your truck is shown as an arrow.
+Só é usado quando seu caminhão aparece como uma seta.
+
 [wipers 1]
 Weather Effects Overhaul
 Weather Effects Overhaul
