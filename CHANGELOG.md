@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.6
+
+- Installs through Spotter Launcher too. Add Sideloader there as well.
+- The newest loader (Sideloader 1.27).
+
 ## 1.0.5
 
 - Fixed: on some trucks, such as the Navistar 5000-MV, everything outside could be black in first person, and the back of the cab see-through.
