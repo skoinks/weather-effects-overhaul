@@ -3,6 +3,8 @@
 ## 1.0.5
 
 - Fixed: on some trucks, such as the Navistar 5000-MV, everything outside could be black in first person, and the back of the cab see-through.
+- The main menu has a random weather and time of day each time it opens.
+- The newest loader (Sideloader 1.26).
 
 ## 1.0.4
 
