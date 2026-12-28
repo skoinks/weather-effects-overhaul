@@ -225,20 +225,20 @@ Weather Effects Overhaul
 Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
 Počasí, které se mění samo, s deštěm, sněhem a blátem na čelním skle a se stěrači, které fungují. Klávesa stěračů přepíná z vypnutých na pomalé, rychlé a zpět na vypnuté, i s vypnutým motorem. Každé auto si pamatuje své nastavení. Klávesy jsou níže.
 
-[wipers 5]
-A little
-Trochu
+[wipers 57]
+Low
+Málo
 
 [wipers 6]
 Medium
 Středně
 
-[wipers 7]
-A lot
+[wipers 58]
+High
 Hodně
 
-[wipers 51]
-Max
+[wipers 59]
+Maximum
 Maximálně
 
 [wipers 3]
@@ -301,9 +301,9 @@ Obloha, mlha, déšť a sníh. Mění se samo: od každého pár minut, na jaké
 Changing rain
 Proměnlivý déšť
 
-[wipers 27]
-Rain gets lighter and heavier, up to a downpour.
-Déšť slábne a sílí, až po liják.
+[wipers 60]
+The map's own rain gets lighter and heavier, up to a downpour. With Weather on Changes by itself, rain always does this.
+Déšť z mapy slábne a sílí, až po liják. S počasím na „Mění se samo“ to déšť dělá vždy.
 
 [wipers 28]
 Finer rain and snow
@@ -312,6 +312,14 @@ Jemnější déšť a sníh
 [wipers 29]
 Raindrops and snowflakes in the air are finer and move with the wind, in place of the game's.
 Kapky a vločky ve vzduchu jsou jemnější a pohybují se s větrem. Nahrazují ty ze hry.
+
+[wipers 5]
+A little
+Trochu
+
+[wipers 7]
+A lot
+Hodně
 
 [wipers 30]
 Stickier mud in rain

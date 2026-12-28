@@ -225,20 +225,20 @@ Weather Effects Overhaul
 Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
 天气会自动变化，挡风玻璃上会有雨、雪和泥浆，雨刮器也真正能用。雨刮器按键依次切换关闭、慢速、快速，再回到关闭，熄火时也能用。每辆卡车保留自己的设置。按键在下方。
 
-[wipers 5]
-A little
-少量
+[wipers 57]
+Low
+低
 
 [wipers 6]
 Medium
 中
 
-[wipers 7]
-A lot
-大量
+[wipers 58]
+High
+高
 
-[wipers 51]
-Max
+[wipers 59]
+Maximum
 最大
 
 [wipers 3]
@@ -301,9 +301,9 @@ The sky, fog, rain and snow. Changes by itself: a few minutes of each, on any ma
 Changing rain
 变化的雨势
 
-[wipers 27]
-Rain gets lighter and heavier, up to a downpour.
-雨势时小时大，最大可到暴雨。
+[wipers 60]
+The map's own rain gets lighter and heavier, up to a downpour. With Weather on Changes by itself, rain always does this.
+地图自带的雨势时小时大，最大可到暴雨。天气设为“自动变化”时，雨势总会这样变化。
 
 [wipers 28]
 Finer rain and snow
@@ -312,6 +312,14 @@ Finer rain and snow
 [wipers 29]
 Raindrops and snowflakes in the air are finer and move with the wind, in place of the game's.
 空中的雨滴和雪花更细，会随风移动，取代游戏原有的效果。
+
+[wipers 5]
+A little
+少量
+
+[wipers 7]
+A lot
+大量
 
 [wipers 30]
 Stickier mud in rain

@@ -225,21 +225,21 @@ Weather Effects Overhaul
 Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
 Une météo qui change toute seule, avec pluie, neige et boue sur le pare-brise, et des essuie-glaces qui fonctionnent. La touche des essuie-glaces passe d'arrêt à lent, à rapide, puis à arrêt, même moteur éteint. Chaque camion garde son réglage. Les touches sont plus bas.
 
-[wipers 5]
-A little
-Un peu
+[wipers 57]
+Low
+Faible
 
 [wipers 6]
 Medium
 Moyenne
 
-[wipers 7]
-A lot
-Beaucoup
+[wipers 58]
+High
+Élevée
 
-[wipers 51]
-Max
+[wipers 59]
 Maximum
+Maximale
 
 [wipers 3]
 Mud on the windshield
@@ -301,9 +301,9 @@ Le ciel, le brouillard, la pluie et la neige. Change toute seule : quelques minu
 Changing rain
 Pluie changeante
 
-[wipers 27]
-Rain gets lighter and heavier, up to a downpour.
-La pluie faiblit et se renforce, jusqu'à l'averse.
+[wipers 60]
+The map's own rain gets lighter and heavier, up to a downpour. With Weather on Changes by itself, rain always does this.
+La pluie de la carte faiblit et se renforce, jusqu'à l'averse. Avec la météo sur « Change toute seule », la pluie le fait toujours.
 
 [wipers 28]
 Finer rain and snow
@@ -312,6 +312,14 @@ Pluie et neige plus fines
 [wipers 29]
 Raindrops and snowflakes in the air are finer and move with the wind, in place of the game's.
 Les gouttes et les flocons dans l'air sont plus fins et suivent le vent, à la place de ceux du jeu.
+
+[wipers 5]
+A little
+Un peu
+
+[wipers 7]
+A lot
+Beaucoup
 
 [wipers 30]
 Stickier mud in rain

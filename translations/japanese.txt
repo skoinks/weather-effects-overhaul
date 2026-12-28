@@ -225,20 +225,20 @@ Weather Effects Overhaul
 Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off, also with the engine off. Each truck keeps its setting. The keys are below.
 天気が自動で変化し、フロントガラスに雨、雪、泥が付き、ワイパーが実際に動きます。ワイパーのキーで停止、低速、高速、停止の順に切り替わり、エンジンを切っていても使えます。設定はトラックごとに保持されます。キーは下にあります。
 
-[wipers 5]
-A little
-少し
+[wipers 57]
+Low
+低
 
 [wipers 6]
 Medium
 普通
 
-[wipers 7]
-A lot
-多い
+[wipers 58]
+High
+高
 
-[wipers 51]
-Max
+[wipers 59]
+Maximum
 最大
 
 [wipers 3]
@@ -301,9 +301,9 @@ The sky, fog, rain and snow. Changes by itself: a few minutes of each, on any ma
 Changing rain
 変化する雨
 
-[wipers 27]
-Rain gets lighter and heavier, up to a downpour.
-雨が弱まったり強まったりし、豪雨になることもあります。
+[wipers 60]
+The map's own rain gets lighter and heavier, up to a downpour. With Weather on Changes by itself, rain always does this.
+マップの雨が弱まったり強まったりし、豪雨になることもあります。天気が「自動で変化」のときは、雨は常にこのように変化します。
 
 [wipers 28]
 Finer rain and snow
@@ -312,6 +312,14 @@ Finer rain and snow
 [wipers 29]
 Raindrops and snowflakes in the air are finer and move with the wind, in place of the game's.
 空中の雨粒と雪片が、ゲームのものより細かくなり、風で動きます。
+
+[wipers 5]
+A little
+少し
+
+[wipers 7]
+A lot
+多い
 
 [wipers 30]
 Stickier mud in rain

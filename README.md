@@ -38,13 +38,13 @@ They are under **MODS**, in the main menu or the in-game Settings.
 
 | Setting | Default | What it does |
 |---|---|---|
-| Mud on the windshield | Medium | How much mud lands on the windshield: Off, A little, Medium, A lot or Max |
+| Mud on the windshield | Medium | How much mud lands on the windshield: Off, Low, Medium, High or Maximum |
 | Automatic wipers | Off | With the Wipers key at off, the wipers wipe when the glass needs it. They clean mud by themselves and the washer does nothing |
 | Washer fluid | On | On: the wipers smear mud and the washer cleans it off. Off: the wipers clean mud by themselves and the washer does nothing |
 | Wipe after washing | On | When you let go of the washer key, the wipers wipe twice |
 | Weather on the truck | On | Rain wets the rest of the truck and snow settles on it. Also the snow on maps without snow. Snow on the ground needs Finer rain and snow on |
 | Weather | Changes by itself | A few minutes of each kind, on any map. As the map has it: the game's own weather, with its own fog and light |
-| Changing rain | On | Rain gets lighter and heavier, up to a downpour. Only used with Weather on As the map has it |
+| Changing rain | On | The map's own rain gets lighter and heavier, up to a downpour. With Weather on Changes by itself, rain always does this |
 | Finer rain and snow | On | Finer raindrops and snowflakes in the air, in place of the game's |
 | Stickier mud in rain | Off | Mud gets stickier the longer it rains, and dries when the rain stops. It slows the truck down and the tyres grip less in it |
 | Rain splashes | Normal | How far from you raindrops splash on the ground. Lower it if rain slows the game down |
