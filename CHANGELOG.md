@@ -1,5 +1,26 @@
 # Changelog
 
+## 1.0.8
+
+- **Water in ruts and puddles.** Deep ruts fill with water the longer it rains, and puddles form on level ground, concrete and asphalt. They mirror
+  what's around them, wheels splash and push the water, and they dry up after the rain. Three new options, on by default: Water in ruts, Puddles and
+  Water reflections.
+- **New mud on the windshield.** It comes in waves, from thick lumps to thin brown water, by the ground you drive on. Muddy water throws a brown
+  shower. Paved roads throw nothing.
+- Rain smears mud before it clears it. A tap of the washer smears it too: hold the washer to clean the glass.
+- New amount for Mud on the windshield: Crazy.
+- Each truck keeps the mud on its windshield when you change trucks.
+- **Weather comes in fronts:** clouds first, then rain, and it clears up after it. Fog is mostly at night and dawn. New option Weather duration, 0.5x to 16x.
+- Cloudy days have much less fog.
+- Rain and snow land on the mirrors. New option Rain on the mirrors.
+- Water on the glass moves less in corners, and the wind draws streaks in it.
+- New option Random weather in main menu, on by default. Off: the game's own weather there.
+- Finer rain and snow doesn't lean with the camera any more.
+- Snow on the ground has no hatching, and there's none under water. No more curved bands in blizzards.
+- The wipers of the CLT9000 wipe more of the glass. On 33 more trucks the blades no longer hang below the windshield.
+- The wipers are found on more modded trucks, such as the Bison 4151 AK.
+- The newest loader (Sideloader 1.29).
+
 ## 1.0.7
 
 - The wipers turn off with the engine, and are off after a restart or in another truck. The washer and Automatic wipers need the engine too.

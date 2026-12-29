@@ -241,6 +241,10 @@ Alta
 Maximum
 Massima
 
+[wipers 84]
+Crazy
+Folle
+
 [wipers 3]
 Mud on the windshield
 Fango sul parabrezza
@@ -248,6 +252,14 @@ Fango sul parabrezza
 [wipers 52]
 How much mud lands on the windshield. Spinning tyres and driving into mud or water splash the glass.
 Quanto fango finisce sul parabrezza. Le ruote che slittano e il passaggio nel fango o nell'acqua schizzano il vetro.
+
+[wipers 66]
+Rain on the mirrors
+Pioggia sugli specchietti
+
+[wipers 67]
+Rain and snow land on the mirrors too.
+Pioggia e neve cadono anche sugli specchietti.
 
 [wipers 55]
 Automatic wipers
@@ -293,9 +305,25 @@ Cambia da solo
 Weather
 Meteo
 
-[wipers 48]
-The sky, fog, rain and snow. Changes by itself: a few minutes of each, on any map. It rains on green maps, now and then it snows, and it snows on snowy ones.
-Il cielo, la nebbia, la pioggia e la neve. Cambia da solo: qualche minuto per ciascuno, su ogni mappa. Sulle mappe verdi piove e ogni tanto nevica. Su quelle innevate nevica.
+[wipers 68]
+The sky, fog, rain and snow. Changes by itself, on any map: clouds come before rain and clear after it, and fog is mostly at night and dawn. It rains on green maps, now and then it snows, and it snows on snowy ones.
+Il cielo, la nebbia, la pioggia e la neve. Cambia da solo, su ogni mappa: le nuvole arrivano prima della pioggia e se ne vanno dopo, e la nebbia viene soprattutto di notte e all'alba. Sulle mappe verdi piove e ogni tanto nevica. Su quelle innevate nevica.
+
+[wipers 80]
+Weather duration
+Durata del meteo
+
+[wipers 81]
+How long each kind of weather lasts. 1x is a few minutes, 2x is twice as long. The change to the next weather takes longer too. Only used with Weather on Changes by itself.
+Quanto dura ogni tipo di meteo. 1x è qualche minuto, 2x il doppio. Anche il passaggio al meteo successivo è più lungo. Usato solo con Meteo su Cambia da solo.
+
+[wipers 85]
+Random weather in main menu
+Meteo casuale nel menu principale
+
+[wipers 86]
+A random weather and time of day each time the main menu opens. Off: the game's own weather there.
+Un meteo e un'ora a caso ogni volta che si apre il menu principale. Disattivato: lì resta il meteo del gioco.
 
 [wipers 26]
 Changing rain
@@ -340,6 +368,30 @@ Normale
 [wipers 34]
 Far
 Lontano
+
+[wipers 62]
+Water in ruts
+Acqua nei solchi
+
+[wipers 63]
+Deep ruts fill with water the longer it rains, and dry up when the rain stops. Needs Finer rain and snow.
+I solchi profondi si riempiono d'acqua più a lungo piove e si asciugano quando smette. Richiede Pioggia e neve più fini.
+
+[wipers 74]
+Puddles
+Pozzanghere
+
+[wipers 75]
+Rain makes puddles on level ground, most of all on concrete and asphalt. They dry up when the rain stops. Needs Finer rain and snow.
+La pioggia forma pozzanghere sul terreno piano, soprattutto su cemento e asfalto. Si asciugano quando smette di piovere. Richiede Pioggia e neve più fini.
+
+[wipers 76]
+Water reflections
+Riflessi nell'acqua
+
+[wipers 77]
+The water in ruts and puddles mirrors what's around it. Turn it off if rain slows the game down.
+L'acqua nei solchi e nelle pozzanghere riflette ciò che ha intorno. Disattivala se la pioggia rallenta il gioco.
 
 [wipers 35]
 Rain splashes

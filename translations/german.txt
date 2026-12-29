@@ -241,6 +241,10 @@ Hoch
 Maximum
 Maximal
 
+[wipers 84]
+Crazy
+Wahnsinnig
+
 [wipers 3]
 Mud on the windshield
 Schlamm auf der Scheibe
@@ -248,6 +252,14 @@ Schlamm auf der Scheibe
 [wipers 52]
 How much mud lands on the windshield. Spinning tyres and driving into mud or water splash the glass.
 Wie viel Schlamm auf der Scheibe landet. Durchdrehende Reifen und Fahrten in Schlamm oder Wasser bespritzen die Scheibe.
+
+[wipers 66]
+Rain on the mirrors
+Regen auf den Spiegeln
+
+[wipers 67]
+Rain and snow land on the mirrors too.
+Regen und Schnee landen auch auf den Spiegeln.
 
 [wipers 55]
 Automatic wipers
@@ -293,9 +305,25 @@ Wechselt von selbst
 Weather
 Wetter
 
-[wipers 48]
-The sky, fog, rain and snow. Changes by itself: a few minutes of each, on any map. It rains on green maps, now and then it snows, and it snows on snowy ones.
-Himmel, Nebel, Regen und Schnee. Wechselt von selbst: jeweils ein paar Minuten, auf jeder Karte. Auf grünen Karten regnet es, ab und zu schneit es auch. Auf verschneiten schneit es.
+[wipers 68]
+The sky, fog, rain and snow. Changes by itself, on any map: clouds come before rain and clear after it, and fog is mostly at night and dawn. It rains on green maps, now and then it snows, and it snows on snowy ones.
+Himmel, Nebel, Regen und Schnee. Wechselt von selbst, auf jeder Karte: Vor dem Regen ziehen Wolken auf, danach klart es auf, und Nebel kommt meist nachts und in der Morgendämmerung. Auf grünen Karten regnet es, ab und zu schneit es auch. Auf verschneiten schneit es.
+
+[wipers 80]
+Weather duration
+Dauer des Wetters
+
+[wipers 81]
+How long each kind of weather lasts. 1x is a few minutes, 2x is twice as long. The change to the next weather takes longer too. Only used with Weather on Changes by itself.
+Wie lange jedes Wetter dauert. 1x sind ein paar Minuten, 2x doppelt so lange. Auch der Übergang zum nächsten Wetter dauert länger. Nur wenn Wetter auf Wechselt von selbst steht.
+
+[wipers 85]
+Random weather in main menu
+Zufälliges Wetter im Hauptmenü
+
+[wipers 86]
+A random weather and time of day each time the main menu opens. Off: the game's own weather there.
+Bei jedem Öffnen des Hauptmenüs ein zufälliges Wetter und eine zufällige Tageszeit. Aus: dort bleibt das Wetter des Spiels.
 
 [wipers 26]
 Changing rain
@@ -340,6 +368,30 @@ Normal
 [wipers 34]
 Far
 Weit
+
+[wipers 62]
+Water in ruts
+Wasser in Spurrillen
+
+[wipers 63]
+Deep ruts fill with water the longer it rains, and dry up when the rain stops. Needs Finer rain and snow.
+Tiefe Spurrillen füllen sich mit Wasser, je länger es regnet, und trocknen, wenn der Regen aufhört. Braucht Feinerer Regen und Schnee.
+
+[wipers 74]
+Puddles
+Pfützen
+
+[wipers 75]
+Rain makes puddles on level ground, most of all on concrete and asphalt. They dry up when the rain stops. Needs Finer rain and snow.
+Regen bildet Pfützen auf ebenem Boden, vor allem auf Beton und Asphalt. Sie trocknen, wenn der Regen aufhört. Braucht Feinerer Regen und Schnee.
+
+[wipers 76]
+Water reflections
+Spiegelungen im Wasser
+
+[wipers 77]
+The water in ruts and puddles mirrors what's around it. Turn it off if rain slows the game down.
+Im Wasser in Spurrillen und Pfützen spiegelt sich die Umgebung. Schalte es aus, wenn Regen das Spiel langsamer macht.
 
 [wipers 35]
 Rain splashes

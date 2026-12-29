@@ -241,6 +241,10 @@ High
 Maximum
 最大
 
+[wipers 84]
+Crazy
+クレイジー
+
 [wipers 3]
 Mud on the windshield
 フロントガラスの泥
@@ -248,6 +252,14 @@ Mud on the windshield
 [wipers 52]
 How much mud lands on the windshield. Spinning tyres and driving into mud or water splash the glass.
 フロントガラスに付く泥の量です。タイヤの空転や、泥や水への進入でガラスに汚れが飛びます。
+
+[wipers 66]
+Rain on the mirrors
+ミラーの雨
+
+[wipers 67]
+Rain and snow land on the mirrors too.
+雨と雪がミラーにも付きます。
 
 [wipers 55]
 Automatic wipers
@@ -293,9 +305,25 @@ Changes by itself
 Weather
 天気
 
-[wipers 48]
-The sky, fog, rain and snow. Changes by itself: a few minutes of each, on any map. It rains on green maps, now and then it snows, and it snows on snowy ones.
-空、霧、雨、雪です。自動で変化: どのマップでも、それぞれ数分ずつ続きます。緑のマップでは雨が降り、ときどき雪も降ります。雪のマップでは雪が降ります。
+[wipers 68]
+The sky, fog, rain and snow. Changes by itself, on any map: clouds come before rain and clear after it, and fog is mostly at night and dawn. It rains on green maps, now and then it snows, and it snows on snowy ones.
+空、霧、雨、雪です。自動で変化: どのマップでも、雨の前に雲が出て、雨のあとに晴れます。霧は主に夜と明け方に出ます。緑のマップでは雨が降り、ときどき雪も降ります。雪のマップでは雪が降ります。
+
+[wipers 80]
+Weather duration
+天気が続く長さ
+
+[wipers 81]
+How long each kind of weather lasts. 1x is a few minutes, 2x is twice as long. The change to the next weather takes longer too. Only used with Weather on Changes by itself.
+それぞれの天気が続く長さです。1xは数分、2xはその2倍です。次の天気への移り変わりも長くなります。天気が「自動で変化」のときだけ使われます。
+
+[wipers 85]
+Random weather in main menu
+メインメニューの天気をランダムにする
+
+[wipers 86]
+A random weather and time of day each time the main menu opens. Off: the game's own weather there.
+メインメニューを開くたびに天気と時間帯がランダムに変わります。オフ：ゲーム本来の天気のままです。
 
 [wipers 26]
 Changing rain
@@ -340,6 +368,30 @@ Normal
 [wipers 34]
 Far
 遠い
+
+[wipers 62]
+Water in ruts
+わだちの水
+
+[wipers 63]
+Deep ruts fill with water the longer it rains, and dry up when the rain stops. Needs Finer rain and snow.
+雨が長く続くほど深いわだちに水がたまり、雨がやむと乾きます。「細かい雨と雪」が必要です。
+
+[wipers 74]
+Puddles
+水たまり
+
+[wipers 75]
+Rain makes puddles on level ground, most of all on concrete and asphalt. They dry up when the rain stops. Needs Finer rain and snow.
+雨が降ると平らな地面に水たまりができます。コンクリートとアスファルトで特に多くなります。雨がやむと乾きます。「細かい雨と雪」が必要です。
+
+[wipers 76]
+Water reflections
+水面の映り込み
+
+[wipers 77]
+The water in ruts and puddles mirrors what's around it. Turn it off if rain slows the game down.
+わだちや水たまりの水に周りの景色が映ります。雨でゲームが重くなる場合はオフにしてください。
 
 [wipers 35]
 Rain splashes

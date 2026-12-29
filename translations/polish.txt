@@ -241,6 +241,10 @@ Dużo
 Maximum
 Maksymalnie
 
+[wipers 84]
+Crazy
+Szaleńczo
+
 [wipers 3]
 Mud on the windshield
 Błoto na szybie
@@ -248,6 +252,14 @@ Błoto na szybie
 [wipers 52]
 How much mud lands on the windshield. Spinning tyres and driving into mud or water splash the glass.
 Ile błota trafia na szybę. Buksujące opony oraz wjazd w błoto lub wodę ochlapują szybę.
+
+[wipers 66]
+Rain on the mirrors
+Deszcz na lusterkach
+
+[wipers 67]
+Rain and snow land on the mirrors too.
+Deszcz i śnieg spadają też na lusterka.
 
 [wipers 55]
 Automatic wipers
@@ -293,9 +305,25 @@ Zmienia się sama
 Weather
 Pogoda
 
-[wipers 48]
-The sky, fog, rain and snow. Changes by itself: a few minutes of each, on any map. It rains on green maps, now and then it snows, and it snows on snowy ones.
-Niebo, mgła, deszcz i śnieg. Zmienia się sama: po kilka minut każdej, na dowolnej mapie. Na zielonych mapach pada deszcz, a czasem śnieg. Na zaśnieżonych pada śnieg.
+[wipers 68]
+The sky, fog, rain and snow. Changes by itself, on any map: clouds come before rain and clear after it, and fog is mostly at night and dawn. It rains on green maps, now and then it snows, and it snows on snowy ones.
+Niebo, mgła, deszcz i śnieg. Zmienia się sama, na dowolnej mapie: przed deszczem nadciągają chmury, a po nim się przejaśnia. Mgła pojawia się głównie nocą i o świcie. Na zielonych mapach pada deszcz, a czasem śnieg. Na zaśnieżonych pada śnieg.
+
+[wipers 80]
+Weather duration
+Czas trwania pogody
+
+[wipers 81]
+How long each kind of weather lasts. 1x is a few minutes, 2x is twice as long. The change to the next weather takes longer too. Only used with Weather on Changes by itself.
+Jak długo trwa każda pogoda. 1x to kilka minut, 2x dwa razy tyle. Przejście w następną pogodę też trwa dłużej. Działa tylko, gdy Pogoda jest na Zmienia się sama.
+
+[wipers 85]
+Random weather in main menu
+Losowa pogoda w menu głównym
+
+[wipers 86]
+A random weather and time of day each time the main menu opens. Off: the game's own weather there.
+Losowa pogoda i pora dnia przy każdym otwarciu menu głównego. Wyłączone: zostaje tam pogoda z gry.
 
 [wipers 26]
 Changing rain
@@ -340,6 +368,30 @@ Normalne
 [wipers 34]
 Far
 Daleko
+
+[wipers 62]
+Water in ruts
+Woda w koleinach
+
+[wipers 63]
+Deep ruts fill with water the longer it rains, and dry up when the rain stops. Needs Finer rain and snow.
+Głębokie koleiny napełniają się wodą, im dłużej pada, i wysychają, gdy deszcz ustanie. Wymaga opcji Drobniejszy deszcz i śnieg.
+
+[wipers 74]
+Puddles
+Kałuże
+
+[wipers 75]
+Rain makes puddles on level ground, most of all on concrete and asphalt. They dry up when the rain stops. Needs Finer rain and snow.
+Deszcz tworzy kałuże na równym podłożu, najwięcej na betonie i asfalcie. Wysychają, gdy deszcz ustanie. Wymaga opcji Drobniejszy deszcz i śnieg.
+
+[wipers 76]
+Water reflections
+Odbicia w wodzie
+
+[wipers 77]
+The water in ruts and puddles mirrors what's around it. Turn it off if rain slows the game down.
+W wodzie w koleinach i kałużach odbija się otoczenie. Wyłącz, jeśli deszcz spowalnia grę.
 
 [wipers 35]
 Rain splashes

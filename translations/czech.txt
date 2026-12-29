@@ -241,6 +241,10 @@ Hodně
 Maximum
 Maximálně
 
+[wipers 84]
+Crazy
+Šíleně
+
 [wipers 3]
 Mud on the windshield
 Bláto na skle
@@ -248,6 +252,14 @@ Bláto na skle
 [wipers 52]
 How much mud lands on the windshield. Spinning tyres and driving into mud or water splash the glass.
 Kolik bláta dopadne na čelní sklo. Protáčející se pneumatiky a vjezd do bláta nebo vody ohodí sklo.
+
+[wipers 66]
+Rain on the mirrors
+Déšť na zrcátkách
+
+[wipers 67]
+Rain and snow land on the mirrors too.
+Déšť a sníh dopadají i na zrcátka.
 
 [wipers 55]
 Automatic wipers
@@ -293,9 +305,25 @@ Mění se samo
 Weather
 Počasí
 
-[wipers 48]
-The sky, fog, rain and snow. Changes by itself: a few minutes of each, on any map. It rains on green maps, now and then it snows, and it snows on snowy ones.
-Obloha, mlha, déšť a sníh. Mění se samo: od každého pár minut, na jakékoli mapě. Na zelených mapách prší a občas sněží. Na zasněžených sněží.
+[wipers 68]
+The sky, fog, rain and snow. Changes by itself, on any map: clouds come before rain and clear after it, and fog is mostly at night and dawn. It rains on green maps, now and then it snows, and it snows on snowy ones.
+Obloha, mlha, déšť a sníh. Mění se samo, na jakékoli mapě: před deštěm se zatáhne a po něm se vyjasní, mlha bývá hlavně v noci a za svítání. Na zelených mapách prší a občas sněží. Na zasněžených sněží.
+
+[wipers 80]
+Weather duration
+Trvání počasí
+
+[wipers 81]
+How long each kind of weather lasts. 1x is a few minutes, 2x is twice as long. The change to the next weather takes longer too. Only used with Weather on Changes by itself.
+Jak dlouho každé počasí trvá. 1x je pár minut, 2x dvakrát tak dlouho. Déle trvá i přechod do dalšího počasí. Používá se jen s Počasím na Mění se samo.
+
+[wipers 85]
+Random weather in main menu
+Náhodné počasí v hlavní nabídce
+
+[wipers 86]
+A random weather and time of day each time the main menu opens. Off: the game's own weather there.
+Náhodné počasí a denní doba při každém otevření hlavní nabídky. Vypnuto: zůstane tam počasí ze hry.
 
 [wipers 26]
 Changing rain
@@ -340,6 +368,30 @@ Normální
 [wipers 34]
 Far
 Daleko
+
+[wipers 62]
+Water in ruts
+Voda v kolejích
+
+[wipers 63]
+Deep ruts fill with water the longer it rains, and dry up when the rain stops. Needs Finer rain and snow.
+Hluboké koleje se plní vodou, čím déle prší, a vyschnou, když déšť ustane. Vyžaduje Jemnější déšť a sníh.
+
+[wipers 74]
+Puddles
+Kaluže
+
+[wipers 75]
+Rain makes puddles on level ground, most of all on concrete and asphalt. They dry up when the rain stops. Needs Finer rain and snow.
+Déšť dělá na rovné zemi kaluže, nejvíc na betonu a asfaltu. Když déšť ustane, vyschnou. Vyžaduje Jemnější déšť a sníh.
+
+[wipers 76]
+Water reflections
+Odrazy ve vodě
+
+[wipers 77]
+The water in ruts and puddles mirrors what's around it. Turn it off if rain slows the game down.
+Ve vodě v kolejích a kalužích se zrcadlí okolí. Vypni to, pokud déšť zpomaluje hru.
 
 [wipers 35]
 Rain splashes

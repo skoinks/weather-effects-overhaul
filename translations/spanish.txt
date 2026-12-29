@@ -241,6 +241,10 @@ Alta
 Maximum
 Máxima
 
+[wipers 84]
+Crazy
+Demencial
+
 [wipers 3]
 Mud on the windshield
 Barro en el parabrisas
@@ -248,6 +252,14 @@ Barro en el parabrisas
 [wipers 52]
 How much mud lands on the windshield. Spinning tyres and driving into mud or water splash the glass.
 Cuánto barro cae en el parabrisas. Los neumáticos que patinan y el paso por barro o agua salpican el cristal.
+
+[wipers 66]
+Rain on the mirrors
+Lluvia en los retrovisores
+
+[wipers 67]
+Rain and snow land on the mirrors too.
+La lluvia y la nieve también caen en los retrovisores.
 
 [wipers 55]
 Automatic wipers
@@ -293,9 +305,25 @@ Cambia solo
 Weather
 Tiempo
 
-[wipers 48]
-The sky, fog, rain and snow. Changes by itself: a few minutes of each, on any map. It rains on green maps, now and then it snows, and it snows on snowy ones.
-El cielo, la niebla, la lluvia y la nieve. Cambia solo: unos minutos de cada uno, en cualquier mapa. En los mapas verdes llueve, y de vez en cuando nieva. En los nevados nieva.
+[wipers 68]
+The sky, fog, rain and snow. Changes by itself, on any map: clouds come before rain and clear after it, and fog is mostly at night and dawn. It rains on green maps, now and then it snows, and it snows on snowy ones.
+El cielo, la niebla, la lluvia y la nieve. Cambia solo, en cualquier mapa: las nubes llegan antes de la lluvia y se van después, y la niebla sale sobre todo de noche y al amanecer. En los mapas verdes llueve, y de vez en cuando nieva. En los nevados nieva.
+
+[wipers 80]
+Weather duration
+Duración del tiempo
+
+[wipers 81]
+How long each kind of weather lasts. 1x is a few minutes, 2x is twice as long. The change to the next weather takes longer too. Only used with Weather on Changes by itself.
+Cuánto dura cada tipo de tiempo. 1x son unos minutos, 2x es el doble. El paso al siguiente también tarda más. Solo se usa con Tiempo en Cambia solo.
+
+[wipers 85]
+Random weather in main menu
+Tiempo al azar en el menú principal
+
+[wipers 86]
+A random weather and time of day each time the main menu opens. Off: the game's own weather there.
+Un tiempo y una hora al azar cada vez que se abre el menú principal. Desactivado: allí queda el tiempo del juego.
 
 [wipers 26]
 Changing rain
@@ -340,6 +368,30 @@ Normal
 [wipers 34]
 Far
 Lejos
+
+[wipers 62]
+Water in ruts
+Agua en las rodadas
+
+[wipers 63]
+Deep ruts fill with water the longer it rains, and dry up when the rain stops. Needs Finer rain and snow.
+Las rodadas profundas se llenan de agua cuanto más llueve y se secan cuando para la lluvia. Necesita Lluvia y nieve más finas.
+
+[wipers 74]
+Puddles
+Charcos
+
+[wipers 75]
+Rain makes puddles on level ground, most of all on concrete and asphalt. They dry up when the rain stops. Needs Finer rain and snow.
+La lluvia forma charcos en terreno llano, sobre todo en hormigón y asfalto. Se secan cuando para la lluvia. Necesita Lluvia y nieve más finas.
+
+[wipers 76]
+Water reflections
+Reflejos en el agua
+
+[wipers 77]
+The water in ruts and puddles mirrors what's around it. Turn it off if rain slows the game down.
+El agua de las rodadas y los charcos refleja lo que hay alrededor. Desactívalo si la lluvia ralentiza el juego.
 
 [wipers 35]
 Rain splashes

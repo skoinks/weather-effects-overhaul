@@ -8,12 +8,15 @@ Working wipers, rain, snow and mud on the windshield, and weather that changes b
 
 - The wipers work on all 120 trucks in the game, in the cab and from outside. They work on many modded trucks too, see Modded trucks below.
 - Raindrops run down the glass, and hard rain blurs the view until the wipers pass. Snow settles on the glass.
-- Spinning tyres and driving into mud or water splash the glass. The glass gets dirty with the truck. The washer cleans it.
+- Spinning tyres and driving into mud or water splash the glass, with anything from thick lumps to thin brown water. The glass gets dirty with the truck. Hold the washer to clean it: a tap only smears the mud.
 - As an option, automatic wipers: they wipe when the glass needs it, and take mud off without the washer.
-- The weather changes by itself on any map: clear, cloudy, fog, and rain or snow from light to a downpour or a blizzard, a few minutes of each. It rains on green maps, now and then it snows, and it snows on snowy ones.
+- The weather changes by itself on any map: clear, cloudy, fog, and rain or snow from light to a downpour or a blizzard. Clouds come before the rain and clear after it. It rains on green maps, now and then it snows, and it snows on snowy ones.
 - Rain wets the truck and snow settles on it. On maps without snow, it covers trucks, trees and the ground for a short time and then melts.
 - Raindrops and snowflakes in the air are finer and move with the wind.
+- Ruts fill with water the longer it rains, and puddles form on level ground. They mirror what's around them, splash under the wheels and dry up after the rain.
 - As an option, mud gets stickier the longer it rains.
+
+![Water in the ruts and puddles in the rain](images/ruts_and_puddles.gif)
 
 ![Wipers in heavy rain, seen from the cab](images/heavy_rain_wipers.gif)
 
@@ -38,15 +41,21 @@ They are under **MODS**, in the main menu or the in-game Settings.
 
 | Setting | Default | What it does |
 |---|---|---|
-| Mud on the windshield | Medium | How much mud lands on the windshield: Off, Low, Medium, High or Maximum |
+| Mud on the windshield | Medium | How much mud lands on the windshield: Off, Low, Medium, High, Maximum or Crazy |
+| Rain on the mirrors | On | Rain and snow land on the mirrors too |
 | Automatic wipers | Off | With the Wipers key at off, the wipers wipe when the glass needs it. They clean mud by themselves and the washer does nothing |
 | Washer fluid | On | On: the wipers smear mud and the washer cleans it off. Off: the wipers clean mud by themselves and the washer does nothing |
 | Wipe after washing | On | When you let go of the washer key, the wipers wipe twice |
 | Weather on the truck | On | Rain wets the rest of the truck and snow settles on it. Also the snow on maps without snow. Snow on the ground needs Finer rain and snow on |
 | Weather | Changes by itself | A few minutes of each kind, on any map. As the map has it: the game's own weather, with its own fog and light |
+| Weather duration | 1x | How long each kind of weather lasts, 0.5x to 16x. 1x is a few minutes. Only used with Weather on Changes by itself |
+| Random weather in main menu | On | A random weather and time of day each time the main menu opens. Off: the game's own weather there |
 | Changing rain | On | The map's own rain gets lighter and heavier, up to a downpour. With Weather on Changes by itself, rain always does this |
 | Finer rain and snow | On | Finer raindrops and snowflakes in the air, in place of the game's |
 | Stickier mud in rain | Off | Mud gets stickier the longer it rains, and dries when the rain stops. It slows the truck down and the tyres grip less in it |
+| Water in ruts | On | Deep ruts fill with water the longer it rains, and dry up when the rain stops. Needs Finer rain and snow |
+| Puddles | On | Rain makes puddles on level ground, most of all on concrete and asphalt. Needs Finer rain and snow |
+| Water reflections | On | The water in ruts and puddles mirrors what's around it. Turn it off if rain slows the game down |
 | Rain splashes | Normal | How far from you raindrops splash on the ground. Lower it if rain slows the game down |
 | Test keys | Off | For testing: keys that change the weather while you drive, see below |
 
@@ -107,6 +116,8 @@ To uninstall, delete `scripts\srmods\wipers.srmod` and `scripts\sr_wipers.asi`. 
 
 - On trucks from other mods, blades that are one piece with the cab stay still. If the mod can't find the windshield, there's no rain on it.
 - Only the truck you're in uses its wipers.
+- Only the truck you're in moves the water in ruts and puddles.
+- Snowfall leaves no water in ruts and no puddles.
 - Co-op is untested.
 
 ## Languages
@@ -121,7 +132,7 @@ comment on mod.io with the better wording.
 - **No MODS entry in the main menu:** check that `dinput8.dll` is next to `SnowRunner.exe`, and `srloader.asi` is in
   `Sources\Bin\scripts`.
 - **The wipers don't move:** check that `sr_wipers.asi` is in `Sources\Bin\scripts` too. If it is, `sr_wipers.log` says what went wrong.
-- **Rain slows the game down:** set Rain splashes to Close.
+- **Rain slows the game down:** set Rain splashes to Close and turn off Water reflections.
 
 Report problems in Issues and attach `srloader.log` and `sr_wipers.log` from `Documents\My Games\SnowRunner`.
 

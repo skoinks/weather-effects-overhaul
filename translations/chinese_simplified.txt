@@ -241,6 +241,10 @@ High
 Maximum
 最大
 
+[wipers 84]
+Crazy
+疯狂
+
 [wipers 3]
 Mud on the windshield
 挡风玻璃上的泥浆
@@ -248,6 +252,14 @@ Mud on the windshield
 [wipers 52]
 How much mud lands on the windshield. Spinning tyres and driving into mud or water splash the glass.
 有多少泥浆落在挡风玻璃上。轮胎打滑以及驶入泥浆或水中会溅到玻璃上。
+
+[wipers 66]
+Rain on the mirrors
+后视镜上的雨
+
+[wipers 67]
+Rain and snow land on the mirrors too.
+雨雪也会落在后视镜上。
 
 [wipers 55]
 Automatic wipers
@@ -293,9 +305,25 @@ Changes by itself
 Weather
 天气
 
-[wipers 48]
-The sky, fog, rain and snow. Changes by itself: a few minutes of each, on any map. It rains on green maps, now and then it snows, and it snows on snowy ones.
-天空、雾、雨和雪。自动变化：在任何地图上，每种天气持续几分钟。绿色地图下雨，偶尔下雪；雪地地图下雪。
+[wipers 68]
+The sky, fog, rain and snow. Changes by itself, on any map: clouds come before rain and clear after it, and fog is mostly at night and dawn. It rains on green maps, now and then it snows, and it snows on snowy ones.
+天空、雾、雨和雪。自动变化：在任何地图上，下雨前云层渐多，雨后放晴，雾多在夜里和黎明出现。绿色地图下雨，偶尔下雪；雪地地图下雪。
+
+[wipers 80]
+Weather duration
+天气持续时间
+
+[wipers 81]
+How long each kind of weather lasts. 1x is a few minutes, 2x is twice as long. The change to the next weather takes longer too. Only used with Weather on Changes by itself.
+每种天气持续多久。1x 为几分钟，2x 为两倍时间。转变为下一种天气也会更慢。仅在天气设为自动变化时使用。
+
+[wipers 85]
+Random weather in main menu
+主菜单随机天气
+
+[wipers 86]
+A random weather and time of day each time the main menu opens. Off: the game's own weather there.
+每次打开主菜单时随机选择天气和时间。关闭：主菜单保持游戏原有的天气。
 
 [wipers 26]
 Changing rain
@@ -340,6 +368,30 @@ Normal
 [wipers 34]
 Far
 远
+
+[wipers 62]
+Water in ruts
+车辙积水
+
+[wipers 63]
+Deep ruts fill with water the longer it rains, and dry up when the rain stops. Needs Finer rain and snow.
+雨下得越久，深车辙里的积水越多，雨停后会变干。需要开启“更细的雨雪”。
+
+[wipers 74]
+Puddles
+水坑
+
+[wipers 75]
+Rain makes puddles on level ground, most of all on concrete and asphalt. They dry up when the rain stops. Needs Finer rain and snow.
+下雨会在平地上形成水坑，混凝土和沥青路面上最多。雨停后会变干。需要开启“更细的雨雪”。
+
+[wipers 76]
+Water reflections
+水面倒影
+
+[wipers 77]
+The water in ruts and puddles mirrors what's around it. Turn it off if rain slows the game down.
+车辙和水坑里的水会映出周围的景物。如果下雨时游戏变慢，请关闭。
 
 [wipers 35]
 Rain splashes

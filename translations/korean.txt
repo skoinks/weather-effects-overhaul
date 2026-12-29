@@ -241,6 +241,10 @@ High
 Maximum
 최대
 
+[wipers 84]
+Crazy
+미친 듯이
+
 [wipers 3]
 Mud on the windshield
 앞유리의 진흙
@@ -248,6 +252,14 @@ Mud on the windshield
 [wipers 52]
 How much mud lands on the windshield. Spinning tyres and driving into mud or water splash the glass.
 앞유리에 묻는 진흙의 양입니다. 타이어가 헛돌거나 진흙이나 물에 들어가면 유리에 튑니다.
+
+[wipers 66]
+Rain on the mirrors
+거울의 비
+
+[wipers 67]
+Rain and snow land on the mirrors too.
+비와 눈이 거울에도 떨어집니다.
 
 [wipers 55]
 Automatic wipers
@@ -293,9 +305,25 @@ Changes by itself
 Weather
 날씨
 
-[wipers 48]
-The sky, fog, rain and snow. Changes by itself: a few minutes of each, on any map. It rains on green maps, now and then it snows, and it snows on snowy ones.
-하늘, 안개, 비, 눈입니다. 저절로 바뀜: 어느 맵에서나 각각 몇 분씩 이어집니다. 푸른 맵에는 비가 내리고 가끔 눈도 내립니다. 눈 덮인 맵에는 눈이 내립니다.
+[wipers 68]
+The sky, fog, rain and snow. Changes by itself, on any map: clouds come before rain and clear after it, and fog is mostly at night and dawn. It rains on green maps, now and then it snows, and it snows on snowy ones.
+하늘, 안개, 비, 눈입니다. 저절로 바뀜: 어느 맵에서나 비가 오기 전에 구름이 끼고 비가 그치면 갭니다. 안개는 주로 밤과 새벽에 낍니다. 푸른 맵에는 비가 내리고 가끔 눈도 내립니다. 눈 덮인 맵에는 눈이 내립니다.
+
+[wipers 80]
+Weather duration
+날씨가 이어지는 시간
+
+[wipers 81]
+How long each kind of weather lasts. 1x is a few minutes, 2x is twice as long. The change to the next weather takes longer too. Only used with Weather on Changes by itself.
+각 날씨가 이어지는 시간입니다. 1x는 몇 분, 2x는 그 두 배입니다. 다음 날씨로 넘어가는 시간도 길어집니다. 날씨가 저절로 바뀜일 때만 쓰입니다.
+
+[wipers 85]
+Random weather in main menu
+메인 메뉴 무작위 날씨
+
+[wipers 86]
+A random weather and time of day each time the main menu opens. Off: the game's own weather there.
+메인 메뉴를 열 때마다 날씨와 시간대가 무작위로 바뀝니다. 끔: 게임의 원래 날씨를 유지합니다.
 
 [wipers 26]
 Changing rain
@@ -340,6 +368,30 @@ Normal
 [wipers 34]
 Far
 멀리
+
+[wipers 62]
+Water in ruts
+바퀴 자국에 고인 물
+
+[wipers 63]
+Deep ruts fill with water the longer it rains, and dry up when the rain stops. Needs Finer rain and snow.
+비가 오래 올수록 깊은 바퀴 자국에 물이 차고, 비가 그치면 마릅니다. '더 고운 비와 눈'이 필요합니다.
+
+[wipers 74]
+Puddles
+물웅덩이
+
+[wipers 75]
+Rain makes puddles on level ground, most of all on concrete and asphalt. They dry up when the rain stops. Needs Finer rain and snow.
+비가 오면 평평한 땅에 물웅덩이가 생기며, 콘크리트와 아스팔트에 가장 많습니다. 비가 그치면 마릅니다. '더 고운 비와 눈'이 필요합니다.
+
+[wipers 76]
+Water reflections
+물 반사
+
+[wipers 77]
+The water in ruts and puddles mirrors what's around it. Turn it off if rain slows the game down.
+바퀴 자국과 웅덩이의 물에 주변 모습이 비칩니다. 비 때문에 게임이 느려지면 끄세요.
 
 [wipers 35]
 Rain splashes

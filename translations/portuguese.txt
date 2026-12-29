@@ -241,6 +241,10 @@ Alta
 Maximum
 Máxima
 
+[wipers 84]
+Crazy
+Insana
+
 [wipers 3]
 Mud on the windshield
 Lama no para-brisa
@@ -248,6 +252,14 @@ Lama no para-brisa
 [wipers 52]
 How much mud lands on the windshield. Spinning tyres and driving into mud or water splash the glass.
 Quanta lama cai no para-brisa. Pneus patinando e a passagem por lama ou água respingam no vidro.
+
+[wipers 66]
+Rain on the mirrors
+Chuva nos retrovisores
+
+[wipers 67]
+Rain and snow land on the mirrors too.
+A chuva e a neve também caem nos retrovisores.
 
 [wipers 55]
 Automatic wipers
@@ -293,9 +305,25 @@ Muda sozinho
 Weather
 Clima
 
-[wipers 48]
-The sky, fog, rain and snow. Changes by itself: a few minutes of each, on any map. It rains on green maps, now and then it snows, and it snows on snowy ones.
-O céu, a neblina, a chuva e a neve. Muda sozinho: alguns minutos de cada, em qualquer mapa. Nos mapas verdes chove, e de vez em quando neva. Nos mapas com neve, neva.
+[wipers 68]
+The sky, fog, rain and snow. Changes by itself, on any map: clouds come before rain and clear after it, and fog is mostly at night and dawn. It rains on green maps, now and then it snows, and it snows on snowy ones.
+O céu, a neblina, a chuva e a neve. Muda sozinho, em qualquer mapa: as nuvens chegam antes da chuva e o céu abre depois dela, e a neblina vem mais à noite e ao amanhecer. Nos mapas verdes chove, e de vez em quando neva. Nos mapas com neve, neva.
+
+[wipers 80]
+Weather duration
+Duração do clima
+
+[wipers 81]
+How long each kind of weather lasts. 1x is a few minutes, 2x is twice as long. The change to the next weather takes longer too. Only used with Weather on Changes by itself.
+Quanto dura cada tipo de clima. 1x são alguns minutos, 2x é o dobro. A passagem para o próximo clima também demora mais. Só é usado com Clima em Muda sozinho.
+
+[wipers 85]
+Random weather in main menu
+Clima aleatório no menu principal
+
+[wipers 86]
+A random weather and time of day each time the main menu opens. Off: the game's own weather there.
+Um clima e uma hora aleatórios cada vez que o menu principal abre. Desligado: lá fica o clima do próprio jogo.
 
 [wipers 26]
 Changing rain
@@ -340,6 +368,30 @@ Normal
 [wipers 34]
 Far
 Longe
+
+[wipers 62]
+Water in ruts
+Água nas marcas de pneus
+
+[wipers 63]
+Deep ruts fill with water the longer it rains, and dry up when the rain stops. Needs Finer rain and snow.
+Marcas fundas de pneus se enchem de água quanto mais chove, e secam quando a chuva para. Precisa de Chuva e neve mais finas.
+
+[wipers 74]
+Puddles
+Poças
+
+[wipers 75]
+Rain makes puddles on level ground, most of all on concrete and asphalt. They dry up when the rain stops. Needs Finer rain and snow.
+A chuva forma poças em terreno plano, principalmente no concreto e no asfalto. Elas secam quando a chuva para. Precisa de Chuva e neve mais finas.
+
+[wipers 76]
+Water reflections
+Reflexos na água
+
+[wipers 77]
+The water in ruts and puddles mirrors what's around it. Turn it off if rain slows the game down.
+A água nas marcas de pneus e nas poças reflete o que está em volta. Desative se a chuva deixar o jogo lento.
 
 [wipers 35]
 Rain splashes
