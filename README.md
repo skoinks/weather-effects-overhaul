@@ -141,7 +141,6 @@ Report problems in Issues and attach `srloader.log` and `sr_wipers.log` from `Do
 - [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul): real gear shifters
 - [Overdue Maintenance](https://github.com/skoinks/overdue-maintenance): QoL and bugfix pack for SnowRunner
 - [Gauges Overhaul](https://github.com/skoinks/exterior-gauges): the truck's own dials in the outside view
-- [Walk Around](https://github.com/skoinks/walk-around): get out of the truck and walk
 - [Immersive Minimap and GPS](https://github.com/skoinks/immersive-minimap-and-gps): a minimap in the corner and a GPS on the dash
 - [Tank Tracks](https://github.com/skoinks/tank-tracks): tracked vehicles
 - [Sideloader](https://github.com/skoinks/sideloader): the mod loader, included in the zip
