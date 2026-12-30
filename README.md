@@ -145,6 +145,12 @@ Report problems in Issues and attach `srloader.log` and `sr_wipers.log` from `Do
 - [Tank Tracks](https://github.com/skoinks/tank-tracks): tracked vehicles
 - [Sideloader](https://github.com/skoinks/sideloader): the mod loader, included in the zip
 
+## Credits
+
+- [joeyduquebec](https://mod.io/g/snowrunner/u/joeyduquebec): tested the wipers of every truck in the game, from inside and outside
+- [Globalhacker](https://mod.io/g/snowrunner/u/wwwglobalhackerru): testing on many modded trucks, and ideas for the mud
+- СатИра: testing
+
 ## Terms
 
 Free to use. Please don't reupload or modify it. The source code is not included.
