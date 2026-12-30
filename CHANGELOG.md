@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.0.9
+
+- **The wipers of 60 trucks are corrected.** The arms turn on their bolts, wipe as far as they should and don't cross a middle post. Thanks to joeyduquebec, who
+  tested every truck.
+- The wiped glass keeps up with the blade, and its edge follows the blade on curved glass.
+- You can see the washer spray.
+- Rain splashes no longer show on grass and bushes or float in the air. Rings on puddles and lakes are smaller near you.
+- Fixed: white specks on the windows of trucks seen from outside in rain.
+- Fixed: the rain was gone for 20 to 30 seconds after leaving the garage.
+- Fixed: a white flash around the sun on some changes of weather.
+- MODS has a tab for each kind of mod instead of one long list, with each mod's keys under its options.
+- The newest loader (Sideloader 1.30).
+
 ## 1.0.8
 
 - **Water in ruts and puddles.** Deep ruts fill with water the longer it rains, and puddles form on level ground, concrete and asphalt. They mirror

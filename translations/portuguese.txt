@@ -117,6 +117,38 @@ Não é possível usar {1}
 Wheel button {1}
 Botão {1} do volante
 
+[core 59]
+Gearbox
+Câmbio
+
+[core 58]
+Weather
+Clima
+
+[core 66]
+Graphics
+Gráficos
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+Medidores
+
+[core 68]
+Trucks
+Veículos
+
+[core 69]
+Map and menus
+Mapa e menus
+
+[core 70]
+Other
+Outros
+
 [core 28]
 type
 digitar

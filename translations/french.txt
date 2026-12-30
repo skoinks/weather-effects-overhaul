@@ -117,6 +117,38 @@ Can't use {1}
 Wheel button {1}
 Bouton {1} du volant
 
+[core 59]
+Gearbox
+Boîte de vitesses
+
+[core 58]
+Weather
+Météo
+
+[core 66]
+Graphics
+Graphismes
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+Cadrans
+
+[core 68]
+Trucks
+Camions
+
+[core 69]
+Map and menus
+Carte et menus
+
+[core 70]
+Other
+Autres
+
 [core 28]
 type
 écrire

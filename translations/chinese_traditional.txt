@@ -117,6 +117,38 @@ Can't use {1}
 Wheel button {1}
 方向盤按鈕{1}
 
+[core 59]
+Gearbox
+變速箱
+
+[core 58]
+Weather
+天氣
+
+[core 66]
+Graphics
+圖形
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+儀表
+
+[core 68]
+Trucks
+卡車
+
+[core 69]
+Map and menus
+地圖和選單
+
+[core 70]
+Other
+其他
+
 [core 28]
 type
 輸入
