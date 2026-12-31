@@ -173,6 +173,34 @@ terminé
 cancel
 annuler
 
+[core 74]
+Smoke
+Fumée
+
+[core 75]
+Picture
+Image
+
+[core 76]
+Truck effects
+Effets sur les camions
+
+[core 77]
+Windshield
+Pare-brise
+
+[core 78]
+Time
+Heure
+
+[core 79]
+Ground
+Sol
+
+[core 80]
+Testing
+Tests
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 Next Gen Gameplay s'en charge tant que sa compatibilité est activée.
@@ -241,6 +269,18 @@ Needs Finer rain and snow on.
 Only used with Weather on As the map has it.
 Ne sert que si « Météo » est sur « Celle de la carte ».
 
+[core 71]
+Needs Free mouse in the cab on.
+« Souris libre en cabine » doit être activé.
+
+[core 72]
+Needs Free mouse outside on.
+« Souris libre en vue extérieure » doit être activé.
+
+[core 73]
+Needs Center the cab view on.
+« Recentrer la vue en cabine » doit être activé.
+
 [core 56]
 Only used while your truck is shown as an arrow.
 Ne sert que si votre camion est affiché comme une flèche.
@@ -249,9 +289,9 @@ Ne sert que si votre camion est affiché comme une flèche.
 Needs GPS in the garage on.
 L'option GPS au garage doit être activée.
 
-[wipers 1]
-Weather Effects Overhaul
-Weather Effects Overhaul
+[wipers 148]
+Weather and Effects Overhaul
+Weather and Effects Overhaul
 
 [wipers 61]
 Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off. They turn off with the engine. The keys are below.
@@ -317,14 +357,6 @@ Essuyer après le lavage
 When you let go of the washer key, the wipers wipe twice.
 Quand vous relâchez la touche du lave-glace, les essuie-glaces passent deux fois.
 
-[wipers 14]
-Weather on the truck
-Météo sur le camion
-
-[wipers 15]
-Rain wets the rest of the truck and snow settles on it. On maps without snow it covers trucks, trees and the ground for a short time, then melts. Snow on the ground needs Finer rain and snow on.
-La pluie mouille le reste du camion et la neige s'y dépose. Sur les cartes sans neige, elle couvre les camions, les arbres et le sol un court moment, puis fond. La neige au sol demande que « Pluie et neige plus fines » soit activé.
-
 [wipers 16]
 As the map has it
 Celle de la carte
@@ -345,17 +377,25 @@ Le ciel, le brouillard, la pluie et la neige. Change toute seule, sur toutes les
 Weather duration
 Durée de chaque météo
 
-[wipers 81]
-How long each kind of weather lasts. 1x is a few minutes, 2x is twice as long. The change to the next weather takes longer too. Only used with Weather on Changes by itself.
-Combien de temps dure chaque météo. 1x : quelques minutes, 2x : deux fois plus. Le passage à la météo suivante est aussi plus long. Utilisé seulement avec Météo sur Change toute seule.
+[wipers 146]
+How long each kind of weather lasts, in real minutes whatever the Time speed. 1x is a few minutes, 2x is twice as long. The change to the next weather takes longer too. Only used with Weather on Changes by itself.
+La durée de chaque type de météo, en minutes réelles quelle que soit la « Vitesse du temps ». 1x correspond à quelques minutes, 2x au double. Le passage à la météo suivante est plus long aussi. Ne sert que si « Météo » est sur « Change toute seule ».
 
-[wipers 85]
-Random weather in main menu
-Météo au hasard dans le menu principal
+[wipers 87]
+Real weather
+Météo réelle
 
-[wipers 86]
-A random weather and time of day each time the main menu opens. Off: the game's own weather there.
-Une météo et une heure au hasard à chaque ouverture du menu principal. Désactivé : le menu garde la météo du jeu.
+[wipers 135]
+The weather outside at the place below. The place goes to open-meteo.com every 15 minutes and the weather comes back. While this is off or without a place nothing goes online. Weather data by Open-Meteo.com.
+La météo du moment au lieu indiqué plus bas. Le lieu est envoyé à open-meteo.com toutes les 15 minutes, qui renvoie la météo. Si l'option est désactivée ou sans lieu, rien n'est envoyé en ligne. Données météo : Open-Meteo.com.
+
+[wipers 142]
+Place
+Lieu
+
+[wipers 143]
+Paste the place
+Coller le lieu
 
 [wipers 26]
 Changing rain
@@ -373,6 +413,74 @@ Pluie et neige plus fines
 Raindrops and snowflakes in the air are finer and move with the wind, in place of the game's.
 Les gouttes et les flocons dans l'air sont plus fins et suivent le vent, à la place de ceux du jeu.
 
+[wipers 14]
+Weather on the truck
+Météo sur le camion
+
+[wipers 15]
+Rain wets the rest of the truck and snow settles on it. On maps without snow it covers trucks, trees and the ground for a short time, then melts. Snow on the ground needs Finer rain and snow on.
+La pluie mouille le reste du camion et la neige s'y dépose. Sur les cartes sans neige, elle couvre les camions, les arbres et le sol un court moment, puis fond. La neige au sol demande que « Pluie et neige plus fines » soit activé.
+
+[wipers 85]
+Random weather in main menu
+Météo au hasard dans le menu principal
+
+[wipers 86]
+A random weather and time of day each time the main menu opens. Off: the game's own weather there.
+Une météo et une heure au hasard à chaque ouverture du menu principal. Désactivé : le menu garde la météo du jeu.
+
+[wipers 89]
+Time speed
+Vitesse du temps
+
+[wipers 147]
+How fast time passes. At 1x a day takes an hour. At Real time it takes 24 hours. How long the weather lasts doesn't change with it. In co-op the host's counts.
+La vitesse à laquelle le temps passe. À 1x, une journée dure une heure. Sur « Temps réel », elle dure 24 heures. La durée de chaque météo n'en dépend pas. En coop, c'est le réglage de l'hôte qui compte.
+
+[wipers 91]
+The game's
+Du jeu
+
+[wipers 92]
+This PC's
+De ce PC
+
+[wipers 93]
+Clock
+Horloge
+
+[wipers 94]
+This PC's: the time of day in the game is the time of day where you are. Time speed is then not used. When a task sets the time it stays the game's until you load a map.
+De ce PC : l'heure du jeu est l'heure qu'il est chez vous. « Vitesse du temps » ne sert alors pas. Quand une tâche fixe l'heure, celle du jeu reste jusqu'au chargement d'une carte.
+
+[wipers 95]
+Time in hard mode
+Heure en mode difficile
+
+[wipers 96]
+Also change the time where the game doesn't let you skip it: in hard mode and in New Game+ with time skipping off.
+Change aussi l'heure là où le jeu ne permet pas d'accélérer le temps : en mode difficile, et en New Game+ quand cette option est désactivée.
+
+[wipers 127]
+Vanilla
+Vanilla
+
+[wipers 128]
+Darker
+Plus sombre
+
+[wipers 129]
+Dark
+Sombre
+
+[wipers 131]
+Darkest night
+Obscurité des nuits
+
+[wipers 144]
+How dark nights get where no lamp shines. Darkest under clouds and a little lighter under a clear sky. Vanilla: as the game has them. Lamps and headlights stay as bright as they are.
+À quel point les nuits sont sombres là où rien n'éclaire. Plus sombres sous les nuages, un peu plus claires par ciel dégagé. Vanilla : comme dans le jeu. Les lampes et les phares éclairent toujours autant.
+
 [wipers 5]
 A little
 Un peu
@@ -389,8 +497,8 @@ Boue plus collante sous la pluie
 Mud gets stickier the longer it rains, and dries when the rain stops. Sticky mud slows the truck down and the tyres grip less in it. Better tyres stay better. In co-op it only counts for players who have it on.
 Plus il pleut longtemps, plus la boue colle. Elle sèche quand la pluie s'arrête. La boue collante ralentit le camion et les pneus y adhèrent moins. Les meilleurs pneus restent meilleurs. En coop, cela ne compte que pour les joueurs qui l'ont activé.
 
-[wipers 32]
-Close
+[wipers 153]
+Near
 Proche
 
 [wipers 33]
@@ -441,9 +549,17 @@ Touches de test
 Keys to play with the weather while you drive, and a line at the bottom that says what's on. F8: next weather (Shift+F8 back). F6: another sky. F7: fast changes. F9: mud on the glass, then clean. F10: soaked ground.
 Des touches pour jouer avec la météo en conduisant, et une ligne en bas qui dit ce qui est actif. F8 : météo suivante (Maj+F8 pour revenir). F6 : un autre ciel. F7 : changements rapides. F9 : boue sur la vitre, puis propre. F10 : sol détrempé.
 
-[wipers 39]
-Weather Effects Overhaul is off.
-Weather Effects Overhaul est désactivé.
+[wipers 149]
+Weather and Effects Overhaul is off.
+Weather and Effects Overhaul est désactivé.
+
+[wipers 145]
+Skip to {1}
+Passer à {1}
+
+[wipers 98]
+{1}: {2} at {3}.
+{1} : {2} à {3}.
 
 [wipers 40]
 It needs the current version of the game.
@@ -457,6 +573,114 @@ Un autre mod gêne peut-être : voir sr_wipers.log
 The file sr_wipers.asi is missing.
 Le fichier sr_wipers.asi est absent.
 
+[wipers 136]
+Skip time
+Accélérer le temps
+
+[wipers 137]
+The time follows this PC's clock. Set Clock in MODS to The game's to change it.
+L'heure suit l'horloge de ce PC. Pour la changer, réglez « Horloge » sur « Du jeu » dans MODS.
+
+[wipers 103]
+Goes to the time picked above. A timed task you're doing can fail.
+Passe à l'heure choisie ci-dessus. Une tâche chronométrée en cours peut échouer.
+
+[wipers 104]
+Goes to the next part of the day: 6:00 or 13:00 or 20:30 or midnight. A timed task you're doing can fail.
+Passe au moment suivant de la journée : 6:00, 13:00, 20:30 ou minuit. Une tâche chronométrée en cours peut échouer.
+
+[wipers 100]
+Not set
+Non défini
+
+[wipers 101]
+Paste
+Coller
+
+[wipers 105]
+Takes the place from the clipboard so you can check it before you save it.
+Prend le lieu dans le presse-papiers pour que vous puissiez le vérifier avant de l'enregistrer.
+
+[wipers 106]
+Press to type a city or a GPS location. Add the country after a comma if there are more with that name. Latin letters work best.
+Appuyez pour écrire une ville ou une position GPS. Si plusieurs villes portent ce nom, ajoutez le pays après une virgule. Les lettres latines marchent le mieux.
+
+[wipers 107]
+Turn on Real weather to use it.
+Activez « Météo réelle » pour l'utiliser.
+
+[wipers 108]
+Asking open-meteo.com...
+Demande à open-meteo.com...
+
+[wipers 109]
+No place with that name was found.
+Aucun lieu trouvé à ce nom.
+
+[wipers 110]
+No answer from open-meteo.com. It tries again every minute.
+Pas de réponse d'open-meteo.com. Nouvel essai toutes les minutes.
+
+[wipers 152]
+Clear sky
+Ciel dégagé
+
+[wipers 112]
+Cloudy
+Nuageux
+
+[wipers 113]
+Fog
+Brouillard
+
+[wipers 114]
+Light rain or snow
+Pluie ou neige faible
+
+[wipers 115]
+Rain or snow
+Pluie ou neige
+
+[wipers 116]
+Downpour or blizzard
+Averse ou blizzard
+
+[wipers 117]
+A city such as Berlin or Paris, Texas. Or a GPS location such as 48.85837009123456, 2.29448123456789.
+Une ville comme Berlin ou Paris, Texas. Ou une position GPS comme 48.85837009123456, 2.29448123456789.
+
+[wipers 118]
+Enter saves it. Esc keeps the old one.
+Entrée l'enregistre. Esc garde l'ancien.
+
+[wipers 150]
+Time to go to
+Heure voulue
+
+[wipers 151]
+In steps of 15 minutes. Nothing changes until you press Go to this time.
+Par pas de 15 minutes. Rien ne change tant que vous n'appuyez pas sur « Passer à cette heure ».
+
+[wipers 119]
+Go to this time
+Passer à cette heure
+
+[wipers 120]
+Skip ahead
+Avancer
+
+[wipers 123]
+Time
+Heure
+
+[wipers 124]
+Stopped
+Arrêté
+
+[wipers 125]
+Real time
+Temps réel
+
 [wipers 46]
 Wipers
 Essuie-glaces
@@ -464,3 +688,335 @@ Essuie-glaces
 [wipers 47]
 Windshield washer
 Lave-glace du pare-brise
+
+[wipers 126]
+Time and weather on the map in hard mode
+Heure et météo sur la carte en mode difficile
+
+[graphics 1]
+Effects
+Effets
+
+[graphics 2]
+Exhaust smoke, picture styles, and effects on trucks and around their wheels.
+Fumée d'échappement, styles d'image et effets sur les camions et autour de leurs roues.
+
+[graphics 3]
+Low
+Faible
+
+[graphics 4]
+Medium
+Moyenne
+
+[graphics 5]
+High
+Élevée
+
+[graphics 6]
+Smoke
+Fumée
+
+[graphics 7]
+How fine the exhaust smoke is. Lower it if smoke slows the game down. Off shows the game's own exhaust.
+La finesse de la fumée d'échappement. Baissez-la si la fumée ralentit le jeu. Désactivé : affiche la fumée du jeu.
+
+[graphics 8]
+Less
+Moins
+
+[graphics 9]
+Normal
+Normale
+
+[graphics 10]
+More
+Plus
+
+[graphics 11]
+A lot
+Beaucoup
+
+[graphics 12]
+Amount of smoke
+Quantité de fumée
+
+[graphics 13]
+How thick the exhaust is.
+L'épaisseur de la fumée d'échappement.
+
+[graphics 14]
+With the game's
+Avec celle du jeu
+
+[graphics 15]
+Instead of the game's
+À la place de celle du jeu
+
+[graphics 16]
+Smoke style
+Style de fumée
+
+[graphics 17]
+With the game's: a little of the game's own exhaust stays, and mirrors show it. Instead of the game's: only this smoke is shown, and none in mirrors.
+Avec celle du jeu : il reste un peu de la fumée du jeu, visible dans les rétroviseurs. À la place de celle du jeu : seule cette fumée s'affiche, et aucune dans les rétroviseurs.
+
+[graphics 18]
+Steam after water
+Vapeur en sortant de l'eau
+
+[graphics 19]
+A hot engine steams for a while when it comes out of deep water.
+Un moteur chaud dégage de la vapeur un moment quand il sort d'une eau profonde.
+
+[graphics 20]
+Steam from hot engines
+Vapeur des moteurs chauds
+
+[graphics 21]
+With Next Gen Gameplay, an engine that gets too hot steams until it has cooled. Without it engines don't overheat.
+Avec Next Gen Gameplay, un moteur trop chaud dégage de la vapeur jusqu'à ce qu'il refroidisse. Sans ce mod, les moteurs ne surchauffent pas.
+
+[graphics 22]
+The game's
+Du jeu
+
+[graphics 23]
+Clear
+Net
+
+[graphics 24]
+Realistic
+Réaliste
+
+[graphics 25]
+Cinematic
+Cinéma
+
+[graphics 26]
+Pastel
+Pastel
+
+[graphics 27]
+Picture style
+Style d'image
+
+[graphics 63]
+How the picture looks, in any weather. Clear: darker shade, more contrast, less haze. Realistic: bright, flat daylight with less color. Cinematic: deep blacks, warm light, cool shade. Pastel: soft and light.
+L'aspect de l'image, par tous les temps. Net : ombres plus sombres, plus de contraste, moins de brume. Réaliste : lumière du jour vive et uniforme, moins de couleur. Cinéma : noirs profonds, lumière chaude, ombres froides. Pastel : doux et clair.
+
+[graphics 29]
+Style strength
+Intensité du style
+
+[graphics 30]
+How strong the picture style is.
+À quel point le style d'image est marqué.
+
+[graphics 31]
+Sharper chrome
+Chromes plus nets
+
+[graphics 32]
+Chrome and other smooth metal reflect more clearly.
+Les reflets sur les chromes et les autres métaux lisses sont plus nets.
+
+[graphics 33]
+Clear coat
+Vernis
+
+[graphics 34]
+Smooth, clean paint gets a glossy layer that reflects the sky.
+La peinture lisse et propre reçoit une couche brillante qui reflète le ciel.
+
+[graphics 35]
+Ground in reflections
+Sol dans les reflets
+
+[graphics 64]
+Low chrome and paint reflect the color of the ground around the truck.
+Les chromes et la peinture des parties basses reflètent la couleur du sol autour du camion.
+
+[graphics 37]
+Sun glints
+Éclats du soleil
+
+[graphics 38]
+The sun sparkles in chrome and glossy paint.
+Le soleil scintille sur les chromes et la peinture brillante.
+
+[graphics 39]
+Shinier wheels
+Roues plus brillantes
+
+[graphics 40]
+Smooth metal rims reflect more clearly.
+Les reflets sur les jantes en métal lisse sont plus nets.
+
+[graphics 41]
+Clearer windows
+Vitres plus réfléchissantes
+
+[graphics 42]
+Truck windows mirror the sky more strongly when seen from outside.
+Vues de l'extérieur, les vitres des camions reflètent davantage le ciel.
+
+[graphics 43]
+Wet mud
+Boue mouillée
+
+[graphics 44]
+Fresh mud on trucks is glossy, and dull again once it's dry.
+La boue fraîche sur les camions brille, puis redevient mate en séchant.
+
+[graphics 45]
+Dust
+Poussière
+
+[graphics 46]
+Thin dust settles on trucks in dry weather. Rain washes it off.
+Une fine poussière se dépose sur les camions par temps sec. La pluie l'enlève.
+
+[graphics 47]
+Water beads
+Gouttes sur la peinture
+
+[graphics 48]
+Rain stands in beads on clean paint and runs down.
+La pluie perle sur la peinture propre et ruisselle.
+
+[graphics 49]
+Rain spots
+Taches de pluie
+
+[graphics 50]
+Rain wets trucks drop by drop until they are wet all over. They dry in patches.
+La pluie mouille les camions goutte à goutte jusqu'à les couvrir entièrement. Ils sèchent par endroits.
+
+[graphics 51]
+Dripping water
+Eau qui goutte
+
+[graphics 52]
+Rain drips off trucks and trailers. Water runs off a truck that comes out of deep water.
+La pluie goutte des camions et des remorques. L'eau ruisselle d'un camion qui sort d'une eau profonde.
+
+[graphics 53]
+Puddles in truck beds
+Flaques dans les bennes
+
+[graphics 54]
+Rain leaves puddles in pickup beds and on flatbeds and trailers.
+La pluie laisse des flaques dans les bennes des pick-up, sur les plateaux et les remorques.
+
+[graphics 55]
+Water spray
+Projections d'eau
+
+[graphics 56]
+Wheels throw up a big spray when a truck drives fast through water.
+Les roues soulèvent de grandes gerbes quand un camion traverse l'eau à vive allure.
+
+[graphics 57]
+Mud spray
+Projections de boue
+
+[graphics 58]
+Wheels throw mud. Chunks from firm mud and thick brown water from wet mud.
+Les roues projettent de la boue. Des mottes si elle est ferme, une eau brune et épaisse si elle est mouillée.
+
+[graphics 59]
+Shadow under trucks
+Ombre sous les camions
+
+[graphics 60]
+A soft shadow under trucks and in their wheel arches.
+Une ombre douce sous les camions et dans leurs passages de roue.
+
+[graphics 61]
+Light glow
+Halo des lumières
+
+[graphics 62]
+A soft glow around lamps, stronger in fog, rain and snow.
+Une lueur douce autour des lampes, plus forte dans le brouillard, sous la pluie et la neige.
+
+[headlights 1]
+Headlights
+Phares
+
+[headlights 21]
+Other lamps for the headlights of the truck you drive, with a high beam and marker lights on their own.
+D'autres ampoules pour les phares du camion que vous conduisez, avec des feux de route et des feux de position séparés.
+
+[headlights 3]
+Hide the beam model
+Masquer le modèle du faisceau
+
+[headlights 4]
+Takes away the flat glowing beam in front of the driven truck's lamps.
+Enlève le faisceau plat et lumineux devant les phares du camion que vous conduisez.
+
+[headlights 5]
+The game's
+Du jeu
+
+[headlights 6]
+Half
+Moitié
+
+[headlights 7]
+A quarter
+Un quart
+
+[headlights 8]
+None
+Aucun
+
+[headlights 9]
+Lamp glare
+Éclat des phares
+
+[headlights 10]
+How big the flares and streaks on the driven truck's headlights are.
+La taille des halos et des traînées de lumière sur les phares du camion que vous conduisez.
+
+[headlights 11]
+Stock
+D'origine
+
+[headlights 12]
+Selective yellow
+Jaune sélectif
+
+[headlights 13]
+Xenon
+Xénon
+
+[headlights 14]
+LED
+LED
+
+[headlights 15]
+Lamp type
+Type d'ampoule
+
+[headlights 22]
+Stock: the truck's own color, soft edge. Selective yellow: yellow, soft edge. Xenon: whiter, wide and even, sharp edge. LED: white, in blocks, dark above the edge.
+D'origine : la couleur propre au camion, bord doux. Jaune sélectif : jaune, bord doux. Xénon : plus blanc, large et uniforme, bord net. LED : blanc, en blocs, sombre au-dessus du bord.
+
+[headlights 17]
+Strength
+Intensité
+
+[headlights 18]
+How bright the light is. Lower it if snow glares.
+La force de la lumière. Baissez-la si la neige éblouit.
+
+[headlights 19]
+Separate marker lights
+Feux de position séparés
+
+[headlights 23]
+On: the headlight button goes from off to marker lights to low beam to high beam. Off: it goes from off to low beam to high beam, and the marker lights come on with the low beam.
+Activé : le bouton des phares passe d'éteint aux feux de position, puis de croisement, puis de route. Désactivé : il passe d'éteint aux feux de croisement, puis de route, et les feux de position s'allument avec les feux de croisement.

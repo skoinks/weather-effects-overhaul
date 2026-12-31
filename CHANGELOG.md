@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.1
+
+- **New name: Weather and Effects Overhaul.** Your settings are kept.
+- **Water and mud from the wheels.** Big sprays in water, chunks from firm mud and thick brown water from wet mud.
+- **Better looking trucks.** Chrome, paint, rims and windows reflect more clearly. Rain wets trucks drop by drop, stands in beads, drips off and leaves puddles in truck beds. Fresh mud is glossy, and dust settles in dry weather.
+- **New exhaust smoke.** It has volume and goes by the engine. A hot engine steams after deep water.
+- **New headlights** for the truck you drive: Stock, Selective yellow, Xenon and LED, with a low and a high beam. No flat glowing beam in front of the lamps, and less glare.
+- The headlight button goes from off to marker lights to low beam to high beam. Separate marker lights in MODS changes that.
+- **Picture styles:** Clear, Realistic, Cinematic and Pastel. Clear is on from the start, with darker shade, more contrast and less haze.
+- **Darker nights.** New option Darkest night: Vanilla, Darker or Dark.
+- **Skip to any time of day** with T on the map. New options Time speed, Clock and Time in hard mode.
+- **Real weather,** off by default: the weather outside at a place you choose, by Open-Meteo. The mod only goes online while it's on.
+- Each effect has its own switch in MODS, on the Graphics tab. Weather's options have headings.
+- New defaults, if you never changed them: Mud on the windshield is Maximum, Rain splashes is Far and nights are Darker.
+- Rain comes less often.
+- The Ford F750's wipers wipe more of the glass.
+- The newest loader (Sideloader 1.31).
+
 ## 1.0.9
 
 - **The wipers of 60 trucks are corrected.** The arms turn on their bolts, wipe as far as they should and don't cross a middle post. Thanks to joeyduquebec, who

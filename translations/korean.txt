@@ -173,6 +173,34 @@ done
 cancel
 취소
 
+[core 74]
+Smoke
+연기
+
+[core 75]
+Picture
+화면
+
+[core 76]
+Truck effects
+트럭 효과
+
+[core 77]
+Windshield
+앞유리
+
+[core 78]
+Time
+시간
+
+[core 79]
+Ground
+땅
+
+[core 80]
+Testing
+테스트
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 지원이 켜져 있는 동안에는 Next Gen Gameplay가 이 기능을 맡습니다.
@@ -241,6 +269,18 @@ Needs Finer rain and snow on.
 Only used with Weather on As the map has it.
 '날씨'가 '맵 그대로'일 때만 사용됩니다.
 
+[core 71]
+Needs Free mouse in the cab on.
+'운전석 시점 자유 마우스'를 켜야 합니다.
+
+[core 72]
+Needs Free mouse outside on.
+'외부 시점 자유 마우스'를 켜야 합니다.
+
+[core 73]
+Needs Center the cab view on.
+'운전석 시점 정면 복귀'를 켜야 합니다.
+
 [core 56]
 Only used while your truck is shown as an arrow.
 내 트럭이 화살표로 표시될 때만 사용됩니다.
@@ -249,9 +289,9 @@ Only used while your truck is shown as an arrow.
 Needs GPS in the garage on.
 '차고의 GPS'가 켜져 있어야 합니다.
 
-[wipers 1]
-Weather Effects Overhaul
-Weather Effects Overhaul
+[wipers 148]
+Weather and Effects Overhaul
+Weather and Effects Overhaul
 
 [wipers 61]
 Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off. They turn off with the engine. The keys are below.
@@ -317,14 +357,6 @@ Wipe after washing
 When you let go of the washer key, the wipers wipe twice.
 워셔 키를 놓으면 와이퍼가 두 번 닦습니다.
 
-[wipers 14]
-Weather on the truck
-트럭에 내리는 날씨
-
-[wipers 15]
-Rain wets the rest of the truck and snow settles on it. On maps without snow it covers trucks, trees and the ground for a short time, then melts. Snow on the ground needs Finer rain and snow on.
-비는 트럭의 나머지 부분도 적시고 눈은 그 위에 쌓입니다. 눈이 없는 맵에서는 잠시 트럭과 나무와 땅을 덮었다가 녹습니다. 땅에 쌓이는 눈은 '더 고운 비와 눈'을 켜야 합니다.
-
 [wipers 16]
 As the map has it
 맵 그대로
@@ -345,17 +377,25 @@ The sky, fog, rain and snow. Changes by itself, on any map: clouds come before r
 Weather duration
 날씨가 이어지는 시간
 
-[wipers 81]
-How long each kind of weather lasts. 1x is a few minutes, 2x is twice as long. The change to the next weather takes longer too. Only used with Weather on Changes by itself.
-각 날씨가 이어지는 시간입니다. 1x는 몇 분, 2x는 그 두 배입니다. 다음 날씨로 넘어가는 시간도 길어집니다. 날씨가 저절로 바뀜일 때만 쓰입니다.
+[wipers 146]
+How long each kind of weather lasts, in real minutes whatever the Time speed. 1x is a few minutes, 2x is twice as long. The change to the next weather takes longer too. Only used with Weather on Changes by itself.
+각 날씨가 이어지는 시간입니다. '시간 속도'와 관계없이 실제 시간을 기준으로 합니다. 1x는 몇 분, 2x는 그 두 배입니다. 다음 날씨로 바뀌는 과정도 길어집니다. '날씨'가 '저절로 바뀜'일 때만 사용됩니다.
 
-[wipers 85]
-Random weather in main menu
-메인 메뉴 무작위 날씨
+[wipers 87]
+Real weather
+실제 날씨
 
-[wipers 86]
-A random weather and time of day each time the main menu opens. Off: the game's own weather there.
-메인 메뉴를 열 때마다 날씨와 시간대가 무작위로 바뀝니다. 끔: 게임의 원래 날씨를 유지합니다.
+[wipers 135]
+The weather outside at the place below. The place goes to open-meteo.com every 15 minutes and the weather comes back. While this is off or without a place nothing goes online. Weather data by Open-Meteo.com.
+아래에 정한 장소의 실제 날씨를 적용합니다. 15분마다 장소를 open-meteo.com에 보내고 날씨를 받아 옵니다. 이 설정을 끄거나 장소가 없으면 아무것도 전송하지 않습니다. 날씨 데이터 제공: Open-Meteo.com
+
+[wipers 142]
+Place
+장소
+
+[wipers 143]
+Paste the place
+장소 붙여넣기
 
 [wipers 26]
 Changing rain
@@ -373,6 +413,74 @@ Finer rain and snow
 Raindrops and snowflakes in the air are finer and move with the wind, in place of the game's.
 공중의 빗방울과 눈송이가 게임의 것보다 더 곱고 바람에 따라 움직입니다.
 
+[wipers 14]
+Weather on the truck
+트럭에 내리는 날씨
+
+[wipers 15]
+Rain wets the rest of the truck and snow settles on it. On maps without snow it covers trucks, trees and the ground for a short time, then melts. Snow on the ground needs Finer rain and snow on.
+비는 트럭의 나머지 부분도 적시고 눈은 그 위에 쌓입니다. 눈이 없는 맵에서는 잠시 트럭과 나무와 땅을 덮었다가 녹습니다. 땅에 쌓이는 눈은 '더 고운 비와 눈'을 켜야 합니다.
+
+[wipers 85]
+Random weather in main menu
+메인 메뉴 무작위 날씨
+
+[wipers 86]
+A random weather and time of day each time the main menu opens. Off: the game's own weather there.
+메인 메뉴를 열 때마다 날씨와 시간대가 무작위로 바뀝니다. 끔: 게임의 원래 날씨를 유지합니다.
+
+[wipers 89]
+Time speed
+시간 속도
+
+[wipers 147]
+How fast time passes. At 1x a day takes an hour. At Real time it takes 24 hours. How long the weather lasts doesn't change with it. In co-op the host's counts.
+시간이 흐르는 속도입니다. 1x에서는 하루가 1시간, '현실과 동일'에서는 24시간입니다. 날씨가 이어지는 시간은 바뀌지 않습니다. 협동 플레이에서는 호스트의 설정이 적용됩니다.
+
+[wipers 91]
+The game's
+게임 기본
+
+[wipers 92]
+This PC's
+이 PC
+
+[wipers 93]
+Clock
+시계
+
+[wipers 94]
+This PC's: the time of day in the game is the time of day where you are. Time speed is then not used. When a task sets the time it stays the game's until you load a map.
+이 PC: 게임 속 시각이 지금 있는 곳의 실제 시각과 같아집니다. 이때 '시간 속도'는 사용되지 않습니다. 임무가 시각을 바꾸면 맵을 불러올 때까지 게임의 시각을 따릅니다.
+
+[wipers 95]
+Time in hard mode
+하드 모드에서 시간 변경
+
+[wipers 96]
+Also change the time where the game doesn't let you skip it: in hard mode and in New Game+ with time skipping off.
+게임에서 시간을 건너뛸 수 없는 경우에도 시간을 바꿉니다. 하드 모드와 시간 건너뛰기가 꺼진 New Game+에 적용됩니다.
+
+[wipers 127]
+Vanilla
+바닐라
+
+[wipers 128]
+Darker
+조금 어둡게
+
+[wipers 129]
+Dark
+어둡게
+
+[wipers 131]
+Darkest night
+밤의 어둡기
+
+[wipers 144]
+How dark nights get where no lamp shines. Darkest under clouds and a little lighter under a clear sky. Vanilla: as the game has them. Lamps and headlights stay as bright as they are.
+불빛이 없는 곳에서 밤이 얼마나 어두워지는지 정합니다. 흐린 밤이 가장 어둡고 맑은 밤은 조금 더 밝습니다. 바닐라: 게임의 원래 밤입니다. 조명과 전조등의 밝기는 그대로입니다.
+
 [wipers 5]
 A little
 조금
@@ -389,8 +497,8 @@ Stickier mud in rain
 Mud gets stickier the longer it rains, and dries when the rain stops. Sticky mud slows the truck down and the tyres grip less in it. Better tyres stay better. In co-op it only counts for players who have it on.
 비가 오래 내릴수록 진흙이 끈적해지고 비가 그치면 마릅니다. 끈적한 진흙에서는 트럭이 느려지고 타이어 접지력이 떨어집니다. 좋은 타이어는 여전히 더 좋습니다. 협동 플레이에서는 이 설정을 켠 플레이어에게만 적용됩니다.
 
-[wipers 32]
-Close
+[wipers 153]
+Near
 가까이
 
 [wipers 33]
@@ -441,9 +549,17 @@ Test keys
 Keys to play with the weather while you drive, and a line at the bottom that says what's on. F8: next weather (Shift+F8 back). F6: another sky. F7: fast changes. F9: mud on the glass, then clean. F10: soaked ground.
 운전하면서 날씨를 바꿔 보는 키와, 무엇이 켜져 있는지 알려 주는 화면 아래 줄입니다. F8: 다음 날씨(Shift+F8 이전). F6: 다른 하늘. F7: 빠른 변화. F9: 유리에 진흙, 다시 누르면 깨끗하게. F10: 흠뻑 젖은 땅.
 
-[wipers 39]
-Weather Effects Overhaul is off.
-Weather Effects Overhaul가 꺼져 있습니다.
+[wipers 149]
+Weather and Effects Overhaul is off.
+Weather and Effects Overhaul이 꺼져 있습니다.
+
+[wipers 145]
+Skip to {1}
+{1}까지 건너뛰기
+
+[wipers 98]
+{1}: {2} at {3}.
+{1}: {2}({3} 기준).
 
 [wipers 40]
 It needs the current version of the game.
@@ -457,6 +573,114 @@ Another mod may be in the way: see sr_wipers.log
 The file sr_wipers.asi is missing.
 sr_wipers.asi 파일이 없습니다.
 
+[wipers 136]
+Skip time
+시간 건너뛰기
+
+[wipers 137]
+The time follows this PC's clock. Set Clock in MODS to The game's to change it.
+시간이 이 PC의 시계를 따릅니다. 바꾸려면 '모드'에서 '시계'를 '게임 기본'으로 설정하세요.
+
+[wipers 103]
+Goes to the time picked above. A timed task you're doing can fail.
+위에서 고른 시각으로 이동합니다. 진행 중인 시간 제한 임무는 실패할 수 있습니다.
+
+[wipers 104]
+Goes to the next part of the day: 6:00 or 13:00 or 20:30 or midnight. A timed task you're doing can fail.
+다음 시간대(6:00, 13:00, 20:30, 자정 중 하나)로 이동합니다. 진행 중인 시간 제한 임무는 실패할 수 있습니다.
+
+[wipers 100]
+Not set
+설정 안 됨
+
+[wipers 101]
+Paste
+붙여넣기
+
+[wipers 105]
+Takes the place from the clipboard so you can check it before you save it.
+클립보드에서 장소를 가져옵니다. 저장하기 전에 확인할 수 있습니다.
+
+[wipers 106]
+Press to type a city or a GPS location. Add the country after a comma if there are more with that name. Latin letters work best.
+누르면 도시 이름이나 GPS 좌표를 입력할 수 있습니다. 같은 이름의 도시가 여러 곳이면 쉼표 뒤에 나라 이름을 붙이세요. 로마자로 입력하는 것이 가장 좋습니다.
+
+[wipers 107]
+Turn on Real weather to use it.
+사용하려면 '실제 날씨'를 켜세요.
+
+[wipers 108]
+Asking open-meteo.com...
+open-meteo.com에 요청하는 중...
+
+[wipers 109]
+No place with that name was found.
+그 이름의 장소를 찾지 못했습니다.
+
+[wipers 110]
+No answer from open-meteo.com. It tries again every minute.
+open-meteo.com에서 응답이 없습니다. 1분마다 다시 시도합니다.
+
+[wipers 152]
+Clear sky
+맑음
+
+[wipers 112]
+Cloudy
+흐림
+
+[wipers 113]
+Fog
+안개
+
+[wipers 114]
+Light rain or snow
+약한 비 또는 눈
+
+[wipers 115]
+Rain or snow
+비 또는 눈
+
+[wipers 116]
+Downpour or blizzard
+폭우 또는 눈보라
+
+[wipers 117]
+A city such as Berlin or Paris, Texas. Or a GPS location such as 48.85837009123456, 2.29448123456789.
+Berlin이나 Paris, Texas 같은 도시 이름 또는 48.85837009123456, 2.29448123456789 같은 GPS 좌표를 입력하세요.
+
+[wipers 118]
+Enter saves it. Esc keeps the old one.
+Enter는 저장, Esc는 기존 값 유지입니다.
+
+[wipers 150]
+Time to go to
+이동할 시각
+
+[wipers 151]
+In steps of 15 minutes. Nothing changes until you press Go to this time.
+15분 단위로 고릅니다. '이 시각으로 이동'을 누르기 전까지는 아무것도 바뀌지 않습니다.
+
+[wipers 119]
+Go to this time
+이 시각으로 이동
+
+[wipers 120]
+Skip ahead
+다음 시간대로 이동
+
+[wipers 123]
+Time
+시간
+
+[wipers 124]
+Stopped
+정지
+
+[wipers 125]
+Real time
+현실과 동일
+
 [wipers 46]
 Wipers
 와이퍼
@@ -464,3 +688,335 @@ Wipers
 [wipers 47]
 Windshield washer
 앞유리 워셔
+
+[wipers 126]
+Time and weather on the map in hard mode
+하드 모드 지도에서 시간과 날씨
+
+[graphics 1]
+Effects
+효과
+
+[graphics 2]
+Exhaust smoke, picture styles, and effects on trucks and around their wheels.
+배기 연기, 화면 스타일, 그리고 트럭과 바퀴 주변의 효과입니다.
+
+[graphics 3]
+Low
+낮음
+
+[graphics 4]
+Medium
+중간
+
+[graphics 5]
+High
+높음
+
+[graphics 6]
+Smoke
+연기
+
+[graphics 7]
+How fine the exhaust smoke is. Lower it if smoke slows the game down. Off shows the game's own exhaust.
+배기 연기가 얼마나 세밀한지 정합니다. 연기 때문에 게임이 느려지면 낮추세요. 끄면 게임의 원래 배기 연기가 표시됩니다.
+
+[graphics 8]
+Less
+적게
+
+[graphics 9]
+Normal
+보통
+
+[graphics 10]
+More
+조금 많이
+
+[graphics 11]
+A lot
+많이
+
+[graphics 12]
+Amount of smoke
+연기의 양
+
+[graphics 13]
+How thick the exhaust is.
+배기 연기의 짙기입니다.
+
+[graphics 14]
+With the game's
+게임 연기와 함께
+
+[graphics 15]
+Instead of the game's
+게임 연기 대신
+
+[graphics 16]
+Smoke style
+연기 표시 방식
+
+[graphics 17]
+With the game's: a little of the game's own exhaust stays, and mirrors show it. Instead of the game's: only this smoke is shown, and none in mirrors.
+게임 연기와 함께: 게임의 원래 배기 연기가 조금 남고 거울에도 비칩니다. 게임 연기 대신: 이 연기만 표시되며 거울에는 비치지 않습니다.
+
+[graphics 18]
+Steam after water
+물에서 나온 뒤 김
+
+[graphics 19]
+A hot engine steams for a while when it comes out of deep water.
+뜨거운 엔진이 깊은 물에서 나오면 한동안 김이 납니다.
+
+[graphics 20]
+Steam from hot engines
+과열된 엔진의 김
+
+[graphics 21]
+With Next Gen Gameplay, an engine that gets too hot steams until it has cooled. Without it engines don't overheat.
+Next Gen Gameplay를 쓰면 과열된 엔진에서 식을 때까지 김이 납니다. 쓰지 않으면 엔진이 과열되지 않습니다.
+
+[graphics 22]
+The game's
+게임 기본
+
+[graphics 23]
+Clear
+선명함
+
+[graphics 24]
+Realistic
+사실적
+
+[graphics 25]
+Cinematic
+영화풍
+
+[graphics 26]
+Pastel
+파스텔
+
+[graphics 27]
+Picture style
+화면 스타일
+
+[graphics 63]
+How the picture looks, in any weather. Clear: darker shade, more contrast, less haze. Realistic: bright, flat daylight with less color. Cinematic: deep blacks, warm light, cool shade. Pastel: soft and light.
+모든 날씨에 적용되는 화면의 느낌입니다. 선명함: 그늘이 더 어둡고 대비가 강하며 뿌연 느낌이 적습니다. 사실적: 밝고 고른 햇빛에 색이 옅습니다. 영화풍: 깊은 검은색, 따뜻한 빛, 차가운 그늘입니다. 파스텔: 부드럽고 밝습니다.
+
+[graphics 29]
+Style strength
+스타일 강도
+
+[graphics 30]
+How strong the picture style is.
+화면 스타일이 얼마나 강하게 적용되는지 정합니다.
+
+[graphics 31]
+Sharper chrome
+더 선명한 크롬
+
+[graphics 32]
+Chrome and other smooth metal reflect more clearly.
+크롬과 매끄러운 금속에 주변이 더 또렷하게 비칩니다.
+
+[graphics 33]
+Clear coat
+클리어 코트
+
+[graphics 34]
+Smooth, clean paint gets a glossy layer that reflects the sky.
+매끄럽고 깨끗한 도색에 하늘이 비치는 광택층이 생깁니다.
+
+[graphics 35]
+Ground in reflections
+땅 반사
+
+[graphics 64]
+Low chrome and paint reflect the color of the ground around the truck.
+낮은 곳의 크롬과 도색에 트럭 주변 땅의 색이 비칩니다.
+
+[graphics 37]
+Sun glints
+햇빛 반짝임
+
+[graphics 38]
+The sun sparkles in chrome and glossy paint.
+크롬과 광택 있는 도색에서 햇빛이 반짝입니다.
+
+[graphics 39]
+Shinier wheels
+더 빛나는 휠
+
+[graphics 40]
+Smooth metal rims reflect more clearly.
+매끄러운 금속 휠에 주변이 더 또렷하게 비칩니다.
+
+[graphics 41]
+Clearer windows
+더 또렷한 창문
+
+[graphics 42]
+Truck windows mirror the sky more strongly when seen from outside.
+밖에서 볼 때 트럭 창문에 하늘이 더 강하게 비칩니다.
+
+[graphics 43]
+Wet mud
+젖은 진흙
+
+[graphics 44]
+Fresh mud on trucks is glossy, and dull again once it's dry.
+트럭에 갓 묻은 진흙은 윤기가 나고, 마르면 윤기가 사라집니다.
+
+[graphics 45]
+Dust
+먼지
+
+[graphics 46]
+Thin dust settles on trucks in dry weather. Rain washes it off.
+건조한 날씨에는 트럭에 먼지가 얇게 쌓입니다. 비가 오면 씻겨 나갑니다.
+
+[graphics 47]
+Water beads
+물방울
+
+[graphics 48]
+Rain stands in beads on clean paint and runs down.
+깨끗한 도색 위에 빗물이 방울로 맺혀 흘러내립니다.
+
+[graphics 49]
+Rain spots
+빗방울 자국
+
+[graphics 50]
+Rain wets trucks drop by drop until they are wet all over. They dry in patches.
+비가 트럭을 한 방울씩 적셔 결국 전체가 젖습니다. 마를 때는 군데군데 마릅니다.
+
+[graphics 51]
+Dripping water
+떨어지는 물
+
+[graphics 52]
+Rain drips off trucks and trailers. Water runs off a truck that comes out of deep water.
+트럭과 트레일러에서 빗물이 뚝뚝 떨어집니다. 깊은 물에서 나온 트럭에서는 물이 흘러내립니다.
+
+[graphics 53]
+Puddles in truck beds
+적재함 물웅덩이
+
+[graphics 54]
+Rain leaves puddles in pickup beds and on flatbeds and trailers.
+픽업 적재함, 플랫베드, 트레일러에 빗물이 고입니다.
+
+[graphics 55]
+Water spray
+물보라
+
+[graphics 56]
+Wheels throw up a big spray when a truck drives fast through water.
+트럭이 물속을 빠르게 달리면 바퀴가 큰 물보라를 일으킵니다.
+
+[graphics 57]
+Mud spray
+진흙 튐
+
+[graphics 58]
+Wheels throw mud. Chunks from firm mud and thick brown water from wet mud.
+바퀴가 진흙을 튀깁니다. 단단한 진흙에서는 덩어리가, 젖은 진흙에서는 걸쭉한 흙탕물이 튑니다.
+
+[graphics 59]
+Shadow under trucks
+트럭 아래 그림자
+
+[graphics 60]
+A soft shadow under trucks and in their wheel arches.
+트럭 아래와 휠 아치 안쪽에 부드러운 그림자가 생깁니다.
+
+[graphics 61]
+Light glow
+불빛 번짐
+
+[graphics 62]
+A soft glow around lamps, stronger in fog, rain and snow.
+램프 주변에 은은한 빛이 퍼집니다. 안개, 비, 눈 속에서는 더 강해집니다.
+
+[headlights 1]
+Headlights
+전조등
+
+[headlights 21]
+Other lamps for the headlights of the truck you drive, with a high beam and marker lights on their own.
+운전 중인 트럭의 전조등을 다른 램프로 바꾸고, 상향등, 그리고 따로 켤 수 있는 차폭등을 추가합니다.
+
+[headlights 3]
+Hide the beam model
+빛줄기 모델 숨기기
+
+[headlights 4]
+Takes away the flat glowing beam in front of the driven truck's lamps.
+운전 중인 트럭의 램프 앞에 보이는 납작한 빛줄기를 없앱니다.
+
+[headlights 5]
+The game's
+게임 기본
+
+[headlights 6]
+Half
+절반
+
+[headlights 7]
+A quarter
+4분의 1
+
+[headlights 8]
+None
+없음
+
+[headlights 9]
+Lamp glare
+램프 눈부심
+
+[headlights 10]
+How big the flares and streaks on the driven truck's headlights are.
+운전 중인 트럭의 전조등에 나타나는 플레어와 빛 줄무늬의 크기입니다.
+
+[headlights 11]
+Stock
+순정
+
+[headlights 12]
+Selective yellow
+황색
+
+[headlights 13]
+Xenon
+제논
+
+[headlights 14]
+LED
+LED
+
+[headlights 15]
+Lamp type
+램프 종류
+
+[headlights 22]
+Stock: the truck's own color, soft edge. Selective yellow: yellow, soft edge. Xenon: whiter, wide and even, sharp edge. LED: white, in blocks, dark above the edge.
+순정: 트럭 고유의 색, 부드러운 경계. 황색: 노란빛, 부드러운 경계. 제논: 더 하얗고 넓고 고른 빛, 뚜렷한 경계. LED: 하얀빛, 블록 모양으로 비추며 경계 위쪽은 어둡습니다.
+
+[headlights 17]
+Strength
+밝기
+
+[headlights 18]
+How bright the light is. Lower it if snow glares.
+불빛의 밝기입니다. 눈밭이 눈부시면 낮추세요.
+
+[headlights 19]
+Separate marker lights
+차폭등 따로 켜기
+
+[headlights 23]
+On: the headlight button goes from off to marker lights to low beam to high beam. Off: it goes from off to low beam to high beam, and the marker lights come on with the low beam.
+켬: 전조등 버튼을 누르면 꺼짐, 차폭등, 하향등, 상향등 순으로 바뀝니다. 끔: 꺼짐, 하향등, 상향등 순으로 바뀌며 차폭등은 하향등과 함께 켜집니다.

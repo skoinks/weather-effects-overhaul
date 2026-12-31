@@ -173,6 +173,34 @@ done
 cancel
 取消
 
+[core 74]
+Smoke
+煙霧
+
+[core 75]
+Picture
+畫面
+
+[core 76]
+Truck effects
+卡車效果
+
+[core 77]
+Windshield
+擋風玻璃
+
+[core 78]
+Time
+時間
+
+[core 79]
+Ground
+地面
+
+[core 80]
+Testing
+測試
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 支援開啟時，由Next Gen Gameplay負責此功能。
@@ -241,6 +269,18 @@ Needs Finer rain and snow on.
 Only used with Weather on As the map has it.
 僅在「天氣」設為「依地圖原樣」時使用。
 
+[core 71]
+Needs Free mouse in the cab on.
+需要開啟「駕駛室內自由滑鼠」。
+
+[core 72]
+Needs Free mouse outside on.
+需要開啟「車外自由滑鼠」。
+
+[core 73]
+Needs Center the cab view on.
+需要開啟「駕駛室視角回正」。
+
 [core 56]
 Only used while your truck is shown as an arrow.
 僅在您的卡車顯示為箭頭時使用。
@@ -249,9 +289,9 @@ Only used while your truck is shown as an arrow.
 Needs GPS in the garage on.
 需要開啟「車庫出售GPS」。
 
-[wipers 1]
-Weather Effects Overhaul
-Weather Effects Overhaul
+[wipers 148]
+Weather and Effects Overhaul
+Weather and Effects Overhaul
 
 [wipers 61]
 Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off. They turn off with the engine. The keys are below.
@@ -317,14 +357,6 @@ Wipe after washing
 When you let go of the washer key, the wipers wipe twice.
 放開噴水按鍵後，雨刷會刮兩次。
 
-[wipers 14]
-Weather on the truck
-卡車上的天氣效果
-
-[wipers 15]
-Rain wets the rest of the truck and snow settles on it. On maps without snow it covers trucks, trees and the ground for a short time, then melts. Snow on the ground needs Finer rain and snow on.
-雨會淋濕卡車的其他部分，雪會落在上面。在沒有雪的地圖上，雪會短時間覆蓋卡車、樹木和地面，然後融化。地面積雪需要開啟「更細的雨雪」。
-
 [wipers 16]
 As the map has it
 依地圖原樣
@@ -345,17 +377,25 @@ The sky, fog, rain and snow. Changes by itself, on any map: clouds come before r
 Weather duration
 天氣持續時間
 
-[wipers 81]
-How long each kind of weather lasts. 1x is a few minutes, 2x is twice as long. The change to the next weather takes longer too. Only used with Weather on Changes by itself.
-每種天氣持續多久。1x 為幾分鐘，2x 為兩倍時間。轉變為下一種天氣也會更慢。僅在天氣設為自動變化時使用。
+[wipers 146]
+How long each kind of weather lasts, in real minutes whatever the Time speed. 1x is a few minutes, 2x is twice as long. The change to the next weather takes longer too. Only used with Weather on Changes by itself.
+每種天氣持續多久，以現實時間計算，不受「時間流速」影響。1x是幾分鐘，2x是兩倍。轉換到下一種天氣的過程也會變長。僅在「天氣」設為「自動變化」時使用。
 
-[wipers 85]
-Random weather in main menu
-主選單隨機天氣
+[wipers 87]
+Real weather
+真實天氣
 
-[wipers 86]
-A random weather and time of day each time the main menu opens. Off: the game's own weather there.
-每次開啟主選單時隨機選擇天氣和時間。關閉：主選單保持遊戲原有的天氣。
+[wipers 135]
+The weather outside at the place below. The place goes to open-meteo.com every 15 minutes and the weather comes back. While this is off or without a place nothing goes online. Weather data by Open-Meteo.com.
+採用下方地點目前的真實天氣。每15分鐘會將地點傳送到open-meteo.com並取回天氣。關閉此項或未設定地點時，不會連線。天氣資料由Open-Meteo.com提供。
+
+[wipers 142]
+Place
+地點
+
+[wipers 143]
+Paste the place
+貼上地點
 
 [wipers 26]
 Changing rain
@@ -373,6 +413,74 @@ Finer rain and snow
 Raindrops and snowflakes in the air are finer and move with the wind, in place of the game's.
 空中的雨滴和雪花更細，會隨風移動，取代遊戲原有的效果。
 
+[wipers 14]
+Weather on the truck
+卡車上的天氣效果
+
+[wipers 15]
+Rain wets the rest of the truck and snow settles on it. On maps without snow it covers trucks, trees and the ground for a short time, then melts. Snow on the ground needs Finer rain and snow on.
+雨會淋濕卡車的其他部分，雪會落在上面。在沒有雪的地圖上，雪會短時間覆蓋卡車、樹木和地面，然後融化。地面積雪需要開啟「更細的雨雪」。
+
+[wipers 85]
+Random weather in main menu
+主選單隨機天氣
+
+[wipers 86]
+A random weather and time of day each time the main menu opens. Off: the game's own weather there.
+每次開啟主選單時隨機選擇天氣和時間。關閉：主選單保持遊戲原有的天氣。
+
+[wipers 89]
+Time speed
+時間流速
+
+[wipers 147]
+How fast time passes. At 1x a day takes an hour. At Real time it takes 24 hours. How long the weather lasts doesn't change with it. In co-op the host's counts.
+時間流逝的快慢。1x時一天為一小時，「與現實同步」時為24小時。天氣持續時間不受影響。合作模式中以主持人的設定為準。
+
+[wipers 91]
+The game's
+遊戲原有
+
+[wipers 92]
+This PC's
+這台電腦
+
+[wipers 93]
+Clock
+時鐘
+
+[wipers 94]
+This PC's: the time of day in the game is the time of day where you are. Time speed is then not used. When a task sets the time it stays the game's until you load a map.
+這台電腦：遊戲中的時間與你所在地的時間相同，此時不使用「時間流速」。如果任務變更了時間，在你重新載入地圖之前都會使用遊戲的時間。
+
+[wipers 95]
+Time in hard mode
+困難模式中變更時間
+
+[wipers 96]
+Also change the time where the game doesn't let you skip it: in hard mode and in New Game+ with time skipping off.
+在遊戲不允許快轉時間的情況下也能變更時間：困難模式，以及關閉時間快轉的New Game+。
+
+[wipers 127]
+Vanilla
+原版
+
+[wipers 128]
+Darker
+較深
+
+[wipers 129]
+Dark
+深
+
+[wipers 131]
+Darkest night
+夜晚最暗程度
+
+[wipers 144]
+How dark nights get where no lamp shines. Darkest under clouds and a little lighter under a clear sky. Vanilla: as the game has them. Lamps and headlights stay as bright as they are.
+沒有燈光的地方夜裡有多暗。多雲時最暗，晴天時稍亮。原版：與遊戲原有的夜晚相同。燈具和車頭燈的亮度不變。
+
 [wipers 5]
 A little
 少量
@@ -389,8 +497,8 @@ Stickier mud in rain
 Mud gets stickier the longer it rains, and dries when the rain stops. Sticky mud slows the truck down and the tyres grip less in it. Better tyres stay better. In co-op it only counts for players who have it on.
 雨下得越久泥漿越黏，雨停後會變乾。黏泥會拖慢卡車，輪胎在其中的抓地力也更差。好輪胎依然更好。合作模式中只對開啟此項的玩家有效。
 
-[wipers 32]
-Close
+[wipers 153]
+Near
 近
 
 [wipers 33]
@@ -441,9 +549,17 @@ Test keys
 Keys to play with the weather while you drive, and a line at the bottom that says what's on. F8: next weather (Shift+F8 back). F6: another sky. F7: fast changes. F9: mud on the glass, then clean. F10: soaked ground.
 駕駛時用來切換天氣的按鍵，螢幕底部有一行顯示目前狀態。F8：下一種天氣（Shift+F8返回）。F6：換一種天空。F7：快速變化。F9：玻璃上加泥漿，再按則乾淨。F10：濕透的地面。
 
-[wipers 39]
-Weather Effects Overhaul is off.
-Weather Effects Overhaul已關閉。
+[wipers 149]
+Weather and Effects Overhaul is off.
+Weather and Effects Overhaul已關閉。
+
+[wipers 145]
+Skip to {1}
+快轉到{1}
+
+[wipers 98]
+{1}: {2} at {3}.
+{1}：{2}（{3}）。
 
 [wipers 40]
 It needs the current version of the game.
@@ -457,6 +573,114 @@ Another mod may be in the way: see sr_wipers.log
 The file sr_wipers.asi is missing.
 缺少檔案sr_wipers.asi。
 
+[wipers 136]
+Skip time
+快轉時間
+
+[wipers 137]
+The time follows this PC's clock. Set Clock in MODS to The game's to change it.
+時間與這台電腦的時鐘同步。若要變更時間，請在「模組」中將「時鐘」設為「遊戲原有」。
+
+[wipers 103]
+Goes to the time picked above. A timed task you're doing can fail.
+快轉到上面選擇的時間。正在進行的限時任務可能會失敗。
+
+[wipers 104]
+Goes to the next part of the day: 6:00 or 13:00 or 20:30 or midnight. A timed task you're doing can fail.
+快轉到下一個時段：6:00、13:00、20:30或午夜。正在進行的限時任務可能會失敗。
+
+[wipers 100]
+Not set
+未設定
+
+[wipers 101]
+Paste
+貼上
+
+[wipers 105]
+Takes the place from the clipboard so you can check it before you save it.
+從剪貼簿貼上地點，儲存前可以先檢查。
+
+[wipers 106]
+Press to type a city or a GPS location. Add the country after a comma if there are more with that name. Latin letters work best.
+按下後輸入城市或GPS座標。如果有同名城市，請在逗號後加上國家。建議使用英文字母。
+
+[wipers 107]
+Turn on Real weather to use it.
+開啟「真實天氣」後才會使用。
+
+[wipers 108]
+Asking open-meteo.com...
+正在查詢open-meteo.com...
+
+[wipers 109]
+No place with that name was found.
+找不到這個名稱的地點。
+
+[wipers 110]
+No answer from open-meteo.com. It tries again every minute.
+open-meteo.com沒有回應。每分鐘會重試一次。
+
+[wipers 152]
+Clear sky
+晴
+
+[wipers 112]
+Cloudy
+多雲
+
+[wipers 113]
+Fog
+霧
+
+[wipers 114]
+Light rain or snow
+小雨或小雪
+
+[wipers 115]
+Rain or snow
+雨或雪
+
+[wipers 116]
+Downpour or blizzard
+豪雨或暴風雪
+
+[wipers 117]
+A city such as Berlin or Paris, Texas. Or a GPS location such as 48.85837009123456, 2.29448123456789.
+輸入城市，例如Berlin或Paris, Texas；或輸入GPS座標，例如48.85837009123456, 2.29448123456789。
+
+[wipers 118]
+Enter saves it. Esc keeps the old one.
+Enter儲存，Esc保留原內容。
+
+[wipers 150]
+Time to go to
+目標時間
+
+[wipers 151]
+In steps of 15 minutes. Nothing changes until you press Go to this time.
+以15分鐘為單位選擇。按下「快轉到此時間」之前不會有任何變化。
+
+[wipers 119]
+Go to this time
+快轉到此時間
+
+[wipers 120]
+Skip ahead
+快轉到下一時段
+
+[wipers 123]
+Time
+時間
+
+[wipers 124]
+Stopped
+停止
+
+[wipers 125]
+Real time
+與現實同步
+
 [wipers 46]
 Wipers
 雨刷
@@ -464,3 +688,335 @@ Wipers
 [wipers 47]
 Windshield washer
 擋風玻璃噴水器
+
+[wipers 126]
+Time and weather on the map in hard mode
+困難模式下在地圖上變更時間和天氣
+
+[graphics 1]
+Effects
+效果
+
+[graphics 2]
+Exhaust smoke, picture styles, and effects on trucks and around their wheels.
+排氣煙霧、畫面風格，以及卡車上和車輪周圍的效果。
+
+[graphics 3]
+Low
+低
+
+[graphics 4]
+Medium
+中
+
+[graphics 5]
+High
+高
+
+[graphics 6]
+Smoke
+煙霧
+
+[graphics 7]
+How fine the exhaust smoke is. Lower it if smoke slows the game down. Off shows the game's own exhaust.
+排氣煙霧的精細程度。如果煙霧讓遊戲變慢，請調低。關閉則顯示遊戲原有的排氣。
+
+[graphics 8]
+Less
+較少
+
+[graphics 9]
+Normal
+正常
+
+[graphics 10]
+More
+較多
+
+[graphics 11]
+A lot
+大量
+
+[graphics 12]
+Amount of smoke
+煙霧量
+
+[graphics 13]
+How thick the exhaust is.
+排氣煙霧有多濃。
+
+[graphics 14]
+With the game's
+與遊戲煙霧並用
+
+[graphics 15]
+Instead of the game's
+取代遊戲煙霧
+
+[graphics 16]
+Smoke style
+煙霧方式
+
+[graphics 17]
+With the game's: a little of the game's own exhaust stays, and mirrors show it. Instead of the game's: only this smoke is shown, and none in mirrors.
+與遊戲煙霧並用：保留少許遊戲原有的排氣，後視鏡中也看得到。取代遊戲煙霧：只顯示這種煙霧，後視鏡中看不到。
+
+[graphics 18]
+Steam after water
+出水後的蒸氣
+
+[graphics 19]
+A hot engine steams for a while when it comes out of deep water.
+高溫的引擎從深水中出來後，會冒一陣子蒸氣。
+
+[graphics 20]
+Steam from hot engines
+引擎過熱蒸氣
+
+[graphics 21]
+With Next Gen Gameplay, an engine that gets too hot steams until it has cooled. Without it engines don't overheat.
+使用Next Gen Gameplay時，過熱的引擎會冒蒸氣，直到冷卻為止。不使用該模組時，引擎不會過熱。
+
+[graphics 22]
+The game's
+遊戲原有
+
+[graphics 23]
+Clear
+清晰
+
+[graphics 24]
+Realistic
+寫實
+
+[graphics 25]
+Cinematic
+電影感
+
+[graphics 26]
+Pastel
+粉彩
+
+[graphics 27]
+Picture style
+畫面風格
+
+[graphics 63]
+How the picture looks, in any weather. Clear: darker shade, more contrast, less haze. Realistic: bright, flat daylight with less color. Cinematic: deep blacks, warm light, cool shade. Pastel: soft and light.
+畫面的觀感，在任何天氣下都有效。清晰：陰影更暗，對比更強，霧氣更少。寫實：明亮平淡的日光，色彩較淡。電影感：深沉的黑色，暖色光線，冷色陰影。粉彩：柔和明亮。
+
+[graphics 29]
+Style strength
+風格強度
+
+[graphics 30]
+How strong the picture style is.
+畫面風格的強弱。
+
+[graphics 31]
+Sharper chrome
+更清晰的鍍鉻
+
+[graphics 32]
+Chrome and other smooth metal reflect more clearly.
+鍍鉻和其他光滑金屬的反射更清晰。
+
+[graphics 33]
+Clear coat
+透明漆
+
+[graphics 34]
+Smooth, clean paint gets a glossy layer that reflects the sky.
+光滑乾淨的車漆會多一層映出天空的光澤。
+
+[graphics 35]
+Ground in reflections
+地面反射
+
+[graphics 64]
+Low chrome and paint reflect the color of the ground around the truck.
+位置較低的鍍鉻和車漆會映出卡車周圍地面的顏色。
+
+[graphics 37]
+Sun glints
+陽光閃爍
+
+[graphics 38]
+The sun sparkles in chrome and glossy paint.
+陽光在鍍鉻和光亮的車漆上閃爍。
+
+[graphics 39]
+Shinier wheels
+更亮的輪圈
+
+[graphics 40]
+Smooth metal rims reflect more clearly.
+光滑金屬輪圈的反射更清晰。
+
+[graphics 41]
+Clearer windows
+更清晰的車窗
+
+[graphics 42]
+Truck windows mirror the sky more strongly when seen from outside.
+從車外看時，卡車車窗會更明顯地映出天空。
+
+[graphics 43]
+Wet mud
+濕泥漿
+
+[graphics 44]
+Fresh mud on trucks is glossy, and dull again once it's dry.
+卡車上剛沾到的泥漿有光澤，乾了之後就變得黯淡。
+
+[graphics 45]
+Dust
+灰塵
+
+[graphics 46]
+Thin dust settles on trucks in dry weather. Rain washes it off.
+天氣乾燥時，卡車上會積一層薄灰塵。雨水會把它沖掉。
+
+[graphics 47]
+Water beads
+水珠
+
+[graphics 48]
+Rain stands in beads on clean paint and runs down.
+雨水在乾淨的車漆上凝成水珠並往下流。
+
+[graphics 49]
+Rain spots
+雨點痕跡
+
+[graphics 50]
+Rain wets trucks drop by drop until they are wet all over. They dry in patches.
+雨水一滴一滴打濕卡車，直到全車濕透。變乾時會一塊一塊地乾。
+
+[graphics 51]
+Dripping water
+滴水
+
+[graphics 52]
+Rain drips off trucks and trailers. Water runs off a truck that comes out of deep water.
+雨水從卡車和拖車上滴落。卡車從深水中出來時，水會從車上流下。
+
+[graphics 53]
+Puddles in truck beds
+車斗積水
+
+[graphics 54]
+Rain leaves puddles in pickup beds and on flatbeds and trailers.
+雨水會在皮卡車斗、平台和拖車上形成積水。
+
+[graphics 55]
+Water spray
+水花
+
+[graphics 56]
+Wheels throw up a big spray when a truck drives fast through water.
+卡車快速駛過水中時，車輪會濺起大片水花。
+
+[graphics 57]
+Mud spray
+泥漿飛濺
+
+[graphics 58]
+Wheels throw mud. Chunks from firm mud and thick brown water from wet mud.
+車輪會甩出泥漿。較硬的泥漿甩出泥塊，濕泥漿濺出濃稠的泥水。
+
+[graphics 59]
+Shadow under trucks
+卡車底部陰影
+
+[graphics 60]
+A soft shadow under trucks and in their wheel arches.
+卡車底部和輪拱內有柔和的陰影。
+
+[graphics 61]
+Light glow
+燈光光暈
+
+[graphics 62]
+A soft glow around lamps, stronger in fog, rain and snow.
+車燈周圍有柔和的光暈，在霧、雨和雪中更強。
+
+[headlights 1]
+Headlights
+車頭燈
+
+[headlights 21]
+Other lamps for the headlights of the truck you drive, with a high beam and marker lights on their own.
+為你駕駛的卡車更換車頭燈燈具，並增加遠光燈和可單獨開啟的小燈。
+
+[headlights 3]
+Hide the beam model
+隱藏光束模型
+
+[headlights 4]
+Takes away the flat glowing beam in front of the driven truck's lamps.
+去除所駕駛卡車車燈前方那道扁平的發光光束。
+
+[headlights 5]
+The game's
+遊戲原有
+
+[headlights 6]
+Half
+一半
+
+[headlights 7]
+A quarter
+四分之一
+
+[headlights 8]
+None
+無
+
+[headlights 9]
+Lamp glare
+車燈眩光
+
+[headlights 10]
+How big the flares and streaks on the driven truck's headlights are.
+所駕駛卡車車頭燈上的光斑和光條有多大。
+
+[headlights 11]
+Stock
+原廠
+
+[headlights 12]
+Selective yellow
+黃光
+
+[headlights 13]
+Xenon
+氙氣
+
+[headlights 14]
+LED
+LED
+
+[headlights 15]
+Lamp type
+燈具類型
+
+[headlights 22]
+Stock: the truck's own color, soft edge. Selective yellow: yellow, soft edge. Xenon: whiter, wide and even, sharp edge. LED: white, in blocks, dark above the edge.
+原廠：卡車原有的顏色，邊緣柔和。黃光：黃色，邊緣柔和。氙氣：更白，寬而均勻，邊緣清晰。LED：白色，呈塊狀，邊緣以上較暗。
+
+[headlights 17]
+Strength
+亮度
+
+[headlights 18]
+How bright the light is. Lower it if snow glares.
+燈光有多亮。如果雪地刺眼，請調低。
+
+[headlights 19]
+Separate marker lights
+小燈單獨開啟
+
+[headlights 23]
+On: the headlight button goes from off to marker lights to low beam to high beam. Off: it goes from off to low beam to high beam, and the marker lights come on with the low beam.
+開啟：車頭燈按鈕依序切換關閉、小燈、近光燈、遠光燈。關閉：依序切換關閉、近光燈、遠光燈，小燈會隨近光燈一起亮起。

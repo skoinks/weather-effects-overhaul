@@ -173,6 +173,34 @@ hotovo
 cancel
 zrušit
 
+[core 74]
+Smoke
+Kouř
+
+[core 75]
+Picture
+Obraz
+
+[core 76]
+Truck effects
+Efekty na autech
+
+[core 77]
+Windshield
+Čelní sklo
+
+[core 78]
+Time
+Čas
+
+[core 79]
+Ground
+Terén
+
+[core 80]
+Testing
+Testování
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 Tohle dělá Next Gen Gameplay, když je jeho podpora zapnutá.
@@ -241,6 +269,18 @@ Vyžaduje volbu „Jemnější déšť a sníh“.
 Only used with Weather on As the map has it.
 Používá se jen s volbou „Počasí“ nastavenou na „Podle mapy“.
 
+[core 71]
+Needs Free mouse in the cab on.
+Vyžaduje volbu „Volná myš v kabině“.
+
+[core 72]
+Needs Free mouse outside on.
+Vyžaduje volbu „Volná myš venku“.
+
+[core 73]
+Needs Center the cab view on.
+Vyžaduje volbu „Vystředit pohled z kabiny“.
+
 [core 56]
 Only used while your truck is shown as an arrow.
 Používá se jen tehdy, když je váš vůz zobrazen jako šipka.
@@ -249,9 +289,9 @@ Používá se jen tehdy, když je váš vůz zobrazen jako šipka.
 Needs GPS in the garage on.
 Volba GPS v garáži musí být zapnutá.
 
-[wipers 1]
-Weather Effects Overhaul
-Weather Effects Overhaul
+[wipers 148]
+Weather and Effects Overhaul
+Weather and Effects Overhaul
 
 [wipers 61]
 Weather that changes by itself, with rain, snow and mud on the windshield, and wipers that work. The Wipers key goes from off to slow to fast and back to off. They turn off with the engine. The keys are below.
@@ -317,14 +357,6 @@ Setřít po ostřiku
 When you let go of the washer key, the wipers wipe twice.
 Když pustíš klávesu ostřikovače, stěrače setřou sklo dvakrát.
 
-[wipers 14]
-Weather on the truck
-Počasí na autě
-
-[wipers 15]
-Rain wets the rest of the truck and snow settles on it. On maps without snow it covers trucks, trees and the ground for a short time, then melts. Snow on the ground needs Finer rain and snow on.
-Déšť smáčí i zbytek auta a sníh se na něm usazuje. Na mapách bez sněhu pokryje na krátkou dobu auta, stromy i zem a pak roztaje. Sníh na zemi vyžaduje volbu „Jemnější déšť a sníh“.
-
 [wipers 16]
 As the map has it
 Podle mapy
@@ -345,17 +377,25 @@ Obloha, mlha, déšť a sníh. Mění se samo, na jakékoli mapě: před deště
 Weather duration
 Trvání počasí
 
-[wipers 81]
-How long each kind of weather lasts. 1x is a few minutes, 2x is twice as long. The change to the next weather takes longer too. Only used with Weather on Changes by itself.
-Jak dlouho každé počasí trvá. 1x je pár minut, 2x dvakrát tak dlouho. Déle trvá i přechod do dalšího počasí. Používá se jen s Počasím na Mění se samo.
+[wipers 146]
+How long each kind of weather lasts, in real minutes whatever the Time speed. 1x is a few minutes, 2x is twice as long. The change to the next weather takes longer too. Only used with Weather on Changes by itself.
+Jak dlouho každé počasí trvá, ve skutečných minutách bez ohledu na volbu „Rychlost času“. 1x je pár minut, 2x je dvakrát tak dlouho. Déle trvá i přechod k dalšímu počasí. Používá se jen s volbou „Počasí“ nastavenou na „Mění se samo“.
 
-[wipers 85]
-Random weather in main menu
-Náhodné počasí v hlavní nabídce
+[wipers 87]
+Real weather
+Skutečné počasí
 
-[wipers 86]
-A random weather and time of day each time the main menu opens. Off: the game's own weather there.
-Náhodné počasí a denní doba při každém otevření hlavní nabídky. Vypnuto: zůstane tam počasí ze hry.
+[wipers 135]
+The weather outside at the place below. The place goes to open-meteo.com every 15 minutes and the weather comes back. While this is off or without a place nothing goes online. Weather data by Open-Meteo.com.
+Počasí, které je právě venku na místě uvedeném níže. Místo se každých 15 minut odešle na open-meteo.com a zpátky přijde počasí. Když je volba vypnutá nebo místo chybí, nic se neodesílá. Data o počasí: Open-Meteo.com.
+
+[wipers 142]
+Place
+Místo
+
+[wipers 143]
+Paste the place
+Vložit místo
 
 [wipers 26]
 Changing rain
@@ -373,6 +413,74 @@ Jemnější déšť a sníh
 Raindrops and snowflakes in the air are finer and move with the wind, in place of the game's.
 Kapky a vločky ve vzduchu jsou jemnější a pohybují se s větrem. Nahrazují ty ze hry.
 
+[wipers 14]
+Weather on the truck
+Počasí na autě
+
+[wipers 15]
+Rain wets the rest of the truck and snow settles on it. On maps without snow it covers trucks, trees and the ground for a short time, then melts. Snow on the ground needs Finer rain and snow on.
+Déšť smáčí i zbytek auta a sníh se na něm usazuje. Na mapách bez sněhu pokryje na krátkou dobu auta, stromy i zem a pak roztaje. Sníh na zemi vyžaduje volbu „Jemnější déšť a sníh“.
+
+[wipers 85]
+Random weather in main menu
+Náhodné počasí v hlavní nabídce
+
+[wipers 86]
+A random weather and time of day each time the main menu opens. Off: the game's own weather there.
+Náhodné počasí a denní doba při každém otevření hlavní nabídky. Vypnuto: zůstane tam počasí ze hry.
+
+[wipers 89]
+Time speed
+Rychlost času
+
+[wipers 147]
+How fast time passes. At 1x a day takes an hour. At Real time it takes 24 hours. How long the weather lasts doesn't change with it. In co-op the host's counts.
+Jak rychle plyne čas. Při 1x trvá den hodinu, při „Reálný čas“ 24 hodin. Trvání počasí se tím nemění. V kooperaci platí nastavení hostitele.
+
+[wipers 91]
+The game's
+Jako ve hře
+
+[wipers 92]
+This PC's
+Jako na tomto PC
+
+[wipers 93]
+Clock
+Hodiny
+
+[wipers 94]
+This PC's: the time of day in the game is the time of day where you are. Time speed is then not used. When a task sets the time it stays the game's until you load a map.
+Jako na tomto PC: ve hře je stejně hodin jako u tebe. „Rychlost času“ se pak nepoužívá. Když čas nastaví úkol, platí čas hry, dokud nenačteš mapu.
+
+[wipers 95]
+Time in hard mode
+Čas v těžkém režimu
+
+[wipers 96]
+Also change the time where the game doesn't let you skip it: in hard mode and in New Game+ with time skipping off.
+Umožní měnit čas i tam, kde ho hra nedovolí posunout: v těžkém režimu a v New Game+ s vypnutým posouváním času.
+
+[wipers 127]
+Vanilla
+Vanilla
+
+[wipers 128]
+Darker
+Tmavší
+
+[wipers 129]
+Dark
+Tmavá
+
+[wipers 131]
+Darkest night
+Nejtmavší noc
+
+[wipers 144]
+How dark nights get where no lamp shines. Darkest under clouds and a little lighter under a clear sky. Vanilla: as the game has them. Lamps and headlights stay as bright as they are.
+Jak tmavé jsou noci tam, kde nesvítí žádná lampa. Nejtmavší jsou pod mraky, pod jasnou oblohou jsou o něco světlejší. Vanilla: jako ve hře. Lampy a světlomety svítí pořád stejně.
+
 [wipers 5]
 A little
 Trochu
@@ -389,8 +497,8 @@ Lepkavější bláto v dešti
 Mud gets stickier the longer it rains, and dries when the rain stops. Sticky mud slows the truck down and the tyres grip less in it. Better tyres stay better. In co-op it only counts for players who have it on.
 Čím déle prší, tím je bláto lepkavější, a když přestane, vyschne. Lepkavé bláto auto zpomaluje a pneumatiky v něm hůř drží. Lepší pneumatiky zůstávají lepší. V kooperaci platí jen pro hráče, kteří to mají zapnuté.
 
-[wipers 32]
-Close
+[wipers 153]
+Near
 Blízko
 
 [wipers 33]
@@ -441,9 +549,17 @@ Testovací klávesy
 Keys to play with the weather while you drive, and a line at the bottom that says what's on. F8: next weather (Shift+F8 back). F6: another sky. F7: fast changes. F9: mud on the glass, then clean. F10: soaked ground.
 Klávesy na hraní s počasím během jízdy a řádek dole, který říká, co je zapnuté. F8: další počasí (Shift+F8 zpět). F6: jiná obloha. F7: rychlé změny. F9: bláto na skle, pak čisté. F10: promáčená zem.
 
-[wipers 39]
-Weather Effects Overhaul is off.
-Weather Effects Overhaul je vypnutý.
+[wipers 149]
+Weather and Effects Overhaul is off.
+Mod Weather and Effects Overhaul je vypnutý.
+
+[wipers 145]
+Skip to {1}
+Posunout na {1}
+
+[wipers 98]
+{1}: {2} at {3}.
+{1}: {2} v {3}.
 
 [wipers 40]
 It needs the current version of the game.
@@ -457,6 +573,114 @@ Možná překáží jiný mod: viz sr_wipers.log
 The file sr_wipers.asi is missing.
 Chybí soubor sr_wipers.asi.
 
+[wipers 136]
+Skip time
+Posunout čas
+
+[wipers 137]
+The time follows this PC's clock. Set Clock in MODS to The game's to change it.
+Čas se řídí hodinami tohoto PC. Chceš-li ho změnit, nastav „Hodiny“ v části MODY na „Jako ve hře“.
+
+[wipers 103]
+Goes to the time picked above. A timed task you're doing can fail.
+Přejde na čas vybraný výše. Rozdělaný úkol s časovým limitem se tím může nezdařit.
+
+[wipers 104]
+Goes to the next part of the day: 6:00 or 13:00 or 20:30 or midnight. A timed task you're doing can fail.
+Přejde na další část dne: 6:00, 13:00, 20:30 nebo půlnoc. Rozdělaný úkol s časovým limitem se tím může nezdařit.
+
+[wipers 100]
+Not set
+Nenastaveno
+
+[wipers 101]
+Paste
+Vložit
+
+[wipers 105]
+Takes the place from the clipboard so you can check it before you save it.
+Vezme místo ze schránky. Před uložením ho můžeš zkontrolovat.
+
+[wipers 106]
+Press to type a city or a GPS location. Add the country after a comma if there are more with that name. Latin letters work best.
+Stiskni a napiš město nebo polohu GPS. Pokud je míst s tím názvem víc, přidej za čárku zemi. Nejlépe funguje latinka.
+
+[wipers 107]
+Turn on Real weather to use it.
+Aby se použilo, zapni volbu „Skutečné počasí“.
+
+[wipers 108]
+Asking open-meteo.com...
+Dotaz na open-meteo.com...
+
+[wipers 109]
+No place with that name was found.
+Místo s tímto názvem se nenašlo.
+
+[wipers 110]
+No answer from open-meteo.com. It tries again every minute.
+Žádná odpověď z open-meteo.com. Další pokus proběhne každou minutu.
+
+[wipers 152]
+Clear sky
+Jasná obloha
+
+[wipers 112]
+Cloudy
+Zataženo
+
+[wipers 113]
+Fog
+Mlha
+
+[wipers 114]
+Light rain or snow
+Slabý déšť nebo sníh
+
+[wipers 115]
+Rain or snow
+Déšť nebo sníh
+
+[wipers 116]
+Downpour or blizzard
+Liják nebo vánice
+
+[wipers 117]
+A city such as Berlin or Paris, Texas. Or a GPS location such as 48.85837009123456, 2.29448123456789.
+Město, třeba Berlin nebo Paris, Texas. Nebo poloha GPS, třeba 48.85837009123456, 2.29448123456789.
+
+[wipers 118]
+Enter saves it. Esc keeps the old one.
+Enter ho uloží. Esc ponechá staré.
+
+[wipers 150]
+Time to go to
+Cílový čas
+
+[wipers 151]
+In steps of 15 minutes. Nothing changes until you press Go to this time.
+Po 15 minutách. Nic se nezmění, dokud nestiskneš „Přejít na tento čas“.
+
+[wipers 119]
+Go to this time
+Přejít na tento čas
+
+[wipers 120]
+Skip ahead
+Posunout dopředu
+
+[wipers 123]
+Time
+Čas
+
+[wipers 124]
+Stopped
+Zastavený
+
+[wipers 125]
+Real time
+Reálný čas
+
 [wipers 46]
 Wipers
 Stěrače
@@ -464,3 +688,335 @@ Stěrače
 [wipers 47]
 Windshield washer
 Ostřikovač skla
+
+[wipers 126]
+Time and weather on the map in hard mode
+Čas a počasí na mapě v těžkém režimu
+
+[graphics 1]
+Effects
+Efekty
+
+[graphics 2]
+Exhaust smoke, picture styles, and effects on trucks and around their wheels.
+Kouř z výfuku, styly obrazu a efekty na autech a kolem jejich kol.
+
+[graphics 3]
+Low
+Málo
+
+[graphics 4]
+Medium
+Středně
+
+[graphics 5]
+High
+Hodně
+
+[graphics 6]
+Smoke
+Kouř
+
+[graphics 7]
+How fine the exhaust smoke is. Lower it if smoke slows the game down. Off shows the game's own exhaust.
+Jak jemný je kouř z výfuku. Sniž to, pokud kouř zpomaluje hru. Vypnuto: je vidět kouř ze hry.
+
+[graphics 8]
+Less
+Méně
+
+[graphics 9]
+Normal
+Normální
+
+[graphics 10]
+More
+Více
+
+[graphics 11]
+A lot
+Hodně
+
+[graphics 12]
+Amount of smoke
+Množství kouře
+
+[graphics 13]
+How thick the exhaust is.
+Jak hustý je kouř z výfuku.
+
+[graphics 14]
+With the game's
+S kouřem ze hry
+
+[graphics 15]
+Instead of the game's
+Místo kouře ze hry
+
+[graphics 16]
+Smoke style
+Druh kouře
+
+[graphics 17]
+With the game's: a little of the game's own exhaust stays, and mirrors show it. Instead of the game's: only this smoke is shown, and none in mirrors.
+S kouřem ze hry: trocha kouře ze hry zůstane a je vidět i v zrcátkách. Místo kouře ze hry: je vidět jen tento kouř a v zrcátkách žádný.
+
+[graphics 18]
+Steam after water
+Pára po vyjetí z vody
+
+[graphics 19]
+A hot engine steams for a while when it comes out of deep water.
+Z horkého motoru jde po vyjetí z hluboké vody chvíli pára.
+
+[graphics 20]
+Steam from hot engines
+Pára z horkého motoru
+
+[graphics 21]
+With Next Gen Gameplay, an engine that gets too hot steams until it has cooled. Without it engines don't overheat.
+S Next Gen Gameplay jde z přehřátého motoru pára, dokud nevychladne. Bez tohoto modu se motory nepřehřívají.
+
+[graphics 22]
+The game's
+Jako ve hře
+
+[graphics 23]
+Clear
+Čistý
+
+[graphics 24]
+Realistic
+Realistický
+
+[graphics 25]
+Cinematic
+Filmový
+
+[graphics 26]
+Pastel
+Pastelový
+
+[graphics 27]
+Picture style
+Styl obrazu
+
+[graphics 63]
+How the picture looks, in any weather. Clear: darker shade, more contrast, less haze. Realistic: bright, flat daylight with less color. Cinematic: deep blacks, warm light, cool shade. Pastel: soft and light.
+Jak vypadá obraz, za každého počasí. Čistý: tmavší stíny, větší kontrast, méně oparu. Realistický: jasné, ploché denní světlo a méně barev. Filmový: hluboká černá, teplé světlo, chladné stíny. Pastelový: jemný a světlý.
+
+[graphics 29]
+Style strength
+Síla stylu
+
+[graphics 30]
+How strong the picture style is.
+Jak výrazný je styl obrazu.
+
+[graphics 31]
+Sharper chrome
+Ostřejší chrom
+
+[graphics 32]
+Chrome and other smooth metal reflect more clearly.
+Chrom a další hladký kov zrcadlí okolí zřetelněji.
+
+[graphics 33]
+Clear coat
+Bezbarvý lak
+
+[graphics 34]
+Smooth, clean paint gets a glossy layer that reflects the sky.
+Hladký, čistý lak dostane lesklou vrstvu, ve které se zrcadlí obloha.
+
+[graphics 35]
+Ground in reflections
+Zem v odrazech
+
+[graphics 64]
+Low chrome and paint reflect the color of the ground around the truck.
+Chrom a lak ve spodní části auta odrážejí barvu země kolem něj.
+
+[graphics 37]
+Sun glints
+Záblesky slunce
+
+[graphics 38]
+The sun sparkles in chrome and glossy paint.
+Slunce se třpytí v chromu a lesklém laku.
+
+[graphics 39]
+Shinier wheels
+Lesklejší kola
+
+[graphics 40]
+Smooth metal rims reflect more clearly.
+Hladké kovové ráfky zrcadlí okolí zřetelněji.
+
+[graphics 41]
+Clearer windows
+Lesklejší okna
+
+[graphics 42]
+Truck windows mirror the sky more strongly when seen from outside.
+V oknech aut se při pohledu zvenku víc zrcadlí obloha.
+
+[graphics 43]
+Wet mud
+Mokré bláto
+
+[graphics 44]
+Fresh mud on trucks is glossy, and dull again once it's dry.
+Čerstvé bláto na autech se leskne a po zaschnutí je zase matné.
+
+[graphics 45]
+Dust
+Prach
+
+[graphics 46]
+Thin dust settles on trucks in dry weather. Rain washes it off.
+Za sucha se na auta usazuje jemný prach. Déšť ho smyje.
+
+[graphics 47]
+Water beads
+Perlení vody
+
+[graphics 48]
+Rain stands in beads on clean paint and runs down.
+Déšť se na čistém laku sráží do kapek a stéká.
+
+[graphics 49]
+Rain spots
+Skvrny od deště
+
+[graphics 50]
+Rain wets trucks drop by drop until they are wet all over. They dry in patches.
+Déšť smáčí auta kapku po kapce, až jsou celá mokrá. Schnou po částech.
+
+[graphics 51]
+Dripping water
+Kapající voda
+
+[graphics 52]
+Rain drips off trucks and trailers. Water runs off a truck that comes out of deep water.
+Déšť kape z aut a přívěsů. Z auta, které vyjede z hluboké vody, stéká voda.
+
+[graphics 53]
+Puddles in truck beds
+Kaluže na korbách
+
+[graphics 54]
+Rain leaves puddles in pickup beds and on flatbeds and trailers.
+Déšť nechává kaluže na korbách pickupů, na valnících a přívěsech.
+
+[graphics 55]
+Water spray
+Stříkající voda
+
+[graphics 56]
+Wheels throw up a big spray when a truck drives fast through water.
+Od kol stříká spousta vody, když auto rychle projíždí vodou.
+
+[graphics 57]
+Mud spray
+Stříkající bláto
+
+[graphics 58]
+Wheels throw mud. Chunks from firm mud and thick brown water from wet mud.
+Od kol odlétává bláto: hroudy z tuhého bláta a hustá hnědá voda z mokrého.
+
+[graphics 59]
+Shadow under trucks
+Stín pod auty
+
+[graphics 60]
+A soft shadow under trucks and in their wheel arches.
+Měkký stín pod auty a v jejich podbězích.
+
+[graphics 61]
+Light glow
+Záře světel
+
+[graphics 62]
+A soft glow around lamps, stronger in fog, rain and snow.
+Měkká záře kolem světel, silnější v mlze, dešti a sněhu.
+
+[headlights 1]
+Headlights
+Světla
+
+[headlights 21]
+Other lamps for the headlights of the truck you drive, with a high beam and marker lights on their own.
+Jiné typy světel pro světlomety auta, které řídíš, s dálkovými světly a samostatnými obrysovými světly.
+
+[headlights 3]
+Hide the beam model
+Skrýt model světelného kužele
+
+[headlights 4]
+Takes away the flat glowing beam in front of the driven truck's lamps.
+Odstraní plochý svítící kužel před světly auta, které řídíš.
+
+[headlights 5]
+The game's
+Jako ve hře
+
+[headlights 6]
+Half
+Polovina
+
+[headlights 7]
+A quarter
+Čtvrtina
+
+[headlights 8]
+None
+Žádné
+
+[headlights 9]
+Lamp glare
+Odlesky světel
+
+[headlights 10]
+How big the flares and streaks on the driven truck's headlights are.
+Jak velké jsou odlesky a pruhy na světlometech auta, které řídíš.
+
+[headlights 11]
+Stock
+Tovární
+
+[headlights 12]
+Selective yellow
+Selektivní žlutá
+
+[headlights 13]
+Xenon
+Xenon
+
+[headlights 14]
+LED
+LED
+
+[headlights 15]
+Lamp type
+Typ světel
+
+[headlights 22]
+Stock: the truck's own color, soft edge. Selective yellow: yellow, soft edge. Xenon: whiter, wide and even, sharp edge. LED: white, in blocks, dark above the edge.
+Tovární: vlastní barva auta, měkký okraj. Selektivní žlutá: žluté světlo, měkký okraj. Xenon: bělejší, široké a rovnoměrné světlo, ostrý okraj. LED: bílé světlo v blocích, nad okrajem tma.
+
+[headlights 17]
+Strength
+Síla světla
+
+[headlights 18]
+How bright the light is. Lower it if snow glares.
+Jak jasné je světlo. Sniž to, pokud sníh oslňuje.
+
+[headlights 19]
+Separate marker lights
+Samostatná obrysová světla
+
+[headlights 23]
+On: the headlight button goes from off to marker lights to low beam to high beam. Off: it goes from off to low beam to high beam, and the marker lights come on with the low beam.
+Zap.: tlačítko světel přepíná z vypnutých na obrysová, potkávací a dálková. Vyp.: přepíná z vypnutých na potkávací a dálková a obrysová světla se zapnou s potkávacími.
