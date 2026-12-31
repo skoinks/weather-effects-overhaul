@@ -14,6 +14,8 @@
 - **Real weather,** off by default: the weather outside at a place you choose, by Open-Meteo. The mod only goes online while it's on.
 - Each effect has its own switch in MODS, on the Graphics tab. Weather's options have headings.
 - New defaults, if you never changed them: Mud on the windshield is Maximum, Rain splashes is Far and nights are Darker.
+- Fixed: on snowy maps, Weather on the truck took away the frost and snow the game itself puts on trucks. Falling snow now adds to it. Thanks to Globalhacker.
+- Mud on the truck stays visible in rain.
 - Rain comes less often.
 - The Ford F750's wipers wipe more of the glass.
 - The newest loader (Sideloader 1.31).
