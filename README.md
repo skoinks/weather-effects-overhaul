@@ -33,8 +33,8 @@ Weather that changes by itself, wipers that work, and better smoke, water, mud a
 ## Trucks, water and smoke
 
 - Wheels throw up a big spray in water. In mud they throw chunks or thick brown water, by how wet the mud is.
-- Rain wets trucks drop by drop, stands in beads on clean paint, drips off and leaves puddles in truck beds. Water runs off a truck that comes out of deep water.
-- Fresh mud is glossy and dries dull. Thin dust settles on trucks in dry weather.
+- Rain wets trucks drop by drop, stands in beads on clean paint, drips off and leaves faint puddles in truck beds. Water runs off a truck that comes out of deep water.
+- Fresh mud is glossy and dries dull. Thin dust settles on dirty trucks in dry weather.
 - Chrome, paint, rims and windows reflect more clearly.
 - Exhaust smoke has volume and goes by the engine: a big old diesel under load smokes far more than a scout. A hot engine steams after deep water.
 - Four picture styles: Clear, Realistic, Cinematic and Pastel.
@@ -51,7 +51,7 @@ Weather that changes by itself, wipers that work, and better smoke, water, mud a
 
 ## Headlights
 
-- Four lamp types for the truck you drive: Stock, Selective yellow, Xenon and LED. Each has its own pattern on the road, with a low and a high beam.
+- Five lamp types for the truck you drive: Stock, Selective yellow, Xenon, LED and Warm halogen. Each has its own pattern on the road, with a low and a high beam.
 - The flat glowing beam in front of the lamps is gone, and the glare is half as big.
 - The headlight button goes from off to marker lights to low beam to high beam.
 
@@ -67,11 +67,12 @@ Weather that changes by itself, wipers that work, and better smoke, water, mud a
 
 | What | Keyboard | Controller |
 |---|---|---|
-| Wipers: off, slow, fast, off | Numpad 1 | D-pad left + LB |
+| Wipers: off, interval, slow, fast, off | Numpad 1 | D-pad left + LB |
+| Hold to wipe: fast while you hold it | Numpad 2 | none |
 | Windshield washer, tap or hold | Numpad 3 | none |
 | Skip time, on the map | T | the game's button for it |
 
-You can change the first two in MODS. The wipers and the washer need the engine running, and the wipers turn off with it.
+You can change the first three in MODS. The wipers and the washer need the engine running, unless you turn off Wipers need engine.
 
 On a PlayStation controller, D-pad left is the game's engine button, so the wipers have no button at first. Choose one in MODS.
 
@@ -86,6 +87,7 @@ They are under **MODS**, in the main menu or the in-game Settings. Each effect h
 | Mud on the windshield | Maximum | How much mud lands on the windshield: Off, Low, Medium, High, Maximum or Crazy |
 | Rain on the mirrors | On | Rain and snow land on the mirrors too |
 | Automatic wipers | Off | With the Wipers key at off, the wipers wipe when the glass needs it. They clean mud by themselves and the washer does nothing |
+| Wipers need engine | On | On: the wipers and the washer only work with the engine on. Off: they work with the engine off too |
 | Washer fluid | On | On: the wipers smear mud and the washer cleans it off. Off: the wipers clean mud by themselves and the washer does nothing |
 | Wipe after washing | On | When you let go of the washer key, the wipers wipe twice |
 | Weather | Changes by itself | A few minutes of each kind, on any map. As the map has it: the game's own weather, with its own fog and light |
@@ -119,6 +121,10 @@ Rain splashes, Water in ruts, Puddles and Water reflections need Finer rain and 
 | Steam from hot engines | On | With Next Gen Gameplay, an engine that gets too hot steams until it has cooled |
 | Picture style | Clear | The game's, Clear, Realistic, Cinematic or Pastel. Clear: darker shade, more contrast and less haze |
 | Style strength | Medium | Low, Medium or High |
+| Color preset | Off | Photo mode's color grading 1 to 19 while you play, on top of the picture style |
+| Preset strength | 35% | 5% to 100% |
+| Saturation | 100% | How strong all colors are, 0% to 200%. 100% is the game's own. Works without a preset too |
+| Contrast | 100% | 50% to 150%. 100% is the game's own. Works without a preset too |
 | Sharper chrome, Clear coat, Ground in reflections, Shinier wheels, Clearer windows | On | Reflections on trucks |
 | Sun glints, Light glow | Off | Sparkles in chrome and paint, and a soft glow around lamps |
 | Wet mud, Dust, Water beads, Rain spots | On | How trucks get dirty and wet |
@@ -132,7 +138,7 @@ Rain splashes, Water in ruts, Puddles and Water reflections need Finer rain and 
 |---|---|---|
 | Hide the beam model | On | Takes away the flat glowing beam in front of the lamps |
 | Lamp glare | Half | How big the flares on the headlights are |
-| Lamp type | Stock | The game's, Stock, Selective yellow, Xenon or LED |
+| Lamp type | Stock | The game's, Warm halogen, Stock, Selective yellow, Xenon or LED |
 | Strength | 100% | How bright the light is, 40% to 250% |
 | Separate marker lights | On | On: the button goes from off to marker lights to low beam to high beam. Off: the marker lights come on with the low beam |
 

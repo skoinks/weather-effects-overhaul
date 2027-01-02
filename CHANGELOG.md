@@ -1,5 +1,26 @@
 # Changelog
 
+## 1.2
+
+- **Wipers on interval:** the Wipers key goes from off to interval to slow to fast. On interval they wipe every 5 seconds.
+- **New key Hold to wipe,** Numpad 2. The wipers wipe fast while you hold it, whatever they're set to.
+- **New option Wipers need engine.** Turn it off to use the wipers and the washer with the engine off.
+- The blades leave fainter lines in rain. Lines in mud stay as they were.
+- **Skip time is a small window in the middle of the map** and the map stays visible. Pick a time with the slider, or press Morning, Day, Evening or Night to skip there at once. Works with a controller. In hard mode it uses the game's own key for it.
+- **New lamp type Warm halogen** for old trucks. The light no longer flickers when you change the lamp type.
+- **Photo mode's color presets while you play,** with their strength, saturation and contrast. In MODS, on the Graphics tab, all at the game's values at first. The picture changes while you pick. Suggested by Globalhacker.
+- Water in truck beds is much fainter, starts as a few small puddles and stays in place when the truck tilts. The bed no longer turns shiny all over or flickers. A new truck starts dry.
+- **The headlights light up rain and snow at night,** also seen from behind the truck.
+- At night the game's mist is no longer drawn over the truck you look at from behind.
+- Shadow under trucks costs about half as much as before. Thanks to ajfjdko.
+- **Rain runs down the sides of a truck.** The front gets wet faster while you drive, the sides and the back slower.
+- Exhaust smoke frays at the edges and spreads sooner. Scouts smoke less, and there's hardly any when a warm engine idles. Thin smoke no longer looks blocky.
+- Mud spray is darker and less red, and watery mud shines a little. There's none from wheels deep under water or on ice. Thanks to Globalhacker.
+- Dust only settles on trucks that are already dirty.
+- Puddles and water in ruts no longer need Finer rain and snow.
+- The headlights no longer change the same part of the game as some other mods with a plugin. This may bring back cargo straps that vanished.
+- The newest loader (Sideloader 1.32).
+
 ## 1.1
 
 - **New name: Weather and Effects Overhaul.** Your settings are kept.
