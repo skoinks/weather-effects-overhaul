@@ -2,6 +2,8 @@
 
 ![Weather and Effects Overhaul](images/banner.png)
 
+**Discord: [Skoinks's Tech Emporium](https://discord.gg/5sax6hjRY)**
+
 Weather that changes by itself, wipers that work, and better smoke, water, mud and headlights in SnowRunner. Your game files are not changed.
 
 ![Timelapse: snow clears up and turns to rain](images/snow_to_rain.gif)
