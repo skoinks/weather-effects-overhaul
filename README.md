@@ -22,6 +22,7 @@ Weather that changes by itself, wipers that work, and better smoke, water, mud a
 - The wipers work on all 120 trucks in the game, in the cab and from outside. They work on many modded trucks too, see Modded trucks below.
 - Raindrops run down the glass, and hard rain blurs the view until the wipers pass. Snow settles on the glass.
 - Spinning tyres and driving into mud or water splash the glass, with anything from thick lumps to thin brown water. Hold the washer to clean it: a tap only smears the mud.
+- The wipers have an interval, slow and fast. Hold a key to wipe fast for a moment.
 - As an option, automatic wipers: they wipe when the glass needs it, and take mud off without the washer.
 
 ![Wipers in heavy rain, seen from the cab](images/heavy_rain_wipers.gif)
@@ -33,11 +34,12 @@ Weather that changes by itself, wipers that work, and better smoke, water, mud a
 ## Trucks, water and smoke
 
 - Wheels throw up a big spray in water. In mud they throw chunks or thick brown water, by how wet the mud is.
-- Rain wets trucks drop by drop, stands in beads on clean paint, drips off and leaves faint puddles in truck beds. Water runs off a truck that comes out of deep water.
+- Rain wets trucks drop by drop, stands in beads on clean paint, runs down the sides, drips off and leaves faint puddles in truck beds. Water runs off a truck that comes out of deep water.
 - Fresh mud is glossy and dries dull. Thin dust settles on dirty trucks in dry weather.
 - Chrome, paint, rims and windows reflect more clearly.
 - Exhaust smoke has volume and goes by the engine: a big old diesel under load smokes far more than a scout. A hot engine steams after deep water.
 - Four picture styles: Clear, Realistic, Cinematic and Pastel.
+- Photo mode's 19 color presets while you play, with sliders for their strength, saturation and contrast. The picture changes while you pick.
 
 ![Exhaust smoke](images/smoke.gif)
 
@@ -54,13 +56,14 @@ Weather that changes by itself, wipers that work, and better smoke, water, mud a
 - Five lamp types for the truck you drive: Stock, Selective yellow, Xenon, LED and Warm halogen. Each has its own pattern on the road, with a low and a high beam.
 - The flat glowing beam in front of the lamps is gone, and the glare is half as big.
 - The headlight button goes from off to marker lights to low beam to high beam.
+- At night, the headlights light up falling rain and snow.
 
 ![Marker lights, low beam and high beam](images/headlights.gif)
 
 ## Night and time
 
 - Nights are darker where no lamp shines. Choose Vanilla, Darker or Dark.
-- Press T on the map to skip to any time of day.
+- Press T on the map to skip to any time of day: pick it with a slider, or press Morning, Day, Evening or Night.
 - Time can pass from 0.25x to 16x, in real time or not at all. The game's clock can also follow your PC's.
 
 ## Keys
@@ -173,6 +176,7 @@ If a truck's wipers don't move, send me a link to the truck and `sr_wipers.log` 
   the glass and the wipers still work.
 - **Mods that change the picture or the headlights:** not tested together. If the colors look wrong, set Picture style to The game's. If headlights are too bright, lower Strength or set Lamp type to The game's.
 - **Next Gen Gameplay:** works with it. Its Tire Inflation mod changes how tyres grip in mud, and Stickier mud in rain adds to that.
+- **[CargoStrap](https://mod.io/g/snowrunner/m/cargo-straps-cargostrap):** works with it from version 1.2 on. With older versions the straps could vanish.
 - **[Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul):** works with it.
 - **[Gauges Overhaul](https://github.com/skoinks/exterior-gauges):** its dials light up with the marker lights too.
 
